@@ -1,0 +1,281 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1866458229527764992",
+    "conversation_id": "2129493464144662801",
+    "created_at": "2026-12-07T04:17:07.000Z",
+    "display_text_range": [
+      14,
+      58
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-07T05:17:07.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129792295918854486"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1732817691499765761",
+          "start": 0,
+          "username": "flos_anemone"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129792295918854486",
+    "in_reply_to_user_id": "1732817691499765761",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129527666072326208",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@flos_anemone 有不少人向我推荐这玩意了...我就是在犹豫文拉法辛和舍曲林...我感觉我的抑郁不是很严重"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1866458229527764992",
+        "conversation_id": "2129493464144662801",
+        "created_at": "2026-12-07T04:17:07.000Z",
+        "display_text_range": [
+          14,
+          58
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-07T05:17:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129792295918854486"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1732817691499765761",
+              "start": 0,
+              "username": "flos_anemone"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129792295918854486",
+        "in_reply_to_user_id": "1732817691499765761",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129527666072326208",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@flos_anemone 有不少人向我推荐这玩意了...我就是在犹豫文拉法辛和舍曲林...我感觉我的抑郁不是很严重"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1732817691499765761",
+        "conversation_id": "2129493464144662801",
+        "created_at": "2026-12-06T10:45:34.000Z",
+        "display_text_range": [
+          14,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T11:45:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129527666072326208"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1866458229527764992",
+              "start": 0,
+              "username": "Citrus_amara"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129527666072326208",
+        "in_reply_to_user_id": "1866458229527764992",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 238,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129493464144662801",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Citrus_amara 抑郁伴焦虑可以试试文拉法辛"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-12-10T12:21:43.000Z",
+        "description": "哈夫克医疗部官方账号@HAVVK_CORP \n--\nenby/多意识体/药物滥用/解离障碍\n意识形态混乱。\n与我互动就可以互fo了！\n---\nπ@Vacue138950\n妹妹@shsh548866\n主人@zqtlovekris99",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 21,
+                "start": 10,
+                "username": "HAVVK_CORP"
+              },
+              {
+                "end": 84,
+                "start": 72,
+                "username": "Vacue138950"
+              },
+              {
+                "end": 98,
+                "start": 87,
+                "username": "shsh548866"
+              },
+              {
+                "end": 115,
+                "start": 101,
+                "username": "zqtlovekris99"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/citrus_amara",
+                "end": 23,
+                "expanded_url": "https://ngl.link/citrus_amara",
+                "start": 0,
+                "url": "https://t.co/V6d8rwB5Rn"
+              }
+            ]
+          }
+        },
+        "id": "1866458229527764992",
+        "is_identity_verified": false,
+        "location": "Zolpidem Union",
+        "most_recent_tweet_id": "2129792295918854486",
+        "name": "苦橙",
+        "pinned_tweet_id": "2096796287257411778",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1866458229527764992/1776605949",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128730483986935808/a5k_GMIA_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1751,
+          "following_count": 1283,
+          "like_count": 21960,
+          "listed_count": 6,
+          "media_count": 490,
+          "tweet_count": 12603
+        },
+        "url": "https://t.co/V6d8rwB5Rn",
+        "username": "Citrus_amara",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-12-07T17:41:53.000Z",
+        "description": "Buy me a (endless) dream.\nMtX | 中抑中焦 | 精神稳定？| 💊 | 戒🔪\n正在努力戒，遵处方治疗中～！\nお砂糖@flower80275\n友一切！欢迎来找我玩喵",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 83,
+                "start": 71,
+                "username": "flower80275"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/anemone26745",
+                "end": 23,
+                "expanded_url": "http://ngl.link/anemone26745",
+                "start": 0,
+                "url": "https://t.co/anRN6XA3I2"
+              }
+            ]
+          }
+        },
+        "id": "1732817691499765761",
+        "is_identity_verified": false,
+        "location": "夢",
+        "most_recent_tweet_id": "2129791582341849462",
+        "name": "Anemone💐",
+        "pinned_tweet_id": "2122583425316196814",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732817691499765761/1777228422",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2127580206659784704/_hCL41PD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 154,
+          "following_count": 315,
+          "like_count": 2381,
+          "listed_count": 0,
+          "media_count": 34,
+          "tweet_count": 734
+        },
+        "url": "https://t.co/anRN6XA3I2",
+        "username": "flos_anemone",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

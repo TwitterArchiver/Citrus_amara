@@ -1,0 +1,318 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1866458229527764992",
+    "conversation_id": "2127374069054185538",
+    "created_at": "2026-11-30T12:07:57.000Z",
+    "display_text_range": [
+      0,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-30T13:07:57.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2127374069054185538"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/Oyama_Journal/…",
+          "end": 40,
+          "expanded_url": "https://twitter.com/Oyama_Journal/status/2127208246838689938",
+          "start": 17,
+          "url": "https://t.co/oX7Q7g6jcs"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127374069054185538",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127208246838689938",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "其实我能猜到这玩意是咋做的，，， https://t.co/oX7Q7g6jcs"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1152,
+        "media_key": "3_2127208231705677824",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYVcncYakAAihEx.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1866458229527764992",
+        "conversation_id": "2127374069054185538",
+        "created_at": "2026-11-30T12:07:57.000Z",
+        "display_text_range": [
+          0,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T13:07:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127374069054185538"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Oyama_Journal/…",
+              "end": 40,
+              "expanded_url": "https://twitter.com/Oyama_Journal/status/2127208246838689938",
+              "start": 17,
+              "url": "https://t.co/oX7Q7g6jcs"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127374069054185538",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127208246838689938",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "其实我能猜到这玩意是咋做的，，， https://t.co/oX7Q7g6jcs"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127208231705677824"
+          ]
+        },
+        "author_id": "2031216746502533120",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2127208246838689938",
+        "created_at": "2026-11-30T01:09:02.000Z",
+        "display_text_range": [
+          0,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T02:09:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127208246838689938"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/5rMfQmMahs",
+              "end": 58,
+              "expanded_url": "https://x.com/Oyama_Journal/status/2127208246838689938/photo/1",
+              "media_key": "3_2127208231705677824",
+              "start": 35,
+              "url": "https://t.co/5rMfQmMahs"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127208246838689938",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2127208231705677824"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 4952,
+          "like_count": 66,
+          "quote_count": 11,
+          "reply_count": 13,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "以后抗抑郁药，喹硫平也算OD 嗑嗑类，你还敢吃吗😁\n\n感恩李云齐吧！ https://t.co/5rMfQmMahs"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-12-10T12:21:43.000Z",
+        "description": "哈夫克医疗部官方账号@HAVVK_CORP \n--\nenby/多意识体/药物滥用/解离障碍\n意识形态混乱。\n与我互动就可以互fo了！\n---\nπ@Vacue138950\n妹妹@shsh548866\n主人@zqtlovekris99",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 21,
+                "start": 10,
+                "username": "HAVVK_CORP"
+              },
+              {
+                "end": 84,
+                "start": 72,
+                "username": "Vacue138950"
+              },
+              {
+                "end": 98,
+                "start": 87,
+                "username": "shsh548866"
+              },
+              {
+                "end": 115,
+                "start": 101,
+                "username": "zqtlovekris99"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/citrus_amara",
+                "end": 23,
+                "expanded_url": "https://ngl.link/citrus_amara",
+                "start": 0,
+                "url": "https://t.co/V6d8rwBDGV"
+              }
+            ]
+          }
+        },
+        "id": "1866458229527764992",
+        "is_identity_verified": false,
+        "location": "Zolpidem Union",
+        "most_recent_tweet_id": "2127374069054185538",
+        "name": "苦橙",
+        "pinned_tweet_id": "2096796287257411778",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1866458229527764992/1776605949",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101458415356895232/PefQECbR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1731,
+          "following_count": 1281,
+          "like_count": 21808,
+          "listed_count": 6,
+          "media_count": 479,
+          "tweet_count": 12455
+        },
+        "url": "https://t.co/V6d8rwBDGV",
+        "username": "Citrus_amara",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-10T03:53:28.000Z",
+        "description": "📚 以禁毒、法律教育及损害减少（harm reduction）为目的，通过非世俗及去道德的理念，追求真实的知识与反馈。\nTelegram交流群\nhttps://t.co/TqCYNUO62Q\nDiscord交流群\nhttps://t.co/EDqcpGOHZK",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "t.me/Oyama_Journal",
+                "end": 95,
+                "expanded_url": "https://t.me/Oyama_Journal",
+                "start": 72,
+                "url": "https://t.co/TqCYNUO62Q"
+              },
+              {
+                "display_url": "discord.gg/XmNt8AXCEb",
+                "end": 130,
+                "expanded_url": "https://discord.gg/XmNt8AXCEb",
+                "start": 107,
+                "url": "https://t.co/EDqcpGOHZK"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "journal.mahiro.uk",
+                "end": 23,
+                "expanded_url": "https://journal.mahiro.uk",
+                "start": 0,
+                "url": "https://t.co/dCeYt5qh4w"
+              }
+            ]
+          }
+        },
+        "id": "2031216746502533120",
+        "is_identity_verified": false,
+        "location": "在你心中",
+        "most_recent_tweet_id": "2127359132227481663",
+        "name": "+.Oyama Journal.+",
+        "pinned_tweet_id": "2126488290450972784",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2031216746502533120/1795957147",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2126885720380067840/sl6tiojT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4996,
+          "following_count": 7500,
+          "like_count": 1484,
+          "listed_count": 7,
+          "media_count": 57,
+          "tweet_count": 1492
+        },
+        "url": "https://t.co/dCeYt5qh4w",
+        "username": "Oyama_Journal",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

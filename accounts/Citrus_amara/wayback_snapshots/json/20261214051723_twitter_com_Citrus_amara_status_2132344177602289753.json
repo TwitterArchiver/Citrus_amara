@@ -1,0 +1,255 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1866458229527764992",
+    "conversation_id": "2132344177602289753",
+    "created_at": "2026-12-14T05:17:23.000Z",
+    "display_text_range": [
+      0,
+      24
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-14T06:17:23.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2132344177602289753"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/scutigera_kuma…",
+          "end": 48,
+          "expanded_url": "https://twitter.com/scutigera_kuma/status/2132292270376538449",
+          "start": 25,
+          "url": "https://t.co/FxgqoQpu4d"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132344177602289753",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2132292270376538449",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "毒虫比正常人更懂药理。\n把剑刺向他们自己，就好。 https://t.co/FxgqoQpu4d"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1866458229527764992",
+        "conversation_id": "2132344177602289753",
+        "created_at": "2026-12-14T05:17:23.000Z",
+        "display_text_range": [
+          0,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-14T06:17:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2132344177602289753"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/scutigera_kuma…",
+              "end": 48,
+              "expanded_url": "https://twitter.com/scutigera_kuma/status/2132292270376538449",
+              "start": 25,
+              "url": "https://t.co/FxgqoQpu4d"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132344177602289753",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132292270376538449",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "毒虫比正常人更懂药理。\n把剑刺向他们自己，就好。 https://t.co/FxgqoQpu4d"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1557839863151337473",
+        "conversation_id": "2132292270376538449",
+        "created_at": "2026-12-14T01:51:07.000Z",
+        "display_text_range": [
+          0,
+          58
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-14T02:51:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2132292270376538449"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2132292270376538449",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 447,
+          "like_count": 10,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "你们药圈搁那论精神病论社会论药理控诉列管合理性的时候没想过自己早就被社会剥夺人籍了吗，真的觉得有人会听“毒虫”发言吗"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-12-10T12:21:43.000Z",
+        "description": "哈夫克医疗部官方账号@HAVVK_CORP \n--\nenby/多意识体/药物滥用/解离障碍\n意识形态混乱。\n与我互动就可以互fo了！\n---\nπ@Vacue138950\n妹妹@shsh548866\n主人@zqtlovekris99",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 21,
+                "start": 10,
+                "username": "HAVVK_CORP"
+              },
+              {
+                "end": 84,
+                "start": 72,
+                "username": "Vacue138950"
+              },
+              {
+                "end": 98,
+                "start": 87,
+                "username": "shsh548866"
+              },
+              {
+                "end": 115,
+                "start": 101,
+                "username": "zqtlovekris99"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/citrus_amara",
+                "end": 23,
+                "expanded_url": "https://ngl.link/citrus_amara",
+                "start": 0,
+                "url": "https://t.co/V6d8rwB5Rn"
+              }
+            ]
+          }
+        },
+        "id": "1866458229527764992",
+        "is_identity_verified": false,
+        "location": "Zolpidem Union",
+        "most_recent_tweet_id": "2132344177602289753",
+        "name": "苦橙",
+        "pinned_tweet_id": "2129937102171484194",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1866458229527764992/1776605949",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128730483986935808/a5k_GMIA_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1783,
+          "following_count": 1315,
+          "like_count": 22090,
+          "listed_count": 7,
+          "media_count": 499,
+          "tweet_count": 12777
+        },
+        "url": "https://t.co/V6d8rwB5Rn",
+        "username": "Citrus_amara",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-08-11T21:22:32.000Z",
+        "description": "kuma/♂/中文/日本语/お幸せに/网络喷子被骂你活该但是我对正常人很正常/",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/Fifthriver",
+                "end": 23,
+                "expanded_url": "https://t.me/Fifthriver",
+                "start": 0,
+                "url": "https://t.co/yr0vgGGBJt"
+              }
+            ]
+          }
+        },
+        "id": "1557839863151337473",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2132292270376538449",
+        "name": "クマ",
+        "pinned_tweet_id": "1961845811924566110",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1557839863151337473/1759211484",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2130562839521976321/vF4WSdeV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4992,
+          "following_count": 3296,
+          "like_count": 33879,
+          "listed_count": 5,
+          "media_count": 490,
+          "tweet_count": 9339
+        },
+        "url": "https://t.co/yr0vgGGBJt",
+        "username": "scutigera_kuma",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

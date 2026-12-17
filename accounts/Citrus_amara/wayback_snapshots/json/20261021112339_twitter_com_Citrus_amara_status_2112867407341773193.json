@@ -1,0 +1,286 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1866458229527764992",
+    "conversation_id": "2112867407341773193",
+    "created_at": "2026-10-21T11:23:39.000Z",
+    "display_text_range": [
+      0,
+      5
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-21T12:23:39.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2112867407341773193"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/TvT_ToT_TvT/st…",
+          "end": 29,
+          "expanded_url": "https://twitter.com/TvT_ToT_TvT/status/2112506694928584992",
+          "start": 6,
+          "url": "https://t.co/7aSgDIvR8V"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112867407341773193",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112506694928584992",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "能分我点吗 https://t.co/7aSgDIvR8V"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1536,
+        "media_key": "3_2112506687580233728",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVEho8rbYAADovw.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1866458229527764992",
+        "conversation_id": "2112867407341773193",
+        "created_at": "2026-10-21T11:23:39.000Z",
+        "display_text_range": [
+          0,
+          5
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T12:23:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112867407341773193"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/TvT_ToT_TvT/st…",
+              "end": 29,
+              "expanded_url": "https://twitter.com/TvT_ToT_TvT/status/2112506694928584992",
+              "start": 6,
+              "url": "https://t.co/7aSgDIvR8V"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112867407341773193",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112506694928584992",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "能分我点吗 https://t.co/7aSgDIvR8V"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112506687580233728"
+          ]
+        },
+        "author_id": "1527659676422115329",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2112506694928584992",
+        "created_at": "2026-10-20T11:30:19.000Z",
+        "display_text_range": [
+          0,
+          6
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T12:30:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112506694928584992"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/3M3ArWAVuV",
+              "end": 30,
+              "expanded_url": "https://x.com/TvT_ToT_TvT/status/2112506694928584992/photo/1",
+              "media_key": "3_2112506687580233728",
+              "start": 7,
+              "url": "https://t.co/3M3ArWAVuV"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112506694928584992",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2112506687580233728"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 2879,
+          "like_count": 39,
+          "quote_count": 2,
+          "reply_count": 13,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "思诺思20t https://t.co/3M3ArWAVuV"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-12-10T12:21:43.000Z",
+        "description": "已老实。\n哈夫克医疗部官方账号@HAVVK_CORP \n--\n皮下苦橙\n---\nπ@Vacue138950\n妹妹@shsh548866\n主人@zqtlovekris99",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 26,
+                "start": 15,
+                "username": "HAVVK_CORP"
+              },
+              {
+                "end": 53,
+                "start": 41,
+                "username": "Vacue138950"
+              },
+              {
+                "end": 67,
+                "start": 56,
+                "username": "shsh548866"
+              },
+              {
+                "end": 84,
+                "start": 70,
+                "username": "zqtlovekris99"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/citrus_amara",
+                "end": 23,
+                "expanded_url": "https://ngl.link/citrus_amara",
+                "start": 0,
+                "url": "https://t.co/V6d8rwB5Rn"
+              }
+            ]
+          }
+        },
+        "id": "1866458229527764992",
+        "is_identity_verified": false,
+        "location": "Zolpidem Union",
+        "most_recent_tweet_id": "2112867407341773193",
+        "name": "苦橙",
+        "pinned_tweet_id": "2096796287257411778",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1866458229527764992/1776605949",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101458415356895232/PefQECbR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1692,
+          "following_count": 1221,
+          "like_count": 21520,
+          "listed_count": 5,
+          "media_count": 477,
+          "tweet_count": 12233
+        },
+        "url": "https://t.co/V6d8rwB5Rn",
+        "username": "Citrus_amara",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-05-20T14:37:18.000Z",
+        "description": "叫我小雾，同成分小宝宝请找我玩🥰来和我互关吧！🥺\n27sp✈️🇸🇬 目前base🇨🇳北京/💊🍃🚬/每天都想升天的精神病宅女\n\n男生闲聊请入🚪…（朋友除外）纯绿陪聊🚪",
+        "id": "1527659676422115329",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2112524726975537652",
+        "name": "✞",
+        "pinned_tweet_id": "2112274763825676633",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1527659676422115329/1741324358",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1897877984415207424/i2KBd3_q_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 44,
+          "following_count": 71,
+          "like_count": 44,
+          "listed_count": 0,
+          "media_count": 3,
+          "tweet_count": 78
+        },
+        "url": "",
+        "username": "TvT_ToT_TvT",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

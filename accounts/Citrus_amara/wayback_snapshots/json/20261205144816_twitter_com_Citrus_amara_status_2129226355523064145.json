@@ -1,0 +1,259 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1866458229527764992",
+    "conversation_id": "2129223374199308663",
+    "created_at": "2026-12-05T14:48:16.000Z",
+    "display_text_range": [
+      10,
+      30
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-05T15:48:16.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129226355523064145"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1867560160895651840",
+          "start": 0,
+          "username": "_c_a_n_o"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129226355523064145",
+    "in_reply_to_user_id": "1867560160895651840",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129223374199308663",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@_c_a_n_o 其实我也有（\n衣柜里唯一一件水色就是这个"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1866458229527764992",
+        "conversation_id": "2129223374199308663",
+        "created_at": "2026-12-05T14:48:16.000Z",
+        "display_text_range": [
+          10,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-05T15:48:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129226355523064145"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1867560160895651840",
+              "start": 0,
+              "username": "_c_a_n_o"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129226355523064145",
+        "in_reply_to_user_id": "1867560160895651840",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129223374199308663",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@_c_a_n_o 其实我也有（\n衣柜里唯一一件水色就是这个"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1867560160895651840",
+        "conversation_id": "2129223374199308663",
+        "created_at": "2026-12-05T14:36:26.000Z",
+        "display_text_range": [
+          0,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-05T15:36:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129223374199308663"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/_c_a_n_o/statu…",
+              "end": 40,
+              "expanded_url": "https://twitter.com/_c_a_n_o/status/2087990751900971317",
+              "start": 17,
+              "url": "https://t.co/Dvc7MopOI4"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129223374199308663",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 7,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2087990751900971317",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "好消息：n55真买了我的同款短袖 https://t.co/Dvc7MopOI4"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-12-10T12:21:43.000Z",
+        "description": "哈夫克医疗部官方账号@HAVVK_CORP \n--\nenby/多意识体/药物滥用/解离障碍\n意识形态混乱。\n与我互动就可以互fo了！\n---\nπ@Vacue138950\n妹妹@shsh548866\n主人@zqtlovekris99",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 21,
+                "start": 10,
+                "username": "HAVVK_CORP"
+              },
+              {
+                "end": 84,
+                "start": 72,
+                "username": "Vacue138950"
+              },
+              {
+                "end": 98,
+                "start": 87,
+                "username": "shsh548866"
+              },
+              {
+                "end": 115,
+                "start": 101,
+                "username": "zqtlovekris99"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/citrus_amara",
+                "end": 23,
+                "expanded_url": "https://ngl.link/citrus_amara",
+                "start": 0,
+                "url": "https://t.co/V6d8rwB5Rn"
+              }
+            ]
+          }
+        },
+        "id": "1866458229527764992",
+        "is_identity_verified": false,
+        "location": "Zolpidem Union",
+        "most_recent_tweet_id": "2129226355523064145",
+        "name": "苦橙",
+        "pinned_tweet_id": "2096796287257411778",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1866458229527764992/1776605949",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128730483986935808/a5k_GMIA_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1744,
+          "following_count": 1283,
+          "like_count": 21943,
+          "listed_count": 6,
+          "media_count": 487,
+          "tweet_count": 12574
+        },
+        "url": "https://t.co/V6d8rwB5Rn",
+        "username": "Citrus_amara",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-12-13T13:20:24.000Z",
+        "description": "太美的 美的\n一切都将被换掉\n不顾骨髓的\n一切都将被换掉",
+        "id": "1867560160895651840",
+        "is_identity_verified": false,
+        "location": "中间",
+        "most_recent_tweet_id": "2129224127278195065",
+        "name": "南鸢🍥",
+        "pinned_tweet_id": "2087990751900971317",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1867560160895651840/1786645176",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2087966911451828224/_tl9EtFb_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 171,
+          "following_count": 175,
+          "like_count": 4601,
+          "listed_count": 0,
+          "media_count": 21,
+          "tweet_count": 1172
+        },
+        "url": "",
+        "username": "_c_a_n_o",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

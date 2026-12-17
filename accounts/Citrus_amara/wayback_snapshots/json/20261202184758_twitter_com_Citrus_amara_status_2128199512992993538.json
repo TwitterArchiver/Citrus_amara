@@ -1,0 +1,511 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2128199474153762816"
+      ]
+    },
+    "author_id": "1866458229527764992",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Real world events. ",
+          "id": "29",
+          "name": "Events [Entity Service]"
+        },
+        "entity": {
+          "description": "2024 US Presidential Election",
+          "id": "1665772587467653121",
+          "name": "2024 US Presidential Election"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Politics",
+          "id": "847878884917886977",
+          "name": "Politics"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1291447199595782144",
+          "name": "United States politics"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "2024 US Presidential Election",
+          "id": "1665772587467653121",
+          "name": "2024 US Presidential Election"
+        }
+      },
+      {
+        "domain": {
+          "description": "Real world events. ",
+          "id": "29",
+          "name": "Events [Entity Service]"
+        },
+        "entity": {
+          "id": "2128020396809084928",
+          "name": "テスト12月"
+        }
+      }
+    ],
+    "conversation_id": "2128199512992993538",
+    "created_at": "2026-12-02T18:47:58.000Z",
+    "display_text_range": [
+      0,
+      7
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-02T19:47:58.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2128199512992993538"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/vgr9FP2rhD",
+          "end": 31,
+          "expanded_url": "https://x.com/Citrus_amara/status/2128199512992993538/photo/1",
+          "media_key": "3_2128199474153762816",
+          "start": 8,
+          "url": "https://t.co/vgr9FP2rhD"
+        },
+        {
+          "display_url": "x.com/bufferhead_/st…",
+          "end": 55,
+          "expanded_url": "https://twitter.com/bufferhead_/status/2126345989766123699",
+          "start": 32,
+          "url": "https://t.co/MoTj9nQbdo"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128199512992993538",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2128199474153762816"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126345989766123699",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "北京人是猫？！ https://t.co/vgr9FP2rhD https://t.co/MoTj9nQbdo"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2736,
+        "media_key": "3_2128199474153762816",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYjiJWQbsAAVvO4.jpg",
+        "width": 1264
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2128199474153762816"
+          ]
+        },
+        "author_id": "1866458229527764992",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "description": "2024 US Presidential Election",
+              "id": "1665772587467653121",
+              "name": "2024 US Presidential Election"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1291447199595782144",
+              "name": "United States politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "2024 US Presidential Election",
+              "id": "1665772587467653121",
+              "name": "2024 US Presidential Election"
+            }
+          },
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "id": "2128020396809084928",
+              "name": "テスト12月"
+            }
+          }
+        ],
+        "conversation_id": "2128199512992993538",
+        "created_at": "2026-12-02T18:47:58.000Z",
+        "display_text_range": [
+          0,
+          7
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T19:47:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128199512992993538"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/vgr9FP2rhD",
+              "end": 31,
+              "expanded_url": "https://x.com/Citrus_amara/status/2128199512992993538/photo/1",
+              "media_key": "3_2128199474153762816",
+              "start": 8,
+              "url": "https://t.co/vgr9FP2rhD"
+            },
+            {
+              "display_url": "x.com/bufferhead_/st…",
+              "end": 55,
+              "expanded_url": "https://twitter.com/bufferhead_/status/2126345989766123699",
+              "start": 32,
+              "url": "https://t.co/MoTj9nQbdo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128199512992993538",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2128199474153762816"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126345989766123699",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "北京人是猫？！ https://t.co/vgr9FP2rhD https://t.co/MoTj9nQbdo"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1294654169597587458",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "description": "2024 US Presidential Election",
+              "id": "1665772587467653121",
+              "name": "2024 US Presidential Election"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1291447199595782144",
+              "name": "United States politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "2024 US Presidential Election",
+              "id": "1665772587467653121",
+              "name": "2024 US Presidential Election"
+            }
+          }
+        ],
+        "conversation_id": "2126345832261931276",
+        "created_at": "2026-11-27T16:02:44.000Z",
+        "display_text_range": [
+          0,
+          66
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T17:02:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126345989766123699"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "Vote on the pronouns of the world's cities, oceans and seas.",
+              "display_url": "pronouns-in-maps.com",
+              "end": 66,
+              "expanded_url": "https://pronouns-in-maps.com",
+              "images": [
+                {
+                  "height": 630,
+                  "url": "https://pbs.twimg.com/news_img/2126343988689108992/5AoaU_P-?format=jpg&name=orig",
+                  "width": 1200
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2126343988689108992/5AoaU_P-?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 43,
+              "status": 200,
+              "title": "Pronouns in Maps",
+              "unwound_url": "https://pronouns-in-maps.com",
+              "url": "https://t.co/oAR7M3xjGx"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126345989766123699",
+        "in_reply_to_user_id": "1294654169597587458",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1282,
+          "impression_count": 805656,
+          "like_count": 1680,
+          "quote_count": 782,
+          "reply_count": 44,
+          "retweet_count": 119
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126345832261931276",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "Vote on your hometown or favourite Gulf at https://t.co/oAR7M3xjGx"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-12-10T12:21:43.000Z",
+        "description": "哈夫克医疗部官方账号@HAVVK_CORP \n--\nenby/多意识体/药物滥用/解离障碍\n意识形态混乱。\n与我互动就可以互fo了！\n---\nπ@Vacue138950\n妹妹@shsh548866\n主人@zqtlovekris99",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 21,
+                "start": 10,
+                "username": "HAVVK_CORP"
+              },
+              {
+                "end": 84,
+                "start": 72,
+                "username": "Vacue138950"
+              },
+              {
+                "end": 98,
+                "start": 87,
+                "username": "shsh548866"
+              },
+              {
+                "end": 115,
+                "start": 101,
+                "username": "zqtlovekris99"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/citrus_amara",
+                "end": 23,
+                "expanded_url": "https://ngl.link/citrus_amara",
+                "start": 0,
+                "url": "https://t.co/V6d8rwBDGV"
+              }
+            ]
+          }
+        },
+        "id": "1866458229527764992",
+        "is_identity_verified": false,
+        "location": "Zolpidem Union",
+        "most_recent_tweet_id": "2128199512992993538",
+        "name": "苦橙",
+        "pinned_tweet_id": "2096796287257411778",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1866458229527764992/1776605949",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101458415356895232/PefQECbR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1729,
+          "following_count": 1279,
+          "like_count": 21875,
+          "listed_count": 6,
+          "media_count": 484,
+          "tweet_count": 12511
+        },
+        "url": "https://t.co/V6d8rwBDGV",
+        "username": "Citrus_amara",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-08-15T15:16:37.000Z",
+        "description": "i do silly youtube videos about my programming projects sometimes. building @solidtimeio - an open-source timetracker. (he/him)",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 88,
+                "start": 76,
+                "username": "solidtimeio"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "youtube.com/@bufferhead_",
+                "end": 23,
+                "expanded_url": "https://www.youtube.com/@bufferhead_",
+                "start": 0,
+                "url": "https://t.co/sXTDLNpguY"
+              }
+            ]
+          }
+        },
+        "id": "1294654169597587458",
+        "is_identity_verified": false,
+        "location": "Vienna",
+        "most_recent_tweet_id": "2128198886833672253",
+        "name": "Bufferhead",
+        "pinned_tweet_id": "2126345832261931276",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1294654169597587458/1648932433",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1510353192466403332/zTKvQ_LR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 875,
+          "following_count": 820,
+          "like_count": 5237,
+          "listed_count": 6,
+          "media_count": 260,
+          "tweet_count": 1278
+        },
+        "url": "https://t.co/sXTDLNpguY",
+        "username": "bufferhead_",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

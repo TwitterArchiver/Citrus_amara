@@ -1,0 +1,292 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1866458229527764992",
+    "conversation_id": "2127782388440961359",
+    "created_at": "2026-12-01T15:10:28.000Z",
+    "display_text_range": [
+      0,
+      7
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-01T16:10:28.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2127782388440961359"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/MeME2P00/statu…",
+          "end": 31,
+          "expanded_url": "https://twitter.com/MeME2P00/status/2127646944092955050",
+          "start": 8,
+          "url": "https://t.co/31aH7xeK0p"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127782388440961359",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127646944092955050",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "大果怎么不嚼了 https://t.co/31aH7xeK0p"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1635,
+        "media_key": "3_2127646933560991744",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYbrnQJaIAAOMfa.jpg",
+        "width": 1200
+      },
+      {
+        "height": 1580,
+        "media_key": "3_2127646938736865280",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYbrnjbbsAAlXcU.jpg",
+        "width": 1200
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1866458229527764992",
+        "conversation_id": "2127782388440961359",
+        "created_at": "2026-12-01T15:10:28.000Z",
+        "display_text_range": [
+          0,
+          7
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T16:10:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127782388440961359"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/MeME2P00/statu…",
+              "end": 31,
+              "expanded_url": "https://twitter.com/MeME2P00/status/2127646944092955050",
+              "start": 8,
+              "url": "https://t.co/31aH7xeK0p"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127782388440961359",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127646944092955050",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "大果怎么不嚼了 https://t.co/31aH7xeK0p"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127646933560991744",
+            "3_2127646938736865280"
+          ]
+        },
+        "author_id": "2080860302749675520",
+        "conversation_id": "2127646944092955050",
+        "created_at": "2026-12-01T06:12:15.000Z",
+        "display_text_range": [
+          0,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T07:12:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127646944092955050"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/VFB9MVhNdT",
+              "end": 35,
+              "expanded_url": "https://x.com/MeME2P00/status/2127646944092955050/photo/1",
+              "media_key": "3_2127646933560991744",
+              "start": 12,
+              "url": "https://t.co/VFB9MVhNdT"
+            },
+            {
+              "display_url": "pic.x.com/VFB9MVhNdT",
+              "end": 35,
+              "expanded_url": "https://x.com/MeME2P00/status/2127646944092955050/photo/2",
+              "media_key": "3_2127646938736865280",
+              "start": 12,
+              "url": "https://t.co/VFB9MVhNdT"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127646944092955050",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2127646933560991744"
+          },
+          {
+            "media_key": "3_2127646938736865280"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 222,
+          "impression_count": 1216213,
+          "like_count": 1473,
+          "quote_count": 36,
+          "reply_count": 392,
+          "retweet_count": 60
+        },
+        "reply_settings": "everyone",
+        "text": "槟榔行业正式进入倒计时 https://t.co/VFB9MVhNdT"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-12-10T12:21:43.000Z",
+        "description": "哈夫克医疗部官方账号@HAVVK_CORP \n--\nenby/多意识体/药物滥用/解离障碍\n意识形态混乱。\n与我互动就可以互fo了！\n---\nπ@Vacue138950\n妹妹@shsh548866\n主人@zqtlovekris99",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 21,
+                "start": 10,
+                "username": "HAVVK_CORP"
+              },
+              {
+                "end": 84,
+                "start": 72,
+                "username": "Vacue138950"
+              },
+              {
+                "end": 98,
+                "start": 87,
+                "username": "shsh548866"
+              },
+              {
+                "end": 115,
+                "start": 101,
+                "username": "zqtlovekris99"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/citrus_amara",
+                "end": 23,
+                "expanded_url": "https://ngl.link/citrus_amara",
+                "start": 0,
+                "url": "https://t.co/V6d8rwBDGV"
+              }
+            ]
+          }
+        },
+        "id": "1866458229527764992",
+        "is_identity_verified": false,
+        "location": "Zolpidem Union",
+        "most_recent_tweet_id": "2127782388440961359",
+        "name": "苦橙",
+        "pinned_tweet_id": "2096796287257411778",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1866458229527764992/1776605949",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101458415356895232/PefQECbR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1732,
+          "following_count": 1280,
+          "like_count": 21848,
+          "listed_count": 6,
+          "media_count": 482,
+          "tweet_count": 12496
+        },
+        "url": "https://t.co/V6d8rwBDGV",
+        "username": "Citrus_amara",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-25T03:40:50.000Z",
+        "description": "这个世界没有真相，只有视角\n\nI hold a microphone in my hand",
+        "id": "2080860302749675520",
+        "is_identity_verified": false,
+        "location": "香港",
+        "most_recent_tweet_id": "2127780554854862856",
+        "name": "MEme",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2080860302749675520/1785202848",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2080861207754616832/IeXe5Kyo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6090,
+          "following_count": 5796,
+          "like_count": 5468,
+          "listed_count": 1,
+          "media_count": 544,
+          "tweet_count": 5732
+        },
+        "url": "",
+        "username": "MeME2P00",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

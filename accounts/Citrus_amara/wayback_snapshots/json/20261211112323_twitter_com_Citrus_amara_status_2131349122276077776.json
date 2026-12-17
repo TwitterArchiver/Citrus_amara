@@ -1,0 +1,320 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1866458229527764992",
+    "conversation_id": "2131349122276077776",
+    "created_at": "2026-12-11T11:23:23.000Z",
+    "display_text_range": [
+      0,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-11T12:23:23.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2131349122276077776"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/i/status/21310…",
+          "end": 40,
+          "expanded_url": "https://twitter.com/i/status/2131046941995995476",
+          "start": 17,
+          "url": "https://t.co/iolyLiiC33"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131349122276077776",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131046941995995476",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "这个做题哥越看越像鸡哥有没有懂的 https://t.co/iolyLiiC33"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1258,
+        "media_key": "3_2131046926242164736",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZL_435aMAA_1rZ.jpg",
+        "width": 1260
+      },
+      {
+        "height": 1080,
+        "media_key": "3_2131046926271578113",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZL_44AbAAE7WtB.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1866458229527764992",
+        "conversation_id": "2131349122276077776",
+        "created_at": "2026-12-11T11:23:23.000Z",
+        "display_text_range": [
+          0,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-11T12:23:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2131349122276077776"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/i/status/21310…",
+              "end": 40,
+              "expanded_url": "https://twitter.com/i/status/2131046941995995476",
+              "start": 17,
+              "url": "https://t.co/iolyLiiC33"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131349122276077776",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131046941995995476",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "这个做题哥越看越像鸡哥有没有懂的 https://t.co/iolyLiiC33"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2131046926242164736",
+            "3_2131046926271578113"
+          ]
+        },
+        "author_id": "1978428582100938752",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2131046941995995476",
+        "created_at": "2026-12-10T15:22:38.000Z",
+        "display_text_range": [
+          0,
+          89
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-10T16:22:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2131046941995995476"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/NzYg46K3he",
+              "end": 113,
+              "expanded_url": "https://x.com/q1anzhuo/status/2131046941995995476/photo/1",
+              "media_key": "3_2131046926242164736",
+              "start": 90,
+              "url": "https://t.co/NzYg46K3he"
+            },
+            {
+              "display_url": "pic.x.com/NzYg46K3he",
+              "end": 113,
+              "expanded_url": "https://x.com/q1anzhuo/status/2131046941995995476/photo/2",
+              "media_key": "3_2131046926271578113",
+              "start": 90,
+              "url": "https://t.co/NzYg46K3he"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131046941995995476",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2131046926242164736"
+          },
+          {
+            "media_key": "3_2131046926271578113"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 8,
+          "impression_count": 1759,
+          "like_count": 132,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 7
+        },
+        "reply_settings": "everyone",
+        "text": "大肥鱼哦鲸鲸鲸鱼娘养女儿偷吃token吃大米ai绘画饿饿饭饭感谢梁圣帝君开源赛博女儿情感寄托父母对孩子的爱中式教育养出了最自由的孩子在爱里长大克劳德小姐羡慕的对象开源精神开放共享 https://t.co/NzYg46K3he"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-12-10T12:21:43.000Z",
+        "description": "哈夫克医疗部官方账号@HAVVK_CORP \n--\nenby/多意识体/药物滥用/解离障碍\n意识形态混乱。\n与我互动就可以互fo了！\n---\nπ@Vacue138950\n妹妹@shsh548866\n主人@zqtlovekris99",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 21,
+                "start": 10,
+                "username": "HAVVK_CORP"
+              },
+              {
+                "end": 84,
+                "start": 72,
+                "username": "Vacue138950"
+              },
+              {
+                "end": 98,
+                "start": 87,
+                "username": "shsh548866"
+              },
+              {
+                "end": 115,
+                "start": 101,
+                "username": "zqtlovekris99"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/citrus_amara",
+                "end": 23,
+                "expanded_url": "https://ngl.link/citrus_amara",
+                "start": 0,
+                "url": "https://t.co/V6d8rwB5Rn"
+              }
+            ]
+          }
+        },
+        "id": "1866458229527764992",
+        "is_identity_verified": false,
+        "location": "Zolpidem Union",
+        "most_recent_tweet_id": "2131349122276077776",
+        "name": "苦橙",
+        "pinned_tweet_id": "2129937102171484194",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1866458229527764992/1776605949",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128730483986935808/a5k_GMIA_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1782,
+          "following_count": 1303,
+          "like_count": 22041,
+          "listed_count": 6,
+          "media_count": 497,
+          "tweet_count": 12695
+        },
+        "url": "https://t.co/V6d8rwB5Rn",
+        "username": "Citrus_amara",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-10-15T11:52:30.000Z",
+        "description": "人人彼此相连却不再对话\n🐧群1138281030欢迎来玩，入群回答填推特ID",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/q%E2%80%861%E2…",
+                "end": 23,
+                "expanded_url": "https://ngl.link/q%E2%80%861%E2%80%86an%E2%80%86zhuo",
+                "start": 0,
+                "url": "https://t.co/dS4XF1rvHR"
+              }
+            ]
+          }
+        },
+        "id": "1978428582100938752",
+        "is_identity_verified": false,
+        "location": "连线世界",
+        "most_recent_tweet_id": "2131207137410122133",
+        "name": "翻越比利牛斯山 习近平8964",
+        "pinned_tweet_id": "2108061465764868395",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1978428582100938752/1785985961",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2126314586546765824/8O1Sf8ZM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 701,
+          "following_count": 1074,
+          "like_count": 16721,
+          "listed_count": 0,
+          "media_count": 216,
+          "tweet_count": 2502
+        },
+        "url": "https://t.co/dS4XF1rvHR",
+        "username": "q1anzhuo",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

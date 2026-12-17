@@ -1,0 +1,313 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2126966939524452352"
+      ]
+    },
+    "author_id": "1866458229527764992",
+    "conversation_id": "2126966949196464396",
+    "created_at": "2026-11-29T09:10:12.000Z",
+    "display_text_range": [
+      0,
+      0
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-29T10:10:12.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2126966949196464396"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/J0tiOpk9CL",
+          "end": 23,
+          "expanded_url": "https://x.com/Citrus_amara/status/2126966949196464396/photo/1",
+          "media_key": "3_2126966939524452352",
+          "start": 0,
+          "url": "https://t.co/J0tiOpk9CL"
+        },
+        {
+          "display_url": "x.com/Cbscfe/status/…",
+          "end": 47,
+          "expanded_url": "https://twitter.com/Cbscfe/status/2126695864588791891",
+          "start": 24,
+          "url": "https://t.co/zfGG6MMIkA"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126966949196464396",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "3_2126966939524452352"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126695864588791891",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "https://t.co/J0tiOpk9CL https://t.co/zfGG6MMIkA"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 235,
+        "media_key": "3_2126966939524452352",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYSBKY9a0AAg-uC.png",
+        "width": 888
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126966939524452352"
+          ]
+        },
+        "author_id": "1866458229527764992",
+        "conversation_id": "2126966949196464396",
+        "created_at": "2026-11-29T09:10:12.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T10:10:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126966949196464396"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/J0tiOpk9CL",
+              "end": 23,
+              "expanded_url": "https://x.com/Citrus_amara/status/2126966949196464396/photo/1",
+              "media_key": "3_2126966939524452352",
+              "start": 0,
+              "url": "https://t.co/J0tiOpk9CL"
+            },
+            {
+              "display_url": "x.com/Cbscfe/status/…",
+              "end": 47,
+              "expanded_url": "https://twitter.com/Cbscfe/status/2126695864588791891",
+              "start": 24,
+              "url": "https://t.co/zfGG6MMIkA"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126966949196464396",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2126966939524452352"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126695864588791891",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "https://t.co/J0tiOpk9CL https://t.co/zfGG6MMIkA"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1959893383633358848",
+        "conversation_id": "2126695864588791891",
+        "created_at": "2026-11-28T15:13:00.000Z",
+        "display_text_range": [
+          0,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T16:13:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126695864588791891"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "-, 视频播放量 43880、弹幕量 57、点赞数 3573、投硬币枚数 155、收藏人数 232、转发人数 97, 视频作者 化学那些事er, 作者简介 有问题就曝光，有谣言就辟谣，曝光和辟谣从来不冲突！，相关视频：整活实验致命风险！悲剧已上演！出事谁担责？，“实验室制取培根”，吃烧碱！喝盐酸！化学实验沦为耍酷博眼球工具！要害多少孩子？，流量比命还重要？危化品沦为博流量道具！，化学烂梗是对生命的漠视，是对化学的抹黑。（超级河蟹版），千万不要去精神病院住院治疗，【金刚烷胺】感冒药常客？但并不适合拿来治感冒，“拉挖稀 反面教材”，不要串联酒精灯，不要加钠，长辈泡的“药酒”，里面到底有什么？",
+              "display_url": "bilibili.com/video/BV1ZCySz…",
+              "end": 36,
+              "expanded_url": "https://www.bilibili.com/video/BV1ZCySzwEFb",
+              "images": [
+                {
+                  "height": 630,
+                  "url": "https://pbs.twimg.com/news_img/2126695931253043200/U1fiNq8z?format=jpg&name=orig",
+                  "width": 1120
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2126695931253043200/U1fiNq8z?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 13,
+              "status": 200,
+              "title": "金刚烷胺！鸡蛋检出怕的要死！自己却死命吃！_哔哩哔哩_bilibili",
+              "unwound_url": "https://www.bilibili.com/video/BV1ZCySzwEFb/",
+              "url": "https://t.co/doKrvSLVnF"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126695864588791891",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 475,
+          "like_count": 19,
+          "quote_count": 1,
+          "reply_count": 2,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "看来事情比我想象的还要严重https://t.co/doKrvSLVnF"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-12-10T12:21:43.000Z",
+        "description": "哈夫克医疗部官方账号@HAVVK_CORP \n--\nenby/多意识体/药物滥用/解离障碍\n意识形态混乱。\n与我互动就可以互fo了！\n---\nπ@Vacue138950\n妹妹@shsh548866\n主人@zqtlovekris99",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 21,
+                "start": 10,
+                "username": "HAVVK_CORP"
+              },
+              {
+                "end": 84,
+                "start": 72,
+                "username": "Vacue138950"
+              },
+              {
+                "end": 98,
+                "start": 87,
+                "username": "shsh548866"
+              },
+              {
+                "end": 115,
+                "start": 101,
+                "username": "zqtlovekris99"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/citrus_amara",
+                "end": 23,
+                "expanded_url": "https://ngl.link/citrus_amara",
+                "start": 0,
+                "url": "https://t.co/V6d8rwBDGV"
+              }
+            ]
+          }
+        },
+        "id": "1866458229527764992",
+        "is_identity_verified": false,
+        "location": "Zolpidem Union",
+        "most_recent_tweet_id": "2126966949196464396",
+        "name": "苦橙",
+        "pinned_tweet_id": "2096796287257411778",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1866458229527764992/1776605949",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101458415356895232/PefQECbR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1726,
+          "following_count": 1278,
+          "like_count": 21792,
+          "listed_count": 6,
+          "media_count": 479,
+          "tweet_count": 12446
+        },
+        "url": "https://t.co/V6d8rwBDGV",
+        "username": "Citrus_amara",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-08-25T08:19:40.000Z",
+        "description": "马斯克我错了，让把我账号改成恐龙吧\n---\nCbscfe？Re？他？我？我是谁？\n该死的人。。。我是被迫害而死的。。。\n\nMinecraft\"指令师\" 不会多少就是\n冷知识 头像颜色有#CB5CFE\n---\n死鱼被水推着游\n\n(sync)\n---\n坟贴全是黑历史",
+        "id": "1959893383633358848",
+        "is_identity_verified": false,
+        "location": "minecraft:the_end",
+        "most_recent_tweet_id": "2126961929893904388",
+        "name": "Cbscfe",
+        "pinned_tweet_id": "1983726692716966013",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1959893383633358848/1786816926",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1980093920013918208/69qMwGpP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1057,
+          "following_count": 1124,
+          "like_count": 32270,
+          "listed_count": 4,
+          "media_count": 348,
+          "tweet_count": 11769
+        },
+        "url": "",
+        "username": "Cbscfe",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

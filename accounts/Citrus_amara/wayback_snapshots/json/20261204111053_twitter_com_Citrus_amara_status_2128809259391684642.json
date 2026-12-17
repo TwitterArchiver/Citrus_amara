@@ -1,0 +1,254 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1866458229527764992",
+    "conversation_id": "2128809259391684642",
+    "created_at": "2026-12-04T11:10:53.000Z",
+    "display_text_range": [
+      0,
+      6
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-04T12:10:53.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2128809259391684642"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/Tsukimixyn/sta…",
+          "end": 30,
+          "expanded_url": "https://twitter.com/Tsukimixyn/status/2128789287336558836",
+          "start": 7,
+          "url": "https://t.co/Sl8f9Lncec"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128809259391684642",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128789287336558836",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "邓矮子笑话之 https://t.co/Sl8f9Lncec"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1866458229527764992",
+        "conversation_id": "2128809259391684642",
+        "created_at": "2026-12-04T11:10:53.000Z",
+        "display_text_range": [
+          0,
+          6
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-04T12:10:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128809259391684642"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Tsukimixyn/sta…",
+              "end": 30,
+              "expanded_url": "https://twitter.com/Tsukimixyn/status/2128789287336558836",
+              "start": 7,
+              "url": "https://t.co/Sl8f9Lncec"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128809259391684642",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128789287336558836",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "邓矮子笑话之 https://t.co/Sl8f9Lncec"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2099282103389331456",
+        "conversation_id": "2128789287336558836",
+        "created_at": "2026-12-04T09:51:31.000Z",
+        "display_text_range": [
+          0,
+          91
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-04T10:51:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128789287336558836"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2128789287336558836",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 223,
+          "like_count": 3,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "为什么文革的时候挨整的是刘少奇，直接被整死了，而邓小平却三起三落？因为刘少奇太高了，站在人堆里面，死神一眼就看见他了，所以就把他带走了。邓小平个子小，死神看不见他，于是邓小平活了下来"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-12-10T12:21:43.000Z",
+        "description": "哈夫克医疗部官方账号@HAVVK_CORP \n--\nenby/多意识体/药物滥用/解离障碍\n意识形态混乱。\n与我互动就可以互fo了！\n---\nπ@Vacue138950\n妹妹@shsh548866\n主人@zqtlovekris99",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 21,
+                "start": 10,
+                "username": "HAVVK_CORP"
+              },
+              {
+                "end": 84,
+                "start": 72,
+                "username": "Vacue138950"
+              },
+              {
+                "end": 98,
+                "start": 87,
+                "username": "shsh548866"
+              },
+              {
+                "end": 115,
+                "start": 101,
+                "username": "zqtlovekris99"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/citrus_amara",
+                "end": 23,
+                "expanded_url": "https://ngl.link/citrus_amara",
+                "start": 0,
+                "url": "https://t.co/V6d8rwB5Rn"
+              }
+            ]
+          }
+        },
+        "id": "1866458229527764992",
+        "is_identity_verified": false,
+        "location": "Zolpidem Union",
+        "most_recent_tweet_id": "2128809259391684642",
+        "name": "苦橙",
+        "pinned_tweet_id": "2096796287257411778",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1866458229527764992/1776605949",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128730483986935808/a5k_GMIA_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1738,
+          "following_count": 1282,
+          "like_count": 21923,
+          "listed_count": 6,
+          "media_count": 486,
+          "tweet_count": 12566
+        },
+        "url": "https://t.co/V6d8rwB5Rn",
+        "username": "Citrus_amara",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-13T23:41:40.000Z",
+        "description": "打死你喵！︳xyn一只🍥︳革命平权☆︳马列毛左派🚩☭︳前基督徒✙︳私我来Q群玩◎︳Communist🚩☭︳MtF🏳‍⚧︳有证含糖，永远未术︳一起阅读︳交流用药心得🫶︳二号机：@Tsukimixyn813 ︳纯良㊣︳",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 101,
+                "start": 87,
+                "username": "Tsukimixyn813"
+              }
+            ]
+          }
+        },
+        "id": "2099282103389331456",
+        "is_identity_verified": false,
+        "location": "雌二醇星球",
+        "most_recent_tweet_id": "2128802431223857156",
+        "name": "🍥千代田曉萍🍥",
+        "pinned_tweet_id": "2104744723978326347",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2099282103389331456/1789361953",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101344796711559168/9U6fvcr4_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 333,
+          "following_count": 273,
+          "like_count": 2842,
+          "listed_count": 0,
+          "media_count": 111,
+          "tweet_count": 1216
+        },
+        "url": "",
+        "username": "Tsukimixyn",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

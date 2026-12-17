@@ -1,0 +1,324 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1866458229527764992",
+    "conversation_id": "2124215283913273803",
+    "created_at": "2026-11-23T06:08:35.000Z",
+    "display_text_range": [
+      25,
+      56
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-23T07:08:35.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124746916936523840"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "1904804830537015297",
+          "start": 0,
+          "username": "th0ox1"
+        },
+        {
+          "end": 24,
+          "id": "1961366972",
+          "start": 8,
+          "username": "AmerangelLorenz"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124746916936523840",
+    "in_reply_to_user_id": "1904804830537015297",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124733392403230966",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@th0ox1 @AmerangelLorenz 但牢墨的“民主”算不上民选。\n那我多嘴问一句袁世凯称帝是民选吗"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1866458229527764992",
+        "conversation_id": "2124215283913273803",
+        "created_at": "2026-11-23T06:08:35.000Z",
+        "display_text_range": [
+          25,
+          56
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T07:08:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124746916936523840"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "1904804830537015297",
+              "start": 0,
+              "username": "th0ox1"
+            },
+            {
+              "end": 24,
+              "id": "1961366972",
+              "start": 8,
+              "username": "AmerangelLorenz"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124746916936523840",
+        "in_reply_to_user_id": "1904804830537015297",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124733392403230966",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@th0ox1 @AmerangelLorenz 但牢墨的“民主”算不上民选。\n那我多嘴问一句袁世凯称帝是民选吗"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1904804830537015297",
+        "conversation_id": "2124215283913273803",
+        "created_at": "2026-11-23T05:14:51.000Z",
+        "display_text_range": [
+          31,
+          149
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T06:14:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124733392403230966"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1866458229527764992",
+              "start": 0,
+              "username": "Citrus_amara"
+            },
+            {
+              "end": 30,
+              "id": "1961366972",
+              "start": 14,
+              "username": "AmerangelLorenz"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124733392403230966",
+        "in_reply_to_user_id": "1866458229527764992",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 7,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124720587147014463",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Citrus_amara @AmerangelLorenz 他们从形式来讲可都是＂民主＂的，墨索里尼后面可是靠＂大选＂和众议院投票建立了法理😂\n希特勒更不用说，他自己都是第一大党，不搞反对联盟他很有可能直接选上😅而且保守党一开始就跟他联手组阁，被解散后大量人员直接加入，与其说破坏，不如说是顺从😂"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-12-10T12:21:43.000Z",
+        "description": "哈夫克医疗部官方账号@HAVVK_CORP \n--\nenby/多意识体/药物滥用/解离障碍\n意识形态混乱。\n---\nπ@Vacue138950\n妹妹@shsh548866\n主人@zqtlovekris99",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 21,
+                "start": 10,
+                "username": "HAVVK_CORP"
+              },
+              {
+                "end": 71,
+                "start": 59,
+                "username": "Vacue138950"
+              },
+              {
+                "end": 85,
+                "start": 74,
+                "username": "shsh548866"
+              },
+              {
+                "end": 102,
+                "start": 88,
+                "username": "zqtlovekris99"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/citrus_amara",
+                "end": 23,
+                "expanded_url": "https://ngl.link/citrus_amara",
+                "start": 0,
+                "url": "https://t.co/V6d8rwB5Rn"
+              }
+            ]
+          }
+        },
+        "id": "1866458229527764992",
+        "is_identity_verified": false,
+        "location": "Zolpidem Union",
+        "most_recent_tweet_id": "2124746916936523840",
+        "name": "苦橙",
+        "pinned_tweet_id": "2096796287257411778",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1866458229527764992/1776605949",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101458415356895232/PefQECbR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1718,
+          "following_count": 1271,
+          "like_count": 21708,
+          "listed_count": 6,
+          "media_count": 477,
+          "tweet_count": 12377
+        },
+        "url": "https://t.co/V6d8rwB5Rn",
+        "username": "Citrus_amara",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-03-26T07:58:09.000Z",
+        "description": "是所有南支纳日纳德纳土纳美纳等等全世界纳粹最亲的爹  法家思想学了吗你就搞棍棒宪政\n身份证  110101193508033019\n地址 大周国新京市西城区西华门大街29号\n血型 AB型",
+        "id": "1904804830537015297",
+        "is_identity_verified": false,
+        "location": "周国",
+        "most_recent_tweet_id": "2124735037551907212",
+        "name": "法家创始人，黑党见到我先磕头认主",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114017991943933952/0mQIjF4a_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 51,
+          "following_count": 479,
+          "like_count": 5597,
+          "listed_count": 0,
+          "media_count": 477,
+          "tweet_count": 1969
+        },
+        "url": "",
+        "username": "th0ox1",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2013-10-14T21:36:03.000Z",
+        "description": "Diputada del PAN por #MiguelHidalgo | La más votada del distrito | Dra. en Admon. y Políticas Públicas e Internacionalista UNAM | Vida, libertad y propiedad 💙",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 35,
+                "start": 21,
+                "tag": "MiguelHidalgo"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "AmericaRangel.mx",
+                "end": 23,
+                "expanded_url": "http://AmericaRangel.mx",
+                "start": 0,
+                "url": "https://t.co/ejqTjqxXBj"
+              }
+            ]
+          }
+        },
+        "id": "1961366972",
+        "is_identity_verified": false,
+        "location": "Ciudad de México",
+        "most_recent_tweet_id": "2124734970849865869",
+        "name": "América Rangel",
+        "pinned_tweet_id": "1797737737300390214",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1961366972/1767829585",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1797765962474942464/JQpw0M2E_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 102819,
+          "following_count": 2898,
+          "like_count": 56903,
+          "listed_count": 303,
+          "media_count": 4047,
+          "tweet_count": 24497
+        },
+        "url": "https://t.co/ejqTjqxXBj",
+        "username": "AmerangelLorenz",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

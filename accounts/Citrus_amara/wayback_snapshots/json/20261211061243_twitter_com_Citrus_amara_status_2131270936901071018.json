@@ -1,0 +1,241 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1866458229527764992",
+    "conversation_id": "2131249010745004434",
+    "created_at": "2026-12-11T06:12:43.000Z",
+    "display_text_range": [
+      16,
+      22
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-11T07:12:43.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131270936901071018"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2072346404543184896",
+          "start": 0,
+          "username": "ParameciumAlex"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131270936901071018",
+    "in_reply_to_user_id": "2072346404543184896",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131249010745004434",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ParameciumAlex 好咸好苦（）"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1866458229527764992",
+        "conversation_id": "2131249010745004434",
+        "created_at": "2026-12-11T06:12:43.000Z",
+        "display_text_range": [
+          16,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-11T07:12:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131270936901071018"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2072346404543184896",
+              "start": 0,
+              "username": "ParameciumAlex"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131270936901071018",
+        "in_reply_to_user_id": "2072346404543184896",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131249010745004434",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ParameciumAlex 好咸好苦（）"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2072346404543184896",
+        "conversation_id": "2131249010745004434",
+        "created_at": "2026-12-11T04:45:35.000Z",
+        "display_text_range": [
+          0,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-11T05:45:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2131249010745004434"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2131249010745004434",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 1362,
+          "like_count": 22,
+          "quote_count": 1,
+          "reply_count": 8,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "想问呢\n存不存在hrt和手术之外的第三个方法\n可以解决性别焦虑或者跨性别"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-12-10T12:21:43.000Z",
+        "description": "哈夫克医疗部官方账号@HAVVK_CORP \n--\nenby/多意识体/药物滥用/解离障碍\n意识形态混乱。\n与我互动就可以互fo了！\n---\nπ@Vacue138950\n妹妹@shsh548866\n主人@zqtlovekris99",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 21,
+                "start": 10,
+                "username": "HAVVK_CORP"
+              },
+              {
+                "end": 84,
+                "start": 72,
+                "username": "Vacue138950"
+              },
+              {
+                "end": 98,
+                "start": 87,
+                "username": "shsh548866"
+              },
+              {
+                "end": 115,
+                "start": 101,
+                "username": "zqtlovekris99"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/citrus_amara",
+                "end": 23,
+                "expanded_url": "https://ngl.link/citrus_amara",
+                "start": 0,
+                "url": "https://t.co/V6d8rwB5Rn"
+              }
+            ]
+          }
+        },
+        "id": "1866458229527764992",
+        "is_identity_verified": false,
+        "location": "Zolpidem Union",
+        "most_recent_tweet_id": "2131270936901071018",
+        "name": "苦橙",
+        "pinned_tweet_id": "2129937102171484194",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1866458229527764992/1776605949",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128730483986935808/a5k_GMIA_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1775,
+          "following_count": 1301,
+          "like_count": 22028,
+          "listed_count": 6,
+          "media_count": 494,
+          "tweet_count": 12671
+        },
+        "url": "https://t.co/V6d8rwB5Rn",
+        "username": "Citrus_amara",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-01T15:48:50.000Z",
+        "description": "08大龄 xyn\n 没有钱srs\nacmer xcpc现役\n 江苏·南京｜🍥 开始 HRT \n ♬ 术力口 × 摇滚｜EVA \n linux· 计算机科学 · 算法\n 欢迎同好互 fo 喵～来扩列！",
+        "id": "2072346404543184896",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2131266820003021129",
+        "name": "Alex酱🍥🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2072346404543184896/1793598166",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2126917117169836032/j-fZMVMj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 391,
+          "following_count": 322,
+          "like_count": 606,
+          "listed_count": 0,
+          "media_count": 34,
+          "tweet_count": 570
+        },
+        "url": "",
+        "username": "ParameciumAlex",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

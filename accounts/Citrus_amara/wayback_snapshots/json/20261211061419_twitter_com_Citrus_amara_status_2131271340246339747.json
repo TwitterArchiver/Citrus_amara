@@ -1,0 +1,254 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1866458229527764992",
+    "conversation_id": "2130948882767167691",
+    "created_at": "2026-12-11T06:14:19.000Z",
+    "display_text_range": [
+      17,
+      28
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-11T07:14:19.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131271340246339747"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "2129982810874425344",
+          "start": 0,
+          "username": "HimenoNanajfl5_"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131271340246339747",
+    "in_reply_to_user_id": "2129982810874425344",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130948882767167691",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@HimenoNanajfl5_ pea鼻吸是不是太疼了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1866458229527764992",
+        "conversation_id": "2130948882767167691",
+        "created_at": "2026-12-11T06:14:19.000Z",
+        "display_text_range": [
+          17,
+          28
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-11T07:14:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131271340246339747"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2129982810874425344",
+              "start": 0,
+              "username": "HimenoNanajfl5_"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131271340246339747",
+        "in_reply_to_user_id": "2129982810874425344",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130948882767167691",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@HimenoNanajfl5_ pea鼻吸是不是太疼了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2129982810874425344",
+        "conversation_id": "2130948882767167691",
+        "created_at": "2026-12-10T08:52:59.000Z",
+        "display_text_range": [
+          0,
+          50
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-10T09:52:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130948882767167691"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2130948882767167691",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 418,
+          "like_count": 15,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "鼻吸pea200mg➕2.5mg司来吉兰\n来让我试试老资历的rc是什么感觉\n我的鼻粘膜快成钢铁之躯了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-12-10T12:21:43.000Z",
+        "description": "哈夫克医疗部官方账号@HAVVK_CORP \n--\nenby/多意识体/药物滥用/解离障碍\n意识形态混乱。\n与我互动就可以互fo了！\n---\nπ@Vacue138950\n妹妹@shsh548866\n主人@zqtlovekris99",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 21,
+                "start": 10,
+                "username": "HAVVK_CORP"
+              },
+              {
+                "end": 84,
+                "start": 72,
+                "username": "Vacue138950"
+              },
+              {
+                "end": 98,
+                "start": 87,
+                "username": "shsh548866"
+              },
+              {
+                "end": 115,
+                "start": 101,
+                "username": "zqtlovekris99"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/citrus_amara",
+                "end": 23,
+                "expanded_url": "https://ngl.link/citrus_amara",
+                "start": 0,
+                "url": "https://t.co/V6d8rwB5Rn"
+              }
+            ]
+          }
+        },
+        "id": "1866458229527764992",
+        "is_identity_verified": false,
+        "location": "Zolpidem Union",
+        "most_recent_tweet_id": "2131271340246339747",
+        "name": "苦橙",
+        "pinned_tweet_id": "2129937102171484194",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1866458229527764992/1776605949",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128730483986935808/a5k_GMIA_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1775,
+          "following_count": 1301,
+          "like_count": 22028,
+          "listed_count": 6,
+          "media_count": 494,
+          "tweet_count": 12672
+        },
+        "url": "https://t.co/V6d8rwB5Rn",
+        "username": "Citrus_amara",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-12-07T16:56:18.000Z",
+        "description": "我是菜菜，大号@hujisheng05 坠机申诉中｜od自伤｜傻福精神病休学中｜一般路过同人女oc人｜阿普仙人｜感谢相遇感谢认识💖｜直fo是喜欢你。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 19,
+                "start": 7,
+                "username": "hujisheng05"
+              }
+            ]
+          }
+        },
+        "id": "2129982810874425344",
+        "is_identity_verified": false,
+        "location": "槲寄生",
+        "most_recent_tweet_id": "2131127777692918127",
+        "name": "菜菜警官7.0",
+        "pinned_tweet_id": "2129992193343705116",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2129982810874425344/1796663456",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2129987029102628864/58Bl9aXJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 336,
+          "following_count": 268,
+          "like_count": 551,
+          "listed_count": 1,
+          "media_count": 12,
+          "tweet_count": 109
+        },
+        "url": "",
+        "username": "HimenoNanajfl5_",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

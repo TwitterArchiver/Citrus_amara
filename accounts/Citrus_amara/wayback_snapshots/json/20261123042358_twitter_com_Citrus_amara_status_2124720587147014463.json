@@ -1,0 +1,347 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1866458229527764992",
+    "conversation_id": "2124215283913273803",
+    "created_at": "2026-11-23T04:23:58.000Z",
+    "display_text_range": [
+      25,
+      67
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-23T05:23:58.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124720587147014463"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "1904804830537015297",
+          "start": 0,
+          "username": "th0ox1"
+        },
+        {
+          "end": 24,
+          "id": "1961366972",
+          "start": 8,
+          "username": "AmerangelLorenz"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124720587147014463",
+    "in_reply_to_user_id": "1904804830537015297",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124423748392735061",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@th0ox1 @AmerangelLorenz 牢墨民选在哪，，，牢墨直接掀桌子搞政变的。希儿是民选的但是希儿上台后把民主制度破坏了"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 868,
+        "media_key": "3_2124423737164623872",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXt4Ih4a8AAjd2D.jpg",
+        "width": 809
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1866458229527764992",
+        "conversation_id": "2124215283913273803",
+        "created_at": "2026-11-23T04:23:58.000Z",
+        "display_text_range": [
+          25,
+          67
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T05:23:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124720587147014463"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "1904804830537015297",
+              "start": 0,
+              "username": "th0ox1"
+            },
+            {
+              "end": 24,
+              "id": "1961366972",
+              "start": 8,
+              "username": "AmerangelLorenz"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124720587147014463",
+        "in_reply_to_user_id": "1904804830537015297",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124423748392735061",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@th0ox1 @AmerangelLorenz 牢墨民选在哪，，，牢墨直接掀桌子搞政变的。希儿是民选的但是希儿上台后把民主制度破坏了"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124423737164623872"
+          ]
+        },
+        "author_id": "1904804830537015297",
+        "conversation_id": "2124215283913273803",
+        "created_at": "2026-11-22T08:44:26.000Z",
+        "display_text_range": [
+          17,
+          53
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T09:44:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124423748392735061"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1961366972",
+              "start": 0,
+              "username": "AmerangelLorenz"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/3PfOBeV1UB",
+              "end": 77,
+              "expanded_url": "https://x.com/th0ox1/status/2124423748392735061/photo/1",
+              "media_key": "3_2124423737164623872",
+              "start": 54,
+              "url": "https://t.co/3PfOBeV1UB"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124423748392735061",
+        "in_reply_to_user_id": "1961366972",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2124423737164623872"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 4189,
+          "like_count": 75,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124215283913273803",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@AmerangelLorenz 希特勒，墨索里尼都是民选的，日本则是君主立宪\n戈培尔早就替你说过这些话了 https://t.co/3PfOBeV1UB"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-12-10T12:21:43.000Z",
+        "description": "哈夫克医疗部官方账号@HAVVK_CORP \n--\nenby/多意识体/药物滥用/解离障碍\n意识形态混乱。\n---\nπ@Vacue138950\n妹妹@shsh548866\n主人@zqtlovekris99",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 21,
+                "start": 10,
+                "username": "HAVVK_CORP"
+              },
+              {
+                "end": 71,
+                "start": 59,
+                "username": "Vacue138950"
+              },
+              {
+                "end": 85,
+                "start": 74,
+                "username": "shsh548866"
+              },
+              {
+                "end": 102,
+                "start": 88,
+                "username": "zqtlovekris99"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/citrus_amara",
+                "end": 23,
+                "expanded_url": "https://ngl.link/citrus_amara",
+                "start": 0,
+                "url": "https://t.co/V6d8rwB5Rn"
+              }
+            ]
+          }
+        },
+        "id": "1866458229527764992",
+        "is_identity_verified": false,
+        "location": "Zolpidem Union",
+        "most_recent_tweet_id": "2124720587147014463",
+        "name": "苦橙",
+        "pinned_tweet_id": "2096796287257411778",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1866458229527764992/1776605949",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101458415356895232/PefQECbR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1718,
+          "following_count": 1271,
+          "like_count": 21707,
+          "listed_count": 6,
+          "media_count": 477,
+          "tweet_count": 12375
+        },
+        "url": "https://t.co/V6d8rwB5Rn",
+        "username": "Citrus_amara",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-03-26T07:58:09.000Z",
+        "description": "是所有南支纳日纳德纳土纳美纳等等全世界纳粹最亲的爹  法家思想学了吗你就搞棍棒宪政\n身份证  110101193508033019\n地址 大周国新京市西城区西华门大街29号\n血型 AB型",
+        "id": "1904804830537015297",
+        "is_identity_verified": false,
+        "location": "周国",
+        "most_recent_tweet_id": "2124719218440692054",
+        "name": "法家创始人，黑党见到我先磕头认主",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114017991943933952/0mQIjF4a_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 51,
+          "following_count": 479,
+          "like_count": 5598,
+          "listed_count": 0,
+          "media_count": 475,
+          "tweet_count": 1964
+        },
+        "url": "",
+        "username": "th0ox1",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2013-10-14T21:36:03.000Z",
+        "description": "Diputada del PAN por #MiguelHidalgo | La más votada del distrito | Dra. en Admon. y Políticas Públicas e Internacionalista UNAM | Vida, libertad y propiedad 💙",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 35,
+                "start": 21,
+                "tag": "MiguelHidalgo"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "AmericaRangel.mx",
+                "end": 23,
+                "expanded_url": "http://AmericaRangel.mx",
+                "start": 0,
+                "url": "https://t.co/ejqTjqxXBj"
+              }
+            ]
+          }
+        },
+        "id": "1961366972",
+        "is_identity_verified": false,
+        "location": "Ciudad de México",
+        "most_recent_tweet_id": "2124519707768455295",
+        "name": "América Rangel",
+        "pinned_tweet_id": "1797737737300390214",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1961366972/1767829585",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1797765962474942464/JQpw0M2E_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 102822,
+          "following_count": 2898,
+          "like_count": 56901,
+          "listed_count": 303,
+          "media_count": 4047,
+          "tweet_count": 24495
+        },
+        "url": "https://t.co/ejqTjqxXBj",
+        "username": "AmerangelLorenz",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,258 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1866458229527764992",
+    "conversation_id": "2114676898819436963",
+    "created_at": "2026-12-12T03:26:55.000Z",
+    "display_text_range": [
+      14,
+      77
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-12T04:26:55.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131591602883981442"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1296460473559261184",
+          "start": 0,
+          "username": "Mus_Minstrel"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131591602883981442",
+    "in_reply_to_user_id": "1296460473559261184",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131590292092616790",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Mus_Minstrel 嘻嘻，我没吃过别的。我有处方，但我凭什么给你看？\n不过不懂就问，医嘱上说的25mg中，50mg晚到意思是让你一次吃75mg吗？"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1866458229527764992",
+        "conversation_id": "2114676898819436963",
+        "created_at": "2026-12-12T03:26:55.000Z",
+        "display_text_range": [
+          14,
+          77
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-12T04:26:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131591602883981442"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1296460473559261184",
+              "start": 0,
+              "username": "Mus_Minstrel"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131591602883981442",
+        "in_reply_to_user_id": "1296460473559261184",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131590292092616790",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Mus_Minstrel 嘻嘻，我没吃过别的。我有处方，但我凭什么给你看？\n不过不懂就问，医嘱上说的25mg中，50mg晚到意思是让你一次吃75mg吗？"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1296460473559261184",
+        "conversation_id": "2114676898819436963",
+        "created_at": "2026-12-12T03:21:43.000Z",
+        "display_text_range": [
+          14,
+          79
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-12T04:21:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131590292092616790"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1866458229527764992",
+              "start": 0,
+              "username": "Citrus_amara"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131590292092616790",
+        "in_reply_to_user_id": "1866458229527764992",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 3,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131585050454135203",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Citrus_amara 医嘱单上清清楚楚的写着每日75mg用量，你是眼瞎吗，另外你说你不是吸毒可以列你的医嘱单，再说你除了普瑞巴林还吃了啥医嘱单上没说的药"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-12-10T12:21:43.000Z",
+        "description": "哈夫克医疗部官方账号@HAVVK_CORP \n--\nenby/多意识体/药物滥用/解离障碍\n意识形态混乱。\n与我互动就可以互fo了！\n---\nπ@Vacue138950\n妹妹@shsh548866\n主人@zqtlovekris99",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 21,
+                "start": 10,
+                "username": "HAVVK_CORP"
+              },
+              {
+                "end": 84,
+                "start": 72,
+                "username": "Vacue138950"
+              },
+              {
+                "end": 98,
+                "start": 87,
+                "username": "shsh548866"
+              },
+              {
+                "end": 115,
+                "start": 101,
+                "username": "zqtlovekris99"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/citrus_amara",
+                "end": 23,
+                "expanded_url": "https://ngl.link/citrus_amara",
+                "start": 0,
+                "url": "https://t.co/V6d8rwB5Rn"
+              }
+            ]
+          }
+        },
+        "id": "1866458229527764992",
+        "is_identity_verified": false,
+        "location": "Zolpidem Union",
+        "most_recent_tweet_id": "2131591602883981442",
+        "name": "苦橙",
+        "pinned_tweet_id": "2129937102171484194",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1866458229527764992/1776605949",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128730483986935808/a5k_GMIA_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1782,
+          "following_count": 1304,
+          "like_count": 22053,
+          "listed_count": 6,
+          "media_count": 497,
+          "tweet_count": 12710
+        },
+        "url": "https://t.co/V6d8rwB5Rn",
+        "username": "Citrus_amara",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-08-20T14:54:06.000Z",
+        "description": "badass",
+        "id": "1296460473559261184",
+        "is_identity_verified": false,
+        "location": "China",
+        "most_recent_tweet_id": "2131590292092616790",
+        "name": "漩涡醉里",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1858801407996076032/mUYneKxD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5,
+          "following_count": 315,
+          "like_count": 48,
+          "listed_count": 0,
+          "media_count": 60,
+          "tweet_count": 618
+        },
+        "url": "",
+        "username": "Mus_Minstrel",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

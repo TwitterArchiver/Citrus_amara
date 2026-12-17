@@ -1,0 +1,243 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1866458229527764992",
+    "conversation_id": "2131019425113624856",
+    "created_at": "2026-12-10T13:33:18.000Z",
+    "display_text_range": [
+      0,
+      49
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-10T14:33:18.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2131019425113624856"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/Refixxx/status…",
+          "end": 73,
+          "expanded_url": "https://twitter.com/Refixxx/status/2130668481893060653",
+          "start": 50,
+          "url": "https://t.co/DakAZxUVhX"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131019425113624856",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130668481893060653",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我做饭：这是什么切片，这是什么切成，这是什么切片，放到锅里，倒酱油，翻炒翻炒，撒盐，好了可以吃了喵 https://t.co/DakAZxUVhX"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1866458229527764992",
+        "conversation_id": "2131019425113624856",
+        "created_at": "2026-12-10T13:33:18.000Z",
+        "display_text_range": [
+          0,
+          49
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-10T14:33:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2131019425113624856"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Refixxx/status…",
+              "end": 73,
+              "expanded_url": "https://twitter.com/Refixxx/status/2130668481893060653",
+              "start": 50,
+              "url": "https://t.co/DakAZxUVhX"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131019425113624856",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130668481893060653",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我做饭：这是什么切片，这是什么切成，这是什么切片，放到锅里，倒酱油，翻炒翻炒，撒盐，好了可以吃了喵 https://t.co/DakAZxUVhX"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "427197418",
+        "conversation_id": "2130668481893060653",
+        "created_at": "2026-12-09T14:18:46.000Z",
+        "display_text_range": [
+          0,
+          83
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T15:18:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130668481893060653"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2130668481893060653",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 19,
+          "impression_count": 30464,
+          "like_count": 266,
+          "quote_count": 4,
+          "reply_count": 32,
+          "retweet_count": 6
+        },
+        "reply_settings": "everyone",
+        "text": "昨晚刷到一个找不到工作的男娘被金主包养做狗，每天给金主做饭，你妈的一做做五个小时，洗菜还得按照金主指定的方法来做不然重新来，这你妈的是圈养还是找了一个好看的住家菲佣（"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-12-10T12:21:43.000Z",
+        "description": "哈夫克医疗部官方账号@HAVVK_CORP \n--\nenby/多意识体/药物滥用/解离障碍\n意识形态混乱。\n与我互动就可以互fo了！\n---\nπ@Vacue138950\n妹妹@shsh548866\n主人@zqtlovekris99",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 21,
+                "start": 10,
+                "username": "HAVVK_CORP"
+              },
+              {
+                "end": 84,
+                "start": 72,
+                "username": "Vacue138950"
+              },
+              {
+                "end": 98,
+                "start": 87,
+                "username": "shsh548866"
+              },
+              {
+                "end": 115,
+                "start": 101,
+                "username": "zqtlovekris99"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/citrus_amara",
+                "end": 23,
+                "expanded_url": "https://ngl.link/citrus_amara",
+                "start": 0,
+                "url": "https://t.co/V6d8rwB5Rn"
+              }
+            ]
+          }
+        },
+        "id": "1866458229527764992",
+        "is_identity_verified": false,
+        "location": "Zolpidem Union",
+        "most_recent_tweet_id": "2131019425113624856",
+        "name": "苦橙",
+        "pinned_tweet_id": "2129937102171484194",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1866458229527764992/1776605949",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128730483986935808/a5k_GMIA_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1775,
+          "following_count": 1293,
+          "like_count": 22018,
+          "listed_count": 6,
+          "media_count": 494,
+          "tweet_count": 12657
+        },
+        "url": "https://t.co/V6d8rwB5Rn",
+        "username": "Citrus_amara",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2011-12-03T07:10:24.000Z",
+        "description": "Pentax 6*7\nFujifilm gfx 50s\nSony a7m1\nNikon Zfc",
+        "id": "427197418",
+        "is_identity_verified": false,
+        "location": "Minamiboso-shi, Chiba",
+        "most_recent_tweet_id": "2131002695255503270",
+        "name": "何猫",
+        "pinned_tweet_id": "2127374800465408053",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/427197418/1789649982",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2127767045140041728/NutvG5S0_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1037,
+          "following_count": 610,
+          "like_count": 1746,
+          "listed_count": 3,
+          "media_count": 334,
+          "tweet_count": 28442
+        },
+        "url": "",
+        "username": "Refixxx",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

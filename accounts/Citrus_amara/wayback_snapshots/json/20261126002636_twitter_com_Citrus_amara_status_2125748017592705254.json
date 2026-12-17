@@ -1,0 +1,288 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1866458229527764992",
+    "conversation_id": "2125748017592705254",
+    "created_at": "2026-11-26T00:26:36.000Z",
+    "display_text_range": [
+      0,
+      1
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-26T01:26:36.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2125748017592705254"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/i/status/19937…",
+          "end": 25,
+          "expanded_url": "https://twitter.com/i/status/1993770799514485088",
+          "start": 2,
+          "url": "https://t.co/e4c3qEnUKp"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125748017592705254",
+    "lang": "art",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "1993770799514485088",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "🤔 https://t.co/e4c3qEnUKp"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1866458229527764992",
+        "conversation_id": "2125748017592705254",
+        "created_at": "2026-11-26T00:26:36.000Z",
+        "display_text_range": [
+          0,
+          1
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T01:26:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125748017592705254"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/i/status/19937…",
+              "end": 25,
+              "expanded_url": "https://twitter.com/i/status/1993770799514485088",
+              "start": 2,
+              "url": "https://t.co/e4c3qEnUKp"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125748017592705254",
+        "lang": "art",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "1993770799514485088",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "🤔 https://t.co/e4c3qEnUKp"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1420205241404772352",
+        "conversation_id": "1993770799514485088",
+        "created_at": "2025-11-26T19:56:15.000Z",
+        "display_text_range": [
+          0,
+          128
+        ],
+        "edit_controls": {
+          "editable_until": "2025-11-26T20:56:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "1993770799514485088"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "1993770799514485088",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {
+            "urls": [
+              {
+                "display_url": "b23.tv/lQURyQK",
+                "end": 232,
+                "expanded_url": "https://b23.tv/lQURyQK",
+                "start": 209,
+                "url": "https://t.co/isHmshzjqz"
+              }
+            ]
+          },
+          "text": "录了一期介绍我之前的开发者关系工作的视频🎬 \n\n因为发现身边朋友对于这个岗位很感兴趣 毕竟单从岗位名称不能完全了解我们的职能所在😂 且中文互联网暂时没有关于这个岗位的视频介绍 于是就有了这期视频 \n\n视频内容包含了我对于开发者关系职能的理解以及一些就业建议 \n\n比较惭愧的是我认为至今我也只是一个初阶的从业者 所以视频中可能有说错的地方也希望能谅解🙇\n\n【21岁3年工作经验，告诉你什么是开发者关系｜烟波-哔哩哔哩】 https://t.co/isHmshzjqz"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 11,
+          "impression_count": 4958,
+          "like_count": 26,
+          "quote_count": 3,
+          "reply_count": 3,
+          "retweet_count": 4
+        },
+        "reply_settings": "everyone",
+        "text": "录了一期介绍我之前的开发者关系工作的视频🎬 \n\n因为发现身边朋友对于这个岗位很感兴趣 毕竟单从岗位名称不能完全了解我们的职能所在😂 且中文互联网暂时没有关于这个岗位的视频介绍 于是就有了这期视频 \n\n视频内容包含了我对于开发者关系职能的理解以及一些就业建议"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-12-10T12:21:43.000Z",
+        "description": "哈夫克医疗部官方账号@HAVVK_CORP \n--\nenby/多意识体/药物滥用/解离障碍\n意识形态混乱。\n---\nπ@Vacue138950\n妹妹@shsh548866\n主人@zqtlovekris99",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 21,
+                "start": 10,
+                "username": "HAVVK_CORP"
+              },
+              {
+                "end": 71,
+                "start": 59,
+                "username": "Vacue138950"
+              },
+              {
+                "end": 85,
+                "start": 74,
+                "username": "shsh548866"
+              },
+              {
+                "end": 102,
+                "start": 88,
+                "username": "zqtlovekris99"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/citrus_amara",
+                "end": 23,
+                "expanded_url": "https://ngl.link/citrus_amara",
+                "start": 0,
+                "url": "https://t.co/V6d8rwB5Rn"
+              }
+            ]
+          }
+        },
+        "id": "1866458229527764992",
+        "is_identity_verified": false,
+        "location": "Zolpidem Union",
+        "most_recent_tweet_id": "2125748017592705254",
+        "name": "苦橙",
+        "pinned_tweet_id": "2096796287257411778",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1866458229527764992/1776605949",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101458415356895232/PefQECbR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1727,
+          "following_count": 1274,
+          "like_count": 21742,
+          "listed_count": 6,
+          "media_count": 477,
+          "tweet_count": 12410
+        },
+        "url": "https://t.co/V6d8rwB5Rn",
+        "username": "Citrus_amara",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/profile_images/2071876271307390976/kBmsB0-__bigger.jpg",
+          "description": "Memoh",
+          "url": "https://twitter.com/memoh_ai",
+          "user_id": [
+            "2021509446640562176"
+          ]
+        },
+        "created_at": "2021-07-28T02:11:40.000Z",
+        "description": "22 yo.｜MKT & Devrel in @memoh_ai｜Building @WorkWorkOrg｜Drop out Sophomore｜Digital Nomad & Writer & Photoghapher｜Backpacking trip to 21 countries & all of China",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 32,
+                "start": 23,
+                "username": "memoh_ai"
+              },
+              {
+                "end": 54,
+                "start": 42,
+                "username": "WorkWorkOrg"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "yanbowa.ng",
+                "end": 23,
+                "expanded_url": "http://yanbowa.ng",
+                "start": 0,
+                "url": "https://t.co/LIctNgXeI8"
+              }
+            ]
+          }
+        },
+        "id": "1420205241404772352",
+        "is_identity_verified": false,
+        "location": "Shenzhen",
+        "most_recent_tweet_id": "2125717707710517644",
+        "name": "烟波 Yanbo🍡",
+        "pinned_tweet_id": "2120925065806217525",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1420205241404772352/1682784511",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058876241566928896/lTiQJnCP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7137,
+          "following_count": 1997,
+          "like_count": 127610,
+          "listed_count": 44,
+          "media_count": 3383,
+          "tweet_count": 27771
+        },
+        "url": "https://t.co/LIctNgXeI8",
+        "username": "yanbo2004",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

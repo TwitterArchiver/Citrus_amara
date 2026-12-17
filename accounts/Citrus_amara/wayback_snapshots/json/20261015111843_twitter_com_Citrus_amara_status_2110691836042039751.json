@@ -1,0 +1,282 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1866458229527764992",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Science",
+          "id": "854692455005921281",
+          "name": "Science"
+        }
+      }
+    ],
+    "conversation_id": "2110691836042039751",
+    "created_at": "2026-10-15T11:18:43.000Z",
+    "display_text_range": [
+      0,
+      54
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-15T12:18:43.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2110691836042039751"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/8yellowmika8/s…",
+          "end": 78,
+          "expanded_url": "https://twitter.com/8yellowmika8/status/2110576023339450695",
+          "start": 55,
+          "url": "https://t.co/W5Xomynk1p"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110691836042039751",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110576023339450695",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "其实用品牌代替药物名称在临床上也很常见\n相比复方氨酚烷胺、唑吡坦这种充满化学味的名字，显然感康和思诺思更好念 https://t.co/W5Xomynk1p"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1866458229527764992",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Science",
+              "id": "854692455005921281",
+              "name": "Science"
+            }
+          }
+        ],
+        "conversation_id": "2110691836042039751",
+        "created_at": "2026-10-15T11:18:43.000Z",
+        "display_text_range": [
+          0,
+          54
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T12:18:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110691836042039751"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/8yellowmika8/s…",
+              "end": 78,
+              "expanded_url": "https://twitter.com/8yellowmika8/status/2110576023339450695",
+              "start": 55,
+              "url": "https://t.co/W5Xomynk1p"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110691836042039751",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110576023339450695",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "其实用品牌代替药物名称在临床上也很常见\n相比复方氨酚烷胺、唑吡坦这种充满化学味的名字，显然感康和思诺思更好念 https://t.co/W5Xomynk1p"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2012905258792701952",
+        "conversation_id": "2110576023339450695",
+        "created_at": "2026-10-15T03:38:31.000Z",
+        "display_text_range": [
+          0,
+          68
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T04:38:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110576023339450695"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2110576023339450695",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 1322,
+          "like_count": 27,
+          "quote_count": 1,
+          "reply_count": 6,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "用品牌代替药物名称在药圈似乎很常见\n比如用感康代替感康的复方烷胺 \n用盐野义代替盐野义的单方右美沙芬\n我觉得蛮奇怪 \n这样不好用也不准确"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-12-10T12:21:43.000Z",
+        "description": "已老实。\n哈夫克医疗部官方账号@HAVVK_CORP \n--\n皮下苦橙\n---\nπ@Vacue138950\n妹妹@shsh548866\n主人@zqtlovekris99",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 26,
+                "start": 15,
+                "username": "HAVVK_CORP"
+              },
+              {
+                "end": 53,
+                "start": 41,
+                "username": "Vacue138950"
+              },
+              {
+                "end": 67,
+                "start": 56,
+                "username": "shsh548866"
+              },
+              {
+                "end": 84,
+                "start": 70,
+                "username": "zqtlovekris99"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/citrus_amara",
+                "end": 23,
+                "expanded_url": "https://ngl.link/citrus_amara",
+                "start": 0,
+                "url": "https://t.co/V6d8rwB5Rn"
+              }
+            ]
+          }
+        },
+        "id": "1866458229527764992",
+        "is_identity_verified": false,
+        "location": "Zolpidem Union",
+        "most_recent_tweet_id": "2110691836042039751",
+        "name": "苦橙",
+        "pinned_tweet_id": "2096796287257411778",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1866458229527764992/1776605949",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101458415356895232/PefQECbR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1680,
+          "following_count": 1216,
+          "like_count": 21478,
+          "listed_count": 5,
+          "media_count": 475,
+          "tweet_count": 12205
+        },
+        "url": "https://t.co/V6d8rwB5Rn",
+        "username": "Citrus_amara",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-01-18T15:09:59.000Z",
+        "description": "=猫脸",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "marshmallow-qa.com/ss2yb4t8nvb5tp…",
+                "end": 23,
+                "expanded_url": "https://marshmallow-qa.com/ss2yb4t8nvb5tpq?t=oPHow7&utm_medium=twitter&utm_source=promotion",
+                "start": 0,
+                "url": "https://t.co/ZkdzXxTwDy"
+              }
+            ]
+          }
+        },
+        "id": "2012905258792701952",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2110684392968655254",
+        "name": "NekoFace8🇦🇶",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2017973571101057024/lEAastD9_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 151,
+          "following_count": 190,
+          "like_count": 2846,
+          "listed_count": 0,
+          "media_count": 38,
+          "tweet_count": 1846
+        },
+        "url": "https://t.co/ZkdzXxTwDy",
+        "username": "8yellowmika8",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

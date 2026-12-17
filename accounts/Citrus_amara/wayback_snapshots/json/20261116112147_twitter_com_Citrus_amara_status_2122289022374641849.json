@@ -1,0 +1,408 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2122289008353091584"
+      ]
+    },
+    "author_id": "1866458229527764992",
+    "conversation_id": "2122022615766180212",
+    "created_at": "2026-11-16T11:21:47.000Z",
+    "display_text_range": [
+      17,
+      27
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-16T12:21:47.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122289022374641849"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1947632725009059840",
+          "start": 0,
+          "username": "coastalchronics"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/LiJYr9x4Zz",
+          "end": 51,
+          "expanded_url": "https://x.com/Citrus_amara/status/2122289022374641849/photo/1",
+          "media_key": "3_2122289008353091584",
+          "start": 28,
+          "url": "https://t.co/LiJYr9x4Zz"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122289022374641849",
+    "in_reply_to_user_id": "1947632725009059840",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "3_2122289008353091584"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122022615766180212",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@coastalchronics Try this.😋 https://t.co/LiJYr9x4Zz"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 450,
+        "media_key": "3_2122289008353091584",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXPim9WaIAAjsDO.jpg",
+        "width": 600
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2122289008353091584"
+          ]
+        },
+        "author_id": "1866458229527764992",
+        "conversation_id": "2122022615766180212",
+        "created_at": "2026-11-16T11:21:47.000Z",
+        "display_text_range": [
+          17,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T12:21:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122289022374641849"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1947632725009059840",
+              "start": 0,
+              "username": "coastalchronics"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/LiJYr9x4Zz",
+              "end": 51,
+              "expanded_url": "https://x.com/Citrus_amara/status/2122289022374641849/photo/1",
+              "media_key": "3_2122289008353091584",
+              "start": 28,
+              "url": "https://t.co/LiJYr9x4Zz"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122289022374641849",
+        "in_reply_to_user_id": "1947632725009059840",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2122289008353091584"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122022615766180212",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@coastalchronics Try this.😋 https://t.co/LiJYr9x4Zz"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1947632725009059840",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Television shows from around the world",
+              "id": "3",
+              "name": "TV Shows"
+            },
+            "entity": {
+              "description": "Stan Smith is a CIA agent painfully dedicated to homeland security. His home life includes doting wife Francine, a ditzy housewife, liberal daughter Hayley and socially awkward teenaged son Steve. Also living in the family's Langley Falls, Va., home are Klaus, a goldfish with the brain of an East German Olympic ski jumper, and Roger, an escaped alien from Area 51, who Stan houses in defiance of his employer due to owing Roger a \"life debt.\" Sounds just like the typical American family, right? Maybe not.",
+              "id": "10000614453",
+              "name": "American Dad"
+            }
+          },
+          {
+            "domain": {
+              "description": "Television shows from around the world",
+              "id": "3",
+              "name": "TV Shows"
+            },
+            "entity": {
+              "description": "Stan Smith is a CIA agent painfully dedicated to homeland security. His home life includes doting wife Francine, a ditzy housewife, liberal daughter Hayley and socially awkward teenaged son Steve. Also living in the family's Langley Falls, Va., home are Klaus, a goldfish with the brain of an East German Olympic ski jumper, and Roger, an escaped alien from Area 51, who Stan houses in defiance of his employer due to owing Roger a `life debt'. Sounds just like the typical American family, right? Maybe not.",
+              "id": "10027336408",
+              "name": "American Dad!"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Television",
+              "id": "1072937043393560576",
+              "name": "Television"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1280883418876665857",
+              "name": "American Dad"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1281311445355905024",
+              "name": "Comedy TV"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1281311833593282560",
+              "name": "Adult animation"
+            }
+          },
+          {
+            "domain": {
+              "description": "For global/conceptual TV shows without localization.",
+              "id": "172",
+              "name": "Global TV Show"
+            },
+            "entity": {
+              "id": "1280883418876665857",
+              "name": "American Dad"
+            }
+          }
+        ],
+        "conversation_id": "2122022615766180212",
+        "created_at": "2026-11-15T17:43:11.000Z",
+        "display_text_range": [
+          0,
+          260
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T18:43:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122022615766180212"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2122022615766180212",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 17,
+          "impression_count": 12874,
+          "like_count": 203,
+          "quote_count": 7,
+          "reply_count": 30,
+          "retweet_count": 16
+        },
+        "reply_settings": "everyone",
+        "text": "What’s best for cold symptoms, Xanax, crack or opioids?\n\nHave a cold so I wasn’t sure if I should take some Xanax to sleep if off or if I should take oxy to cure the sore throat or if I should take crack bc I saw Stan on American dad uses it for cold medicine."
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-12-10T12:21:43.000Z",
+        "description": "已老实。\n哈夫克医疗部官方账号@HAVVK_CORP \n--\n皮下苦橙\n---\nπ@Vacue138950\n妹妹@shsh548866\n主人@zqtlovekris99",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 26,
+                "start": 15,
+                "username": "HAVVK_CORP"
+              },
+              {
+                "end": 53,
+                "start": 41,
+                "username": "Vacue138950"
+              },
+              {
+                "end": 67,
+                "start": 56,
+                "username": "shsh548866"
+              },
+              {
+                "end": 84,
+                "start": 70,
+                "username": "zqtlovekris99"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/citrus_amara",
+                "end": 23,
+                "expanded_url": "https://ngl.link/citrus_amara",
+                "start": 0,
+                "url": "https://t.co/V6d8rwB5Rn"
+              }
+            ]
+          }
+        },
+        "id": "1866458229527764992",
+        "is_identity_verified": false,
+        "location": "Zolpidem Union",
+        "most_recent_tweet_id": "2122289022374641849",
+        "name": "苦橙",
+        "pinned_tweet_id": "2096796287257411778",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1866458229527764992/1776605949",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101458415356895232/PefQECbR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1698,
+          "following_count": 1230,
+          "like_count": 21614,
+          "listed_count": 6,
+          "media_count": 476,
+          "tweet_count": 12298
+        },
+        "url": "https://t.co/V6d8rwB5Rn",
+        "username": "Citrus_amara",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-07-22T12:20:17.000Z",
+        "description": "shedrtwt . im 27 !!!; cw:50kg 167cm³ . pro recovery!!) whimsy ; esfj sp2w3\nhttps://t.co/hd1Y2D7Quq",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "t.me/Mainman345",
+                "end": 98,
+                "expanded_url": "http://t.me/Mainman345",
+                "start": 75,
+                "url": "https://t.co/hd1Y2D7Quq"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "discord.gg/RQ9Hc6FhBh",
+                "end": 23,
+                "expanded_url": "https://discord.gg/RQ9Hc6FhBh",
+                "start": 0,
+                "url": "https://t.co/3kwIIRheA2"
+              }
+            ]
+          }
+        },
+        "id": "1947632725009059840",
+        "is_identity_verified": false,
+        "location": "he/him; lw:35kg",
+        "most_recent_tweet_id": "2122023065219424732",
+        "name": "𝘾𝙤𝙖𝙨𝙩𝙖𝙡 𝘾𝙝𝙧𝙤𝙣𝙞𝙘𝙨",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1947632725009059840/1778264057",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2052850438383210504/82nAjjAj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 630,
+          "following_count": 1598,
+          "like_count": 958,
+          "listed_count": 0,
+          "media_count": 76,
+          "tweet_count": 239
+        },
+        "url": "https://t.co/3kwIIRheA2",
+        "username": "coastalchronics",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

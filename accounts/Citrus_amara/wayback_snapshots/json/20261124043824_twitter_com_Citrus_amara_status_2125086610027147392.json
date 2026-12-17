@@ -1,0 +1,302 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1866458229527764992",
+    "conversation_id": "2124549024418292040",
+    "created_at": "2026-11-24T04:38:24.000Z",
+    "display_text_range": [
+      9,
+      86
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-24T05:38:24.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125086610027147392"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "1968644513452408832",
+          "start": 0,
+          "username": "Methy1a"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125086610027147392",
+    "in_reply_to_user_id": "1968644513452408832",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124549024418292040",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Methy1a 不幸的，由于中国对普瑞巴林、可待因和右美沙芬的管制过于严格，很多Oder已经转向滥用管制药品或未列管化学品。也有一部分oder在吃完全没有精神活性的药物。"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 480,
+        "media_key": "16_2124549016784674816",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HXvqEw1bIAA0vUI.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HXvqEw1bIAA0vUI.mp4"
+          }
+        ],
+        "width": 480
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1866458229527764992",
+        "conversation_id": "2124549024418292040",
+        "created_at": "2026-11-24T04:38:24.000Z",
+        "display_text_range": [
+          9,
+          86
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T05:38:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125086610027147392"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1968644513452408832",
+              "start": 0,
+              "username": "Methy1a"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125086610027147392",
+        "in_reply_to_user_id": "1968644513452408832",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124549024418292040",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Methy1a 不幸的，由于中国对普瑞巴林、可待因和右美沙芬的管制过于严格，很多Oder已经转向滥用管制药品或未列管化学品。也有一部分oder在吃完全没有精神活性的药物。"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2124549016784674816"
+          ]
+        },
+        "author_id": "1968644513452408832",
+        "conversation_id": "2124549024418292040",
+        "created_at": "2026-11-22T17:02:14.000Z",
+        "display_text_range": [
+          0,
+          101
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T18:02:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124549024418292040"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 81,
+              "start": 76,
+              "tag": "普瑞巴林"
+            },
+            {
+              "end": 86,
+              "start": 82,
+              "tag": "可待因"
+            },
+            {
+              "end": 92,
+              "start": 87,
+              "tag": "右美沙芬"
+            },
+            {
+              "end": 101,
+              "start": 93,
+              "tag": "우울계_𝕏친소"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/L25OEBk3oI",
+              "end": 125,
+              "expanded_url": "https://x.com/Methy1a/status/2124549024418292040/photo/1",
+              "media_key": "16_2124549016784674816",
+              "start": 102,
+              "url": "https://t.co/L25OEBk3oI"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124549024418292040",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "16_2124549016784674816"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 1095,
+          "like_count": 37,
+          "quote_count": 1,
+          "reply_count": 5,
+          "retweet_count": 5
+        },
+        "reply_settings": "everyone",
+        "text": "東アジアのOD界隈って国ごとに主流の薬やノリも違うんかな？\n\n中国・韓国・台湾のODer調子どう？\n\n🇨🇳🇰🇷🇹🇼 欢迎交流！한국 친구들도 환영!\n\n#普瑞巴林 #可待因 #右美沙芬 #우울계_𝕏친소 https://t.co/L25OEBk3oI"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-12-10T12:21:43.000Z",
+        "description": "哈夫克医疗部官方账号@HAVVK_CORP \n--\nenby/多意识体/药物滥用/解离障碍\n意识形态混乱。\n---\nπ@Vacue138950\n妹妹@shsh548866\n主人@zqtlovekris99",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 21,
+                "start": 10,
+                "username": "HAVVK_CORP"
+              },
+              {
+                "end": 71,
+                "start": 59,
+                "username": "Vacue138950"
+              },
+              {
+                "end": 85,
+                "start": 74,
+                "username": "shsh548866"
+              },
+              {
+                "end": 102,
+                "start": 88,
+                "username": "zqtlovekris99"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/citrus_amara",
+                "end": 23,
+                "expanded_url": "https://ngl.link/citrus_amara",
+                "start": 0,
+                "url": "https://t.co/V6d8rwB5Rn"
+              }
+            ]
+          }
+        },
+        "id": "1866458229527764992",
+        "is_identity_verified": false,
+        "location": "Zolpidem Union",
+        "most_recent_tweet_id": "2125086610027147392",
+        "name": "苦橙",
+        "pinned_tweet_id": "2096796287257411778",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1866458229527764992/1776605949",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101458415356895232/PefQECbR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1719,
+          "following_count": 1272,
+          "like_count": 21716,
+          "listed_count": 6,
+          "media_count": 477,
+          "tweet_count": 12385
+        },
+        "url": "https://t.co/V6d8rwB5Rn",
+        "username": "Citrus_amara",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-09-18T11:53:41.000Z",
+        "description": "黒い音と電子音 / Bloomer / Psychonaut/0D",
+        "id": "1968644513452408832",
+        "is_identity_verified": false,
+        "location": "Tokyo",
+        "most_recent_tweet_id": "2125042787343270051",
+        "name": "Bugoma1y",
+        "pinned_tweet_id": "2108538094500847827",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1968644513452408832/1791969186",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110297788764585984/nn8UnvYg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 98,
+          "following_count": 248,
+          "like_count": 1185,
+          "listed_count": 5,
+          "media_count": 62,
+          "tweet_count": 468
+        },
+        "url": "",
+        "username": "Methy1a",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

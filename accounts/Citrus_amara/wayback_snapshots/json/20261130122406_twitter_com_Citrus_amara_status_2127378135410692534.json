@@ -1,0 +1,318 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1866458229527764992",
+    "conversation_id": "2127378135410692534",
+    "created_at": "2026-11-30T12:24:06.000Z",
+    "display_text_range": [
+      0,
+      8
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-30T13:24:06.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2127378135410692534"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/Chinese404new/…",
+          "end": 32,
+          "expanded_url": "https://twitter.com/Chinese404new/status/2126975704692613233",
+          "start": 9,
+          "url": "https://t.co/uAvEk324N5"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127378135410692534",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126975704692613233",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我要看到血流成河 https://t.co/uAvEk324N5"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2346,
+        "media_key": "3_2126975676955713536",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYSJG-bXYAAfHBR.jpg",
+        "width": 1260
+      },
+      {
+        "height": 2345,
+        "media_key": "3_2126975688146026496",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYSJHoHWAAACbGf.jpg",
+        "width": 1260
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1866458229527764992",
+        "conversation_id": "2127378135410692534",
+        "created_at": "2026-11-30T12:24:06.000Z",
+        "display_text_range": [
+          0,
+          8
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T13:24:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127378135410692534"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Chinese404new/…",
+              "end": 32,
+              "expanded_url": "https://twitter.com/Chinese404new/status/2126975704692613233",
+              "start": 9,
+              "url": "https://t.co/uAvEk324N5"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127378135410692534",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126975704692613233",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我要看到血流成河 https://t.co/uAvEk324N5"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126975676955713536",
+            "3_2126975688146026496"
+          ]
+        },
+        "author_id": "2090098364562214912",
+        "conversation_id": "2126975704692613233",
+        "created_at": "2026-11-29T09:44:59.000Z",
+        "display_text_range": [
+          0,
+          84
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T10:44:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126975704692613233"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 65,
+              "id": "2117950065293844480",
+              "start": 54,
+              "username": "LgbtEsuERC"
+            },
+            {
+              "end": 78,
+              "id": "1943276379451330563",
+              "start": 67,
+              "username": "MingQiSJDY"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/XbmV8TsFxo",
+              "end": 108,
+              "expanded_url": "https://x.com/Chinese404new/status/2126975704692613233/photo/1",
+              "media_key": "3_2126975676955713536",
+              "start": 85,
+              "url": "https://t.co/XbmV8TsFxo"
+            },
+            {
+              "display_url": "pic.x.com/XbmV8TsFxo",
+              "end": 108,
+              "expanded_url": "https://x.com/Chinese404new/status/2126975704692613233/photo/2",
+              "media_key": "3_2126975688146026496",
+              "start": 85,
+              "url": "https://t.co/XbmV8TsFxo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126975704692613233",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2126975676955713536"
+          },
+          {
+            "media_key": "3_2126975688146026496"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 42,
+          "impression_count": 23994,
+          "like_count": 299,
+          "quote_count": 11,
+          "reply_count": 29,
+          "retweet_count": 49
+        },
+        "reply_settings": "everyone",
+        "text": "各位，全网收集唐毓文的犯罪证据\n启明星璇目前正筹备向唐毓文所就读大学写举报信，如果你有唐毓文的犯罪证据可向\n@LgbtEsuERC \n@MingQiSJDY \n进行投稿 https://t.co/XbmV8TsFxo"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-12-10T12:21:43.000Z",
+        "description": "哈夫克医疗部官方账号@HAVVK_CORP \n--\nenby/多意识体/药物滥用/解离障碍\n意识形态混乱。\n与我互动就可以互fo了！\n---\nπ@Vacue138950\n妹妹@shsh548866\n主人@zqtlovekris99",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 21,
+                "start": 10,
+                "username": "HAVVK_CORP"
+              },
+              {
+                "end": 84,
+                "start": 72,
+                "username": "Vacue138950"
+              },
+              {
+                "end": 98,
+                "start": 87,
+                "username": "shsh548866"
+              },
+              {
+                "end": 115,
+                "start": 101,
+                "username": "zqtlovekris99"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/citrus_amara",
+                "end": 23,
+                "expanded_url": "https://ngl.link/citrus_amara",
+                "start": 0,
+                "url": "https://t.co/V6d8rwBDGV"
+              }
+            ]
+          }
+        },
+        "id": "1866458229527764992",
+        "is_identity_verified": false,
+        "location": "Zolpidem Union",
+        "most_recent_tweet_id": "2127378135410692534",
+        "name": "苦橙",
+        "pinned_tweet_id": "2096796287257411778",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1866458229527764992/1776605949",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101458415356895232/PefQECbR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1731,
+          "following_count": 1281,
+          "like_count": 21808,
+          "listed_count": 6,
+          "media_count": 479,
+          "tweet_count": 12459
+        },
+        "url": "https://t.co/V6d8rwBDGV",
+        "username": "Citrus_amara",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-19T15:29:06.000Z",
+        "description": "此号将于7日后注销，可关注新号@PRCMTF0721",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 26,
+                "start": 15,
+                "username": "PRCMTF0721"
+              }
+            ]
+          }
+        },
+        "id": "2090098364562214912",
+        "is_identity_verified": false,
+        "location": "你认为在哪就在哪",
+        "most_recent_tweet_id": "2127372382465585505",
+        "name": "愿海莲🦅🏳️‍⚧️",
+        "pinned_tweet_id": "2127263644148785499",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2090098364562214912/1795888202",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123970309678075905/2q2pf7yQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 507,
+          "following_count": 784,
+          "like_count": 17119,
+          "listed_count": 1,
+          "media_count": 206,
+          "tweet_count": 3371
+        },
+        "url": "",
+        "username": "Chinese404new",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

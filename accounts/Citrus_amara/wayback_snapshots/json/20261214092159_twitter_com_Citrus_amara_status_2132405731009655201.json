@@ -1,0 +1,289 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1866458229527764992",
+    "conversation_id": "2132405731009655201",
+    "created_at": "2026-12-14T09:21:59.000Z",
+    "display_text_range": [
+      0,
+      6
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-14T10:21:59.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2132405731009655201"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/misumikaede3/s…",
+          "end": 30,
+          "expanded_url": "https://twitter.com/misumikaede3/status/2132129924307919224",
+          "start": 7,
+          "url": "https://t.co/icxXybCJxj"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132405731009655201",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2132129924307919224",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "互联网奇观之 https://t.co/icxXybCJxj"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1866458229527764992",
+        "conversation_id": "2132405731009655201",
+        "created_at": "2026-12-14T09:21:59.000Z",
+        "display_text_range": [
+          0,
+          6
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-14T10:21:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2132405731009655201"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/misumikaede3/s…",
+              "end": 30,
+              "expanded_url": "https://twitter.com/misumikaede3/status/2132129924307919224",
+              "start": 7,
+              "url": "https://t.co/icxXybCJxj"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132405731009655201",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132129924307919224",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "互联网奇观之 https://t.co/icxXybCJxj"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1802704441961017344",
+        "conversation_id": "2132129924307919224",
+        "created_at": "2026-12-13T15:06:01.000Z",
+        "display_text_range": [
+          0,
+          2
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-13T16:06:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2132129924307919224"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/asaltfishes/st…",
+              "end": 26,
+              "expanded_url": "https://twitter.com/asaltfishes/status/2132036070166729014",
+              "start": 3,
+              "url": "https://t.co/bAqJsVeLFl"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132129924307919224",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1256,
+          "like_count": 17,
+          "quote_count": 5,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132036070166729014",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "枫！ https://t.co/bAqJsVeLFl"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-12-10T12:21:43.000Z",
+        "description": "哈夫克医疗部官方账号@HAVVK_CORP \n--\nenby/多意识体/药物滥用/解离障碍\n意识形态混乱。\n与我互动就可以互fo了！\n---\nπ@Vacue138950\n妹妹@shsh548866\n主人@zqtlovekris99",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 21,
+                "start": 10,
+                "username": "HAVVK_CORP"
+              },
+              {
+                "end": 84,
+                "start": 72,
+                "username": "Vacue138950"
+              },
+              {
+                "end": 98,
+                "start": 87,
+                "username": "shsh548866"
+              },
+              {
+                "end": 115,
+                "start": 101,
+                "username": "zqtlovekris99"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/citrus_amara",
+                "end": 23,
+                "expanded_url": "https://ngl.link/citrus_amara",
+                "start": 0,
+                "url": "https://t.co/V6d8rwB5Rn"
+              }
+            ]
+          }
+        },
+        "id": "1866458229527764992",
+        "is_identity_verified": false,
+        "location": "Zolpidem Union",
+        "most_recent_tweet_id": "2132405731009655201",
+        "name": "苦橙",
+        "pinned_tweet_id": "2129937102171484194",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1866458229527764992/1776605949",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128730483986935808/a5k_GMIA_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1784,
+          "following_count": 1314,
+          "like_count": 22101,
+          "listed_count": 7,
+          "media_count": 500,
+          "tweet_count": 12794
+        },
+        "url": "https://t.co/V6d8rwB5Rn",
+        "username": "Citrus_amara",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-06-17T14:06:56.000Z",
+        "description": "20+ AuDHD BPD🌪️ enby 🍥 2025.11.14 oder💊\n精神状态奇异 政治倾向奇特 想成为不走极端的人\n🐱：@bolckAshley @RenChanXoX @kurokisama_TvT @whw8964001 @Science_010",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 78,
+                "start": 66,
+                "username": "bolckAshley"
+              },
+              {
+                "end": 90,
+                "start": 79,
+                "username": "RenChanXoX"
+              },
+              {
+                "end": 106,
+                "start": 91,
+                "username": "kurokisama_TvT"
+              },
+              {
+                "end": 118,
+                "start": 107,
+                "username": "whw8964001"
+              },
+              {
+                "end": 131,
+                "start": 119,
+                "username": "Science_010"
+              }
+            ]
+          }
+        },
+        "id": "1802704441961017344",
+        "is_identity_verified": false,
+        "location": "燃素与以太之地",
+        "most_recent_tweet_id": "2132404768219996450",
+        "name": "三角枫🏳️‍⚧️#井宿三",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1802704441961017344/1780659040",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128861710715174912/u9J4lV7V_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2137,
+          "following_count": 1487,
+          "like_count": 48778,
+          "listed_count": 6,
+          "media_count": 501,
+          "tweet_count": 16486
+        },
+        "url": "",
+        "username": "misumikaede3",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

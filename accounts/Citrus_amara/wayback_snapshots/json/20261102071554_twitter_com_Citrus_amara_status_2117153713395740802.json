@@ -1,0 +1,284 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1866458229527764992",
+    "conversation_id": "2113237250385350959",
+    "created_at": "2026-11-02T07:15:54.000Z",
+    "display_text_range": [
+      15,
+      44
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-02T08:15:54.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117153713395740802"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1566598771160793088",
+          "start": 0,
+          "username": "MaruyamaKaeru"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117153713395740802",
+    "in_reply_to_user_id": "1566598771160793088",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117149779390038353",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@MaruyamaKaeru 我感觉没有，不过大部分跨儿都会认为chaser是顺性别吧？"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1866458229527764992",
+        "conversation_id": "2113237250385350959",
+        "created_at": "2026-11-02T07:15:54.000Z",
+        "display_text_range": [
+          15,
+          44
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T08:15:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117153713395740802"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1566598771160793088",
+              "start": 0,
+              "username": "MaruyamaKaeru"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117153713395740802",
+        "in_reply_to_user_id": "1566598771160793088",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117149779390038353",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@MaruyamaKaeru 我感觉没有，不过大部分跨儿都会认为chaser是顺性别吧？"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1566598771160793088",
+        "conversation_id": "2113237250385350959",
+        "created_at": "2026-11-02T07:00:16.000Z",
+        "display_text_range": [
+          14,
+          81
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T08:00:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117149779390038353"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1866458229527764992",
+              "start": 0,
+              "username": "Citrus_amara"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117149779390038353",
+        "in_reply_to_user_id": "1866458229527764992",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 6,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113237250385350959",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Citrus_amara 话说我一直没懂，chaser有固定性别吗（？），固定是男的女的或者顺性别。\n跨儿和酷儿可以是某种跨儿chaser吗（？\n还是只是个描述"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-12-10T12:21:43.000Z",
+        "description": "已老实。\n哈夫克医疗部官方账号@HAVVK_CORP \n--\n皮下苦橙\n---\nπ@Vacue138950\n妹妹@shsh548866\n主人@zqtlovekris99",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 26,
+                "start": 15,
+                "username": "HAVVK_CORP"
+              },
+              {
+                "end": 53,
+                "start": 41,
+                "username": "Vacue138950"
+              },
+              {
+                "end": 67,
+                "start": 56,
+                "username": "shsh548866"
+              },
+              {
+                "end": 84,
+                "start": 70,
+                "username": "zqtlovekris99"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/citrus_amara",
+                "end": 23,
+                "expanded_url": "https://ngl.link/citrus_amara",
+                "start": 0,
+                "url": "https://t.co/V6d8rwB5Rn"
+              }
+            ]
+          }
+        },
+        "id": "1866458229527764992",
+        "is_identity_verified": false,
+        "location": "Zolpidem Union",
+        "most_recent_tweet_id": "2117153713395740802",
+        "name": "苦橙",
+        "pinned_tweet_id": "2096796287257411778",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1866458229527764992/1776605949",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101458415356895232/PefQECbR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1687,
+          "following_count": 1223,
+          "like_count": 21596,
+          "listed_count": 5,
+          "media_count": 475,
+          "tweet_count": 12265
+        },
+        "url": "https://t.co/V6d8rwB5Rn",
+        "username": "Citrus_amara",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-09-05T01:27:51.000Z",
+        "description": "🐸蛙/咖啡/She/They 🏳️‍⚧️MtX/酷儿/激素服用中 🍥04年/17年HRT 🧠BPD 👁️OD 🖤神秘neet族 💛邪恶裸体暴露账号@CaffFrog \n💍爱人@shudesu00  😺闺蜜@Tsuki_NekoY 🍁姐妹@aki_yinQ",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 82,
+                "start": 73,
+                "username": "CaffFrog"
+              },
+              {
+                "end": 97,
+                "start": 87,
+                "username": "shudesu00"
+              },
+              {
+                "end": 114,
+                "start": 102,
+                "username": "Tsuki_NekoY"
+              },
+              {
+                "end": 127,
+                "start": 118,
+                "username": "aki_yinQ"
+              }
+            ]
+          }
+        },
+        "id": "1566598771160793088",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2117149779390038353",
+        "name": "wako",
+        "pinned_tweet_id": "2097047080758091986",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1566598771160793088/1781587517",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2066753837030060032/0o_5RUn4_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 157,
+          "following_count": 177,
+          "like_count": 8224,
+          "listed_count": 0,
+          "media_count": 312,
+          "tweet_count": 1918
+        },
+        "url": "",
+        "username": "MaruyamaKaeru",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

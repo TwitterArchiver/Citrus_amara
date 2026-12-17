@@ -1,0 +1,373 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2126235257322295297"
+      ],
+      "media_source_tweet_id": [
+        "2126235333142667566"
+      ]
+    },
+    "author_id": "1866458229527764992",
+    "conversation_id": "2126823042026483742",
+    "created_at": "2026-11-28T23:38:22.000Z",
+    "display_text_range": [
+      0,
+      52
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-29T00:38:22.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126823042026483742"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "2122521799833559040",
+          "start": 3,
+          "username": "SOFTFUZZYMAN505"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/1uLfL1Yh2a",
+          "end": 52,
+          "expanded_url": "https://x.com/SOFTFUZZYMAN505/status/2126235333142667566/photo/1",
+          "media_key": "3_2126235257322295297",
+          "start": 29,
+          "url": "https://t.co/1uLfL1Yh2a"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126823042026483742",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2126235257322295297"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 90
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126235333142667566",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @SOFTFUZZYMAN505: 创伤memes https://t.co/1uLfL1Yh2a"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4096,
+        "media_key": "3_2126235257322295297",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYHns4WbUAEBET1.jpg",
+        "width": 4096
+      },
+      {
+        "height": 2634,
+        "media_key": "3_2126235276230217728",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYHnt-ybUAAhYxi.jpg",
+        "width": 4096
+      },
+      {
+        "height": 3509,
+        "media_key": "3_2126235294311882752",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYHnvCJboAAm-Yb.jpg",
+        "width": 4096
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2126235314989776896",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYHnwPLbQAAPvDh.jpg",
+        "width": 3113
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126235257322295297"
+          ],
+          "media_source_tweet_id": [
+            "2126235333142667566"
+          ]
+        },
+        "author_id": "1866458229527764992",
+        "conversation_id": "2126823042026483742",
+        "created_at": "2026-11-28T23:38:22.000Z",
+        "display_text_range": [
+          0,
+          52
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T00:38:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126823042026483742"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "2122521799833559040",
+              "start": 3,
+              "username": "SOFTFUZZYMAN505"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/1uLfL1Yh2a",
+              "end": 52,
+              "expanded_url": "https://x.com/SOFTFUZZYMAN505/status/2126235333142667566/photo/1",
+              "media_key": "3_2126235257322295297",
+              "start": 29,
+              "url": "https://t.co/1uLfL1Yh2a"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126823042026483742",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2126235257322295297"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 90
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126235333142667566",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @SOFTFUZZYMAN505: 创伤memes https://t.co/1uLfL1Yh2a"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126235257322295297",
+            "3_2126235276230217728",
+            "3_2126235294311882752",
+            "3_2126235314989776896"
+          ]
+        },
+        "author_id": "2122521799833559040",
+        "conversation_id": "2126235333142667566",
+        "created_at": "2026-11-27T08:43:01.000Z",
+        "display_text_range": [
+          0,
+          7
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T09:43:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126235333142667566"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/1uLfL1Yh2a",
+              "end": 31,
+              "expanded_url": "https://x.com/SOFTFUZZYMAN505/status/2126235333142667566/photo/1",
+              "media_key": "3_2126235257322295297",
+              "start": 8,
+              "url": "https://t.co/1uLfL1Yh2a"
+            },
+            {
+              "display_url": "pic.x.com/1uLfL1Yh2a",
+              "end": 31,
+              "expanded_url": "https://x.com/SOFTFUZZYMAN505/status/2126235333142667566/photo/2",
+              "media_key": "3_2126235276230217728",
+              "start": 8,
+              "url": "https://t.co/1uLfL1Yh2a"
+            },
+            {
+              "display_url": "pic.x.com/1uLfL1Yh2a",
+              "end": 31,
+              "expanded_url": "https://x.com/SOFTFUZZYMAN505/status/2126235333142667566/photo/3",
+              "media_key": "3_2126235294311882752",
+              "start": 8,
+              "url": "https://t.co/1uLfL1Yh2a"
+            },
+            {
+              "display_url": "pic.x.com/1uLfL1Yh2a",
+              "end": 31,
+              "expanded_url": "https://x.com/SOFTFUZZYMAN505/status/2126235333142667566/photo/4",
+              "media_key": "3_2126235314989776896",
+              "start": 8,
+              "url": "https://t.co/1uLfL1Yh2a"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126235333142667566",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2126235257322295297"
+          },
+          {
+            "media_key": "3_2126235276230217728"
+          },
+          {
+            "media_key": "3_2126235294311882752"
+          },
+          {
+            "media_key": "3_2126235314989776896"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 152,
+          "impression_count": 20507,
+          "like_count": 856,
+          "quote_count": 5,
+          "reply_count": 5,
+          "retweet_count": 90
+        },
+        "reply_settings": "everyone",
+        "text": "创伤memes https://t.co/1uLfL1Yh2a"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-12-10T12:21:43.000Z",
+        "description": "哈夫克医疗部官方账号@HAVVK_CORP \n--\nenby/多意识体/药物滥用/解离障碍\n意识形态混乱。\n与我互动就可以互fo了！\n---\nπ@Vacue138950\n妹妹@shsh548866\n主人@zqtlovekris99",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 21,
+                "start": 10,
+                "username": "HAVVK_CORP"
+              },
+              {
+                "end": 84,
+                "start": 72,
+                "username": "Vacue138950"
+              },
+              {
+                "end": 98,
+                "start": 87,
+                "username": "shsh548866"
+              },
+              {
+                "end": 115,
+                "start": 101,
+                "username": "zqtlovekris99"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/citrus_amara",
+                "end": 23,
+                "expanded_url": "https://ngl.link/citrus_amara",
+                "start": 0,
+                "url": "https://t.co/V6d8rwBDGV"
+              }
+            ]
+          }
+        },
+        "id": "1866458229527764992",
+        "is_identity_verified": false,
+        "location": "Zolpidem Union",
+        "most_recent_tweet_id": "2126823042026483742",
+        "name": "苦橙",
+        "pinned_tweet_id": "2096796287257411778",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1866458229527764992/1776605949",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101458415356895232/PefQECbR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1726,
+          "following_count": 1278,
+          "like_count": 21770,
+          "listed_count": 7,
+          "media_count": 477,
+          "tweet_count": 12437
+        },
+        "url": "https://t.co/V6d8rwBDGV",
+        "username": "Citrus_amara",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-17T02:49:02.000Z",
+        "description": "天亮之後就可以醒過來了",
+        "id": "2122521799833559040",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126534795631145427",
+        "name": "心跳不凪",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2122521799833559040/1794883953",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2122523253378019328/3T145NPh_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 46,
+          "following_count": 9,
+          "like_count": 50,
+          "listed_count": 0,
+          "media_count": 22,
+          "tweet_count": 216
+        },
+        "url": "",
+        "username": "SOFTFUZZYMAN505",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

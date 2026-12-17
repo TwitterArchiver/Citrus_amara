@@ -1,0 +1,257 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1866458229527764992",
+    "conversation_id": "2109891105051590739",
+    "created_at": "2026-10-13T09:51:06.000Z",
+    "display_text_range": [
+      9,
+      123
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-13T10:51:06.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109945014461804584"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "1292128257811218432",
+          "start": 0,
+          "username": "Nnako16"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109945014461804584",
+    "in_reply_to_user_id": "1292128257811218432",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109942643589525755",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Nnako16 滥用价值不是因为滥用者本身才产生的。药品从被发明出来开始就存在，滥用者只是发现了它。毒品被管制，滥用者才会去寻找监管更不严格的药品。\n\n严管导致了一些药品的滥用倾向增加，滥用倾向增加又反过来导致管制变得更加严格，这是一个死循环。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1866458229527764992",
+        "conversation_id": "2109891105051590739",
+        "created_at": "2026-10-13T09:51:06.000Z",
+        "display_text_range": [
+          9,
+          123
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-13T10:51:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109945014461804584"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1292128257811218432",
+              "start": 0,
+              "username": "Nnako16"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109945014461804584",
+        "in_reply_to_user_id": "1292128257811218432",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109942643589525755",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Nnako16 滥用价值不是因为滥用者本身才产生的。药品从被发明出来开始就存在，滥用者只是发现了它。毒品被管制，滥用者才会去寻找监管更不严格的药品。\n\n严管导致了一些药品的滥用倾向增加，滥用倾向增加又反过来导致管制变得更加严格，这是一个死循环。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1292128257811218432",
+        "conversation_id": "2109891105051590739",
+        "created_at": "2026-10-13T09:41:41.000Z",
+        "display_text_range": [
+          14,
+          55
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-13T10:41:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109942643589525755"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1866458229527764992",
+              "start": 0,
+              "username": "Citrus_amara"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109942643589525755",
+        "in_reply_to_user_id": "1866458229527764992",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 8,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109891105051590739",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Citrus_amara 普瑞巴林还不在管制目录里，目录里的药品也有合法生产的，严管是滥用倾向增加的必然结果"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-12-10T12:21:43.000Z",
+        "description": "已老实。\n哈夫克医疗部官方账号@HAVVK_CORP \n--\n皮下苦橙\n---\nπ@Vacue138950\n妹妹@shsh548866\n主人@zqtlovekris99",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 26,
+                "start": 15,
+                "username": "HAVVK_CORP"
+              },
+              {
+                "end": 53,
+                "start": 41,
+                "username": "Vacue138950"
+              },
+              {
+                "end": 67,
+                "start": 56,
+                "username": "shsh548866"
+              },
+              {
+                "end": 84,
+                "start": 70,
+                "username": "zqtlovekris99"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/citrus_amara",
+                "end": 23,
+                "expanded_url": "https://ngl.link/citrus_amara",
+                "start": 0,
+                "url": "https://t.co/V6d8rwB5Rn"
+              }
+            ]
+          }
+        },
+        "id": "1866458229527764992",
+        "is_identity_verified": false,
+        "location": "Zolpidem Union",
+        "most_recent_tweet_id": "2109945014461804584",
+        "name": "苦橙",
+        "pinned_tweet_id": "2096796287257411778",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1866458229527764992/1776605949",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101458415356895232/PefQECbR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1673,
+          "following_count": 1215,
+          "like_count": 21471,
+          "listed_count": 5,
+          "media_count": 475,
+          "tweet_count": 12199
+        },
+        "url": "https://t.co/V6d8rwB5Rn",
+        "username": "Citrus_amara",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-08-08T15:59:32.000Z",
+        "description": "",
+        "id": "1292128257811218432",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2109944883163382224",
+        "name": "Nnako",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1553785946742882304/svmYeJgg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5,
+          "following_count": 346,
+          "like_count": 27,
+          "listed_count": 1,
+          "media_count": 3,
+          "tweet_count": 155
+        },
+        "url": "",
+        "username": "Nnako16",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

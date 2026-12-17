@@ -1,0 +1,380 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1866458229527764992",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Named people in the world like Nelson Mandela",
+          "id": "10",
+          "name": "Person"
+        },
+        "entity": {
+          "description": "Xi Jinping",
+          "id": "852769182315761664",
+          "name": "Xi Jinping"
+        }
+      },
+      {
+        "domain": {
+          "description": "Politicians in the world, like Joe Biden",
+          "id": "35",
+          "name": "Politician"
+        },
+        "entity": {
+          "description": "Xi Jinping",
+          "id": "852769182315761664",
+          "name": "Xi Jinping"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Politics",
+          "id": "847878884917886977",
+          "name": "Politics"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Xi Jinping",
+          "id": "852769182315761664",
+          "name": "Xi Jinping"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Politician",
+          "id": "1070032753834438656",
+          "name": "Political figures"
+        }
+      }
+    ],
+    "conversation_id": "2132252489030476046",
+    "created_at": "2026-12-13T23:13:03.000Z",
+    "display_text_range": [
+      0,
+      77
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-14T00:13:03.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2132252489030476046"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/hassaandh/stat…",
+          "end": 101,
+          "expanded_url": "https://twitter.com/hassaandh/status/2132097044852732206",
+          "start": 78,
+          "url": "https://t.co/ikAjBfznon"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132252489030476046",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2132097044852732206",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "大家好，我是习近平。\n1953年生，在陕西省延川县梁家河村参加劳动与工作。\n为防止日后被网暴，今天先给自己开个盒，网友若与我发生口角，明天武警到你家门口。 https://t.co/ikAjBfznon"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1866458229527764992",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "description": "Xi Jinping",
+              "id": "852769182315761664",
+              "name": "Xi Jinping"
+            }
+          },
+          {
+            "domain": {
+              "description": "Politicians in the world, like Joe Biden",
+              "id": "35",
+              "name": "Politician"
+            },
+            "entity": {
+              "description": "Xi Jinping",
+              "id": "852769182315761664",
+              "name": "Xi Jinping"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Xi Jinping",
+              "id": "852769182315761664",
+              "name": "Xi Jinping"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politician",
+              "id": "1070032753834438656",
+              "name": "Political figures"
+            }
+          }
+        ],
+        "conversation_id": "2132252489030476046",
+        "created_at": "2026-12-13T23:13:03.000Z",
+        "display_text_range": [
+          0,
+          77
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-14T00:13:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2132252489030476046"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/hassaandh/stat…",
+              "end": 101,
+              "expanded_url": "https://twitter.com/hassaandh/status/2132097044852732206",
+              "start": 78,
+              "url": "https://t.co/ikAjBfznon"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132252489030476046",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132097044852732206",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "大家好，我是习近平。\n1953年生，在陕西省延川县梁家河村参加劳动与工作。\n为防止日后被网暴，今天先给自己开个盒，网友若与我发生口角，明天武警到你家门口。 https://t.co/ikAjBfznon"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2119360645506400256",
+        "conversation_id": "2132097044852732206",
+        "created_at": "2026-12-13T12:55:22.000Z",
+        "display_text_range": [
+          0,
+          73
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-13T13:55:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2132097044852732206"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2132097044852732206",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 39,
+          "impression_count": 71482,
+          "like_count": 585,
+          "quote_count": 3,
+          "reply_count": 192,
+          "retweet_count": 7
+        },
+        "reply_settings": "everyone",
+        "text": "大家好，我是沈梓妍。\n05年生，黑龙江省哈尔滨市道里区人。\n为防止日后被网暴，今天先给自己开个盒，网友若与我发生口角可直接调取本帖，不要花冤枉钱。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-12-10T12:21:43.000Z",
+        "description": "哈夫克医疗部官方账号@HAVVK_CORP \n--\nenby/多意识体/药物滥用/解离障碍\n意识形态混乱。\n与我互动就可以互fo了！\n---\nπ@Vacue138950\n妹妹@shsh548866\n主人@zqtlovekris99",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 21,
+                "start": 10,
+                "username": "HAVVK_CORP"
+              },
+              {
+                "end": 84,
+                "start": 72,
+                "username": "Vacue138950"
+              },
+              {
+                "end": 98,
+                "start": 87,
+                "username": "shsh548866"
+              },
+              {
+                "end": 115,
+                "start": 101,
+                "username": "zqtlovekris99"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/citrus_amara",
+                "end": 23,
+                "expanded_url": "https://ngl.link/citrus_amara",
+                "start": 0,
+                "url": "https://t.co/V6d8rwB5Rn"
+              }
+            ]
+          }
+        },
+        "id": "1866458229527764992",
+        "is_identity_verified": false,
+        "location": "Zolpidem Union",
+        "most_recent_tweet_id": "2132252489030476046",
+        "name": "苦橙",
+        "pinned_tweet_id": "2129937102171484194",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1866458229527764992/1776605949",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128730483986935808/a5k_GMIA_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1782,
+          "following_count": 1314,
+          "like_count": 22083,
+          "listed_count": 7,
+          "media_count": 497,
+          "tweet_count": 12764
+        },
+        "url": "https://t.co/V6d8rwB5Rn",
+        "username": "Citrus_amara",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-08T09:31:57.000Z",
+        "description": "小红薯扛把子（讨厌二极管）\n05｜211理工｜电商团队创始人|小红书垂类16w粉\n电商全链路问题，tg/私信请我喝杯🧋\n人话在亮点、转帖，喜歡你們",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/leafrice",
+                "end": 23,
+                "expanded_url": "https://t.me/leafrice",
+                "start": 0,
+                "url": "https://t.co/9pzTLvDmK5"
+              }
+            ]
+          }
+        },
+        "id": "2119360645506400256",
+        "is_identity_verified": false,
+        "location": "纽约",
+        "most_recent_tweet_id": "2132175465297346955",
+        "name": "树叶饭",
+        "pinned_tweet_id": "2131614887692685703",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2119360645506400256/1794130836",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123465842612731904/6k4AcLr8_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5825,
+          "following_count": 1468,
+          "like_count": 13814,
+          "listed_count": 16,
+          "media_count": 30,
+          "tweet_count": 5583
+        },
+        "url": "https://t.co/9pzTLvDmK5",
+        "username": "hassaandh",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,376 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1866458229527764992",
+    "conversation_id": "2132400327081267437",
+    "created_at": "2026-12-15T01:33:36.000Z",
+    "display_text_range": [
+      42,
+      51
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-15T02:33:36.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2132650249810264542"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1064320303516413953",
+          "start": 0,
+          "username": "docforyourbrain"
+        },
+        {
+          "end": 29,
+          "id": "2122651699177238529",
+          "start": 17,
+          "username": "FaustSounds"
+        },
+        {
+          "end": 41,
+          "id": "1360522586317348865",
+          "start": 30,
+          "username": "nanami_mua"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132650249810264542",
+    "in_reply_to_user_id": "1064320303516413953",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2132439164348240195",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@docforyourbrain @FaustSounds @nanami_mua 是免费给我做的吗？"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1866458229527764992",
+        "conversation_id": "2132400327081267437",
+        "created_at": "2026-12-15T01:33:36.000Z",
+        "display_text_range": [
+          42,
+          51
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-15T02:33:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132650249810264542"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1064320303516413953",
+              "start": 0,
+              "username": "docforyourbrain"
+            },
+            {
+              "end": 29,
+              "id": "2122651699177238529",
+              "start": 17,
+              "username": "FaustSounds"
+            },
+            {
+              "end": 41,
+              "id": "1360522586317348865",
+              "start": 30,
+              "username": "nanami_mua"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132650249810264542",
+        "in_reply_to_user_id": "1064320303516413953",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132439164348240195",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@docforyourbrain @FaustSounds @nanami_mua 是免费给我做的吗？"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1064320303516413953",
+        "conversation_id": "2132400327081267437",
+        "created_at": "2026-12-14T11:34:50.000Z",
+        "display_text_range": [
+          25,
+          137
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-14T12:34:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132439164348240195"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2122651699177238529",
+              "start": 0,
+              "username": "FaustSounds"
+            },
+            {
+              "end": 24,
+              "id": "1360522586317348865",
+              "start": 13,
+              "username": "nanami_mua"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132439164348240195",
+        "in_reply_to_user_id": "1064320303516413953",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2296,
+          "like_count": 8,
+          "quote_count": 2,
+          "reply_count": 6,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132436130578755928",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@FaustSounds @nanami_mua 尤其是，mect要写治疗前后小结，而且治疗前要把各种检查结果 ecg ct全都整理好发给改良室，还要写治疗前讨论🤡\n在你抱怨医院逼着你mect的时候，要想一想为了给你开这个我们也是很累的。如果药物能快速控制，根本就懒得开好吧"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-12-10T12:21:43.000Z",
+        "description": "哈夫克医疗部官方账号@HAVVK_CORP \n--\nenby/多意识体/药物滥用/解离障碍\n意识形态混乱。\n与我互动就可以互fo了！\n---\nπ@Vacue138950\n妹妹@shsh548866\n主人@zqtlovekris99",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 21,
+                "start": 10,
+                "username": "HAVVK_CORP"
+              },
+              {
+                "end": 84,
+                "start": 72,
+                "username": "Vacue138950"
+              },
+              {
+                "end": 98,
+                "start": 87,
+                "username": "shsh548866"
+              },
+              {
+                "end": 115,
+                "start": 101,
+                "username": "zqtlovekris99"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/citrus_amara",
+                "end": 23,
+                "expanded_url": "https://ngl.link/citrus_amara",
+                "start": 0,
+                "url": "https://t.co/V6d8rwB5Rn"
+              }
+            ]
+          }
+        },
+        "id": "1866458229527764992",
+        "is_identity_verified": false,
+        "location": "Zolpidem Union",
+        "most_recent_tweet_id": "2132650249810264542",
+        "name": "苦橙",
+        "pinned_tweet_id": "2129937102171484194",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1866458229527764992/1776605949",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128730483986935808/a5k_GMIA_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1794,
+          "following_count": 1322,
+          "like_count": 22116,
+          "listed_count": 7,
+          "media_count": 500,
+          "tweet_count": 12818
+        },
+        "url": "https://t.co/V6d8rwB5Rn",
+        "username": "Citrus_amara",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-11-19T00:51:49.000Z",
+        "description": "人类高质量男性（物理）",
+        "id": "1064320303516413953",
+        "is_identity_verified": false,
+        "location": "⏭ Brave 🆕 World ⏮",
+        "most_recent_tweet_id": "2132543758503944457",
+        "name": "二⭐️仙🌟桥💫老八秘制小憨包✨",
+        "pinned_tweet_id": "1278717225281523713",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1064320303516413953/1590511797",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1460300175650750465/9h6vqpRD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 473,
+          "following_count": 3271,
+          "like_count": 18569,
+          "listed_count": 8,
+          "media_count": 332,
+          "tweet_count": 24627
+        },
+        "url": "",
+        "username": "docforyourbrain",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-17T11:25:44.000Z",
+        "description": "｜04年出厂纯废物MTF/MTX｜大证含糖｜ENTJ｜ADHD｜妄想｜精分？｜精神状态预警｜末九休学中｜植物采后生理｜赛博文盲｜月计人｜PJSK｜TT大组双修｜\n同类欢迎骚扰互fo(◦˙▽˙◦)\nGAHT 2025.12.12\n最好的前辈！ @Hayworth226\n在另外的世界里，如果能更早遇见你… @xufloat",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 133,
+                "start": 121,
+                "username": "Hayworth226"
+              },
+              {
+                "end": 160,
+                "start": 152,
+                "username": "xufloat"
+              }
+            ]
+          }
+        },
+        "id": "2122651699177238529",
+        "is_identity_verified": false,
+        "location": "北京/昆明随机出没",
+        "most_recent_tweet_id": "2132483193265590601",
+        "name": "無 浮聲🍥🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2122651699177238529/1794917539",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2127736859606568960/f8hct74-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 289,
+          "following_count": 255,
+          "like_count": 341,
+          "listed_count": 0,
+          "media_count": 17,
+          "tweet_count": 181
+        },
+        "url": "",
+        "username": "FaustSounds",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-02-13T09:34:08.000Z",
+        "description": "这里是帆 小幽灵喵～🩵🩷🤍MtX&Non-Binary(she/they)🍥HRT 2025.1.11/思觉失调💊/经常发癫/偶尔键政/互联网生物/好姐姐 @barutan8964 @Magpieneko/好朋友😺 @YuChengBuChiYu",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 90,
+                "start": 78,
+                "username": "barutan8964"
+              },
+              {
+                "end": 102,
+                "start": 91,
+                "username": "Magpieneko"
+              },
+              {
+                "end": 123,
+                "start": 108,
+                "username": "YuChengBuChiYu"
+              }
+            ]
+          }
+        },
+        "id": "1360522586317348865",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2132647762533724537",
+        "name": "Nanameow～",
+        "pinned_tweet_id": "2104863945928618103",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1360522586317348865/1764742642",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2004949115835494400/OuSLocac_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1642,
+          "following_count": 556,
+          "like_count": 102618,
+          "listed_count": 8,
+          "media_count": 1048,
+          "tweet_count": 15163
+        },
+        "url": "",
+        "username": "nanami_mua",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

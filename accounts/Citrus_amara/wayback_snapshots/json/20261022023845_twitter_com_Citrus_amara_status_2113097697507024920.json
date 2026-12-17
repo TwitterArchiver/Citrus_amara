@@ -1,0 +1,580 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1866458229527764992",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Named people in the world like Nelson Mandela",
+          "id": "10",
+          "name": "Person"
+        },
+        "entity": {
+          "description": "Xi Jinping",
+          "id": "852769182315761664",
+          "name": "Xi Jinping"
+        }
+      },
+      {
+        "domain": {
+          "description": "Politicians in the world, like Joe Biden",
+          "id": "35",
+          "name": "Politician"
+        },
+        "entity": {
+          "description": "Xi Jinping",
+          "id": "852769182315761664",
+          "name": "Xi Jinping"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Politics",
+          "id": "847878884917886977",
+          "name": "Politics"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Xi Jinping",
+          "id": "852769182315761664",
+          "name": "Xi Jinping"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Politician",
+          "id": "1070032753834438656",
+          "name": "Political figures"
+        }
+      }
+    ],
+    "conversation_id": "2113097697507024920",
+    "created_at": "2026-10-22T02:38:45.000Z",
+    "display_text_range": [
+      0,
+      4
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-22T03:38:45.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2113097697507024920"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/whyyoutouzhele…",
+          "end": 28,
+          "expanded_url": "https://twitter.com/whyyoutouzhele/status/2112499075405025315",
+          "start": 5,
+          "url": "https://t.co/0WBGNSwjea"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113097697507024920",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112499075405025315",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "新八分钱 https://t.co/0WBGNSwjea"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 33111,
+        "height": 592,
+        "media_key": "13_2112412409981968384",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2112412409981968384/img/2553-1roizzKsLgU.jpg",
+        "public_metrics": {
+          "view_count": 639380
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2112412409981968384/vid/avc1/582x270/F8T1oFF1z76kh-Fm.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2112412409981968384/vid/avc1/778x360/HnmVktCpU3jNpcNI.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2112412409981968384/vid/avc1/1280x592/atOYO0JuohlnlJxp.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2112412409981968384/pl/0x_y47MKHMbFseMT.m3u8?v=daf"
+          }
+        ],
+        "width": 1280
+      },
+      {
+        "height": 2560,
+        "media_key": "3_2112412428898344960",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVDL6XubIAAYq9_.jpg",
+        "width": 1152
+      },
+      {
+        "height": 718,
+        "media_key": "3_2112412463283245056",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVDL8X0bEAARhKo.jpg",
+        "width": 1332
+      },
+      {
+        "height": 697,
+        "media_key": "3_2112412501468168192",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVDL-mEawAASl8a.jpg",
+        "width": 981
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1866458229527764992",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "description": "Xi Jinping",
+              "id": "852769182315761664",
+              "name": "Xi Jinping"
+            }
+          },
+          {
+            "domain": {
+              "description": "Politicians in the world, like Joe Biden",
+              "id": "35",
+              "name": "Politician"
+            },
+            "entity": {
+              "description": "Xi Jinping",
+              "id": "852769182315761664",
+              "name": "Xi Jinping"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Xi Jinping",
+              "id": "852769182315761664",
+              "name": "Xi Jinping"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politician",
+              "id": "1070032753834438656",
+              "name": "Political figures"
+            }
+          }
+        ],
+        "conversation_id": "2113097697507024920",
+        "created_at": "2026-10-22T02:38:45.000Z",
+        "display_text_range": [
+          0,
+          4
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T03:38:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113097697507024920"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/whyyoutouzhele…",
+              "end": 28,
+              "expanded_url": "https://twitter.com/whyyoutouzhele/status/2112499075405025315",
+              "start": 5,
+              "url": "https://t.co/0WBGNSwjea"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113097697507024920",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112499075405025315",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "新八分钱 https://t.co/0WBGNSwjea"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2112412409981968384",
+            "3_2112412428898344960",
+            "3_2112412463283245056",
+            "3_2112412501468168192"
+          ]
+        },
+        "author_id": "1260553941714186241",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "description": "Xi Jinping",
+              "id": "852769182315761664",
+              "name": "Xi Jinping"
+            }
+          },
+          {
+            "domain": {
+              "description": "Politicians in the world, like Joe Biden",
+              "id": "35",
+              "name": "Politician"
+            },
+            "entity": {
+              "description": "Xi Jinping",
+              "id": "852769182315761664",
+              "name": "Xi Jinping"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Xi Jinping",
+              "id": "852769182315761664",
+              "name": "Xi Jinping"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politician",
+              "id": "1070032753834438656",
+              "name": "Political figures"
+            }
+          }
+        ],
+        "conversation_id": "2112499075405025315",
+        "created_at": "2026-10-20T11:00:02.000Z",
+        "display_text_range": [
+          0,
+          124
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T12:00:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112499075405025315"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/8WV3ameaLj",
+              "end": 148,
+              "expanded_url": "https://x.com/whyyoutouzhele/status/2112499075405025315/video/1",
+              "media_key": "13_2112412409981968384",
+              "start": 125,
+              "url": "https://t.co/8WV3ameaLj"
+            },
+            {
+              "display_url": "pic.x.com/8WV3ameaLj",
+              "end": 148,
+              "expanded_url": "https://x.com/whyyoutouzhele/status/2112499075405025315/video/1",
+              "media_key": "3_2112412428898344960",
+              "start": 125,
+              "url": "https://t.co/8WV3ameaLj"
+            },
+            {
+              "display_url": "pic.x.com/8WV3ameaLj",
+              "end": 148,
+              "expanded_url": "https://x.com/whyyoutouzhele/status/2112499075405025315/video/1",
+              "media_key": "3_2112412463283245056",
+              "start": 125,
+              "url": "https://t.co/8WV3ameaLj"
+            },
+            {
+              "display_url": "pic.x.com/8WV3ameaLj",
+              "end": 148,
+              "expanded_url": "https://x.com/whyyoutouzhele/status/2112499075405025315/video/1",
+              "media_key": "3_2112412501468168192",
+              "start": 125,
+              "url": "https://t.co/8WV3ameaLj"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112499075405025315",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2112412409981968384"
+          },
+          {
+            "media_key": "3_2112412428898344960"
+          },
+          {
+            "media_key": "3_2112412463283245056"
+          },
+          {
+            "media_key": "3_2112412501468168192"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "直播遭怼：“你是习近平又怎么样”，游戏主播辛巴直播间被封\n\n10月20日凌晨，斗鱼主播“Drop辛巴”直播《三角洲行动》时，遭队友怼：“你有钱又怎么样呢？关我毛事啊，你是习近平又怎么样？”\n\n直播间截图显示，页面提示“该主播涉嫌违规，正在整改中”。\n\n相关鱼吧讨论中，有网友提醒：“所有人谨言慎行……千万别乱说话。”"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 753,
+          "impression_count": 1018534,
+          "like_count": 3558,
+          "quote_count": 28,
+          "reply_count": 435,
+          "retweet_count": 145
+        },
+        "reply_settings": "everyone",
+        "text": "直播遭怼：“你是习近平又怎么样”，游戏主播辛巴直播间被封\n\n10月20日凌晨，斗鱼主播“Drop辛巴”直播《三角洲行动》时，遭队友怼：“你有钱又怎么样呢？关我毛事啊，你是习近平又怎么样？”\n\n直播间截图显示，页面提示“该主播涉嫌违规，正在整改中”。 https://t.co/8WV3ameaLj"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-12-10T12:21:43.000Z",
+        "description": "已老实。\n哈夫克医疗部官方账号@HAVVK_CORP \n--\n皮下苦橙\n---\nπ@Vacue138950\n妹妹@shsh548866\n主人@zqtlovekris99",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 26,
+                "start": 15,
+                "username": "HAVVK_CORP"
+              },
+              {
+                "end": 53,
+                "start": 41,
+                "username": "Vacue138950"
+              },
+              {
+                "end": 67,
+                "start": 56,
+                "username": "shsh548866"
+              },
+              {
+                "end": 84,
+                "start": 70,
+                "username": "zqtlovekris99"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/citrus_amara",
+                "end": 23,
+                "expanded_url": "https://ngl.link/citrus_amara",
+                "start": 0,
+                "url": "https://t.co/V6d8rwB5Rn"
+              }
+            ]
+          }
+        },
+        "id": "1866458229527764992",
+        "is_identity_verified": false,
+        "location": "Zolpidem Union",
+        "most_recent_tweet_id": "2113097697507024920",
+        "name": "苦橙",
+        "pinned_tweet_id": "2096796287257411778",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1866458229527764992/1776605949",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101458415356895232/PefQECbR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1692,
+          "following_count": 1220,
+          "like_count": 21530,
+          "listed_count": 5,
+          "media_count": 477,
+          "tweet_count": 12239
+        },
+        "url": "https://t.co/V6d8rwB5Rn",
+        "username": "Citrus_amara",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-05-13T12:54:20.000Z",
+        "description": "投稿私信\n或：https://t.co/318DKi0R0h\n邮箱投稿： lilaoshitougao@gmail.com \n你看那通天的巨塔，每时每刻都有人往下跳。我小时候不懂，以为那是雪花",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "telegram.me/chinese_dissid…",
+                "end": 30,
+                "expanded_url": "http://telegram.me/chinese_dissidents_manager_bot",
+                "start": 7,
+                "url": "https://t.co/318DKi0R0h"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "telegram.me/lilaoshibushin…",
+                "end": 23,
+                "expanded_url": "https://telegram.me/lilaoshibushinilaoshi",
+                "start": 0,
+                "url": "https://t.co/ipj3YpuAQW"
+              }
+            ]
+          }
+        },
+        "id": "1260553941714186241",
+        "is_identity_verified": false,
+        "location": "偷乐星球",
+        "most_recent_tweet_id": "2113092979451985968",
+        "name": "李老师不是你老师",
+        "pinned_tweet_id": "2092920054601990188",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1260553941714186241/1650306568",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2004720683905904640/8ZEZs67v_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2271794,
+          "following_count": 1084,
+          "like_count": 10626,
+          "listed_count": 8933,
+          "media_count": 55542,
+          "tweet_count": 62921
+        },
+        "url": "https://t.co/ipj3YpuAQW",
+        "username": "whyyoutouzhele",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

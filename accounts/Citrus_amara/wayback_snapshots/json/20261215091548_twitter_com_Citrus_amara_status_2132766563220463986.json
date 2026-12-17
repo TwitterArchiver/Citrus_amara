@@ -1,0 +1,258 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1866458229527764992",
+    "conversation_id": "2132681915983622154",
+    "created_at": "2026-12-15T09:15:48.000Z",
+    "display_text_range": [
+      14,
+      40
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-15T10:15:48.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2132766563220463986"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "3026402591",
+          "start": 0,
+          "username": "Macro_Zyaire"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132766563220463986",
+    "in_reply_to_user_id": "3026402591",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2132681915983622154",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Macro_Zyaire 那得等具身智能了。\n而且上人体的时候怎么搞ai。。。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1866458229527764992",
+        "conversation_id": "2132681915983622154",
+        "created_at": "2026-12-15T09:15:48.000Z",
+        "display_text_range": [
+          14,
+          40
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-15T10:15:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132766563220463986"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "3026402591",
+              "start": 0,
+              "username": "Macro_Zyaire"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132766563220463986",
+        "in_reply_to_user_id": "3026402591",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132681915983622154",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Macro_Zyaire 那得等具身智能了。\n而且上人体的时候怎么搞ai。。。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "3026402591",
+        "conversation_id": "2132681915983622154",
+        "created_at": "2026-12-15T03:39:26.000Z",
+        "display_text_range": [
+          0,
+          102
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-15T04:39:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2132681915983622154"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/ItsCloRizz/sta…",
+              "end": 126,
+              "expanded_url": "https://twitter.com/ItsCloRizz/status/2132533827893678248",
+              "start": 103,
+              "url": "https://t.co/1VdjZwtZk5"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132681915983622154",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 137,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132533827893678248",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "一直认为 ai 自动化 wet lab 是 ai 攻克制药行业的先头堡，\n\n只要自动化 wet lab 成功，意味着模型厂商能够拿到更多高质量纯净的带有自然分布的实验数据。文章里的那些造假数据可以滚蛋了。 https://t.co/1VdjZwtZk5"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-12-10T12:21:43.000Z",
+        "description": "哈夫克医疗部官方账号@HAVVK_CORP \n--\nenby/多意识体/药物滥用/解离障碍\n意识形态混乱。\n与我互动就可以互fo了！\n---\nπ@Vacue138950\n妹妹@shsh548866\n主人@zqtlovekris99",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 21,
+                "start": 10,
+                "username": "HAVVK_CORP"
+              },
+              {
+                "end": 84,
+                "start": 72,
+                "username": "Vacue138950"
+              },
+              {
+                "end": 98,
+                "start": 87,
+                "username": "shsh548866"
+              },
+              {
+                "end": 115,
+                "start": 101,
+                "username": "zqtlovekris99"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/citrus_amara",
+                "end": 23,
+                "expanded_url": "https://ngl.link/citrus_amara",
+                "start": 0,
+                "url": "https://t.co/V6d8rwB5Rn"
+              }
+            ]
+          }
+        },
+        "id": "1866458229527764992",
+        "is_identity_verified": false,
+        "location": "Zolpidem Union",
+        "most_recent_tweet_id": "2132766563220463986",
+        "name": "苦橙",
+        "pinned_tweet_id": "2129937102171484194",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1866458229527764992/1776605949",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128730483986935808/a5k_GMIA_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1796,
+          "following_count": 1323,
+          "like_count": 22135,
+          "listed_count": 7,
+          "media_count": 500,
+          "tweet_count": 12832
+        },
+        "url": "https://t.co/V6d8rwB5Rn",
+        "username": "Citrus_amara",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2015-02-09T12:41:52.000Z",
+        "description": "LoopX Developer ｜ \n创业失败躺平练薄肌中 |\nPA Trader （亏的妈都不认识）|\n人生在于耍起",
+        "id": "3026402591",
+        "is_identity_verified": false,
+        "location": "Hiroshima-shi Naka, Hiroshima",
+        "most_recent_tweet_id": "2132764203685761031",
+        "name": "Leesanity（减肥版）",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/3026402591/1651709896",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100134204898164736/SAhqlgf__normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 735,
+          "following_count": 866,
+          "like_count": 8171,
+          "listed_count": 4,
+          "media_count": 69,
+          "tweet_count": 6316
+        },
+        "url": "",
+        "username": "Macro_Zyaire",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

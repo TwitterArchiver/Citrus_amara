@@ -1,0 +1,347 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2127688491572023297"
+      ]
+    },
+    "author_id": "1866458229527764992",
+    "conversation_id": "2127688538917613827",
+    "created_at": "2026-12-01T08:57:32.000Z",
+    "display_text_range": [
+      0,
+      4
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-01T09:57:32.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2127688538917613827"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/3p8l11ZUeZ",
+          "end": 28,
+          "expanded_url": "https://x.com/Citrus_amara/status/2127688538917613827/photo/1",
+          "media_key": "3_2127688491572023297",
+          "start": 5,
+          "url": "https://t.co/3p8l11ZUeZ"
+        },
+        {
+          "display_url": "x.com/Axeria8964/sta…",
+          "end": 52,
+          "expanded_url": "https://twitter.com/Axeria8964/status/2127348436530090225",
+          "start": 29,
+          "url": "https://t.co/ka5UPBB2aS"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127688538917613827",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2127688491572023297"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127348436530090225",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "超人来了 https://t.co/3p8l11ZUeZ https://t.co/ka5UPBB2aS"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 228,
+        "media_key": "3_2127688491572023297",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYcRaPzWUAEpg2g.jpg",
+        "width": 1189
+      },
+      {
+        "height": 2622,
+        "media_key": "3_2127348424882507776",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYXcHwqb0AAV4RX.jpg",
+        "width": 1206
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127688491572023297"
+          ]
+        },
+        "author_id": "1866458229527764992",
+        "conversation_id": "2127688538917613827",
+        "created_at": "2026-12-01T08:57:32.000Z",
+        "display_text_range": [
+          0,
+          4
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T09:57:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127688538917613827"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/3p8l11ZUeZ",
+              "end": 28,
+              "expanded_url": "https://x.com/Citrus_amara/status/2127688538917613827/photo/1",
+              "media_key": "3_2127688491572023297",
+              "start": 5,
+              "url": "https://t.co/3p8l11ZUeZ"
+            },
+            {
+              "display_url": "x.com/Axeria8964/sta…",
+              "end": 52,
+              "expanded_url": "https://twitter.com/Axeria8964/status/2127348436530090225",
+              "start": 29,
+              "url": "https://t.co/ka5UPBB2aS"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127688538917613827",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2127688491572023297"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127348436530090225",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "超人来了 https://t.co/3p8l11ZUeZ https://t.co/ka5UPBB2aS"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127348424882507776"
+          ]
+        },
+        "author_id": "2044319134326964224",
+        "conversation_id": "2127348436530090225",
+        "created_at": "2026-11-30T10:26:06.000Z",
+        "display_text_range": [
+          0,
+          3
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T11:26:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127348436530090225"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/S7TI3Tw929",
+              "end": 27,
+              "expanded_url": "https://x.com/Axeria8964/status/2127348436530090225/photo/1",
+              "media_key": "3_2127348424882507776",
+              "start": 4,
+              "url": "https://t.co/S7TI3Tw929"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127348436530090225",
+        "lang": "und",
+        "media_metadata": [
+          {
+            "media_key": "3_2127348424882507776"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1083,
+          "like_count": 8,
+          "quote_count": 2,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "other",
+        "text": "hyw https://t.co/S7TI3Tw929"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-12-10T12:21:43.000Z",
+        "description": "哈夫克医疗部官方账号@HAVVK_CORP \n--\nenby/多意识体/药物滥用/解离障碍\n意识形态混乱。\n与我互动就可以互fo了！\n---\nπ@Vacue138950\n妹妹@shsh548866\n主人@zqtlovekris99",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 21,
+                "start": 10,
+                "username": "HAVVK_CORP"
+              },
+              {
+                "end": 84,
+                "start": 72,
+                "username": "Vacue138950"
+              },
+              {
+                "end": 98,
+                "start": 87,
+                "username": "shsh548866"
+              },
+              {
+                "end": 115,
+                "start": 101,
+                "username": "zqtlovekris99"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/citrus_amara",
+                "end": 23,
+                "expanded_url": "https://ngl.link/citrus_amara",
+                "start": 0,
+                "url": "https://t.co/V6d8rwBDGV"
+              }
+            ]
+          }
+        },
+        "id": "1866458229527764992",
+        "is_identity_verified": false,
+        "location": "Zolpidem Union",
+        "most_recent_tweet_id": "2127688538917613827",
+        "name": "苦橙",
+        "pinned_tweet_id": "2096796287257411778",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1866458229527764992/1776605949",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101458415356895232/PefQECbR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1732,
+          "following_count": 1280,
+          "like_count": 21839,
+          "listed_count": 6,
+          "media_count": 481,
+          "tweet_count": 12486
+        },
+        "url": "https://t.co/V6d8rwBDGV",
+        "username": "Citrus_amara",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-15T07:37:25.000Z",
+        "description": "“全ては一つの幸福に集約された。今日という日は人類が真の幸福へ舵を切った輝かしい歴史の転換である”\n\n小号@xldmtx\n儿子们@tw1lighting @derek_dr12",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 60,
+                "start": 53,
+                "username": "xldmtx"
+              },
+              {
+                "end": 76,
+                "start": 64,
+                "username": "tw1lighting"
+              },
+              {
+                "end": 88,
+                "start": 77,
+                "username": "derek_dr12"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "discord.gg/pYdrb2uDT",
+                "end": 23,
+                "expanded_url": "https://discord.gg/pYdrb2uDT",
+                "start": 0,
+                "url": "https://t.co/cRxTMrV2xU"
+              }
+            ]
+          }
+        },
+        "id": "2044319134326964224",
+        "is_identity_verified": false,
+        "location": "💛🤍💜🖤 ",
+        "most_recent_tweet_id": "2127685992136180070",
+        "name": "翎",
+        "pinned_tweet_id": "2116148266970788181",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2044319134326964224/1793337361",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2124178583509954560/isqilCIB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 676,
+          "following_count": 619,
+          "like_count": 46256,
+          "listed_count": 5,
+          "media_count": 838,
+          "tweet_count": 6269
+        },
+        "url": "https://t.co/cRxTMrV2xU",
+        "username": "Axeria8964",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,263 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1866458229527764992",
+    "conversation_id": "2131321071848563052",
+    "created_at": "2026-12-11T10:23:46.000Z",
+    "display_text_range": [
+      15,
+      32
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-11T11:23:46.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131334115479695684"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "4574448617",
+          "start": 0,
+          "username": "xinmulikefoot"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131334115479695684",
+    "in_reply_to_user_id": "4574448617",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131321074155462748",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@xinmulikefoot 合成人女王最痛恨的焦点：军事孤立者"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1866458229527764992",
+        "conversation_id": "2131321071848563052",
+        "created_at": "2026-12-11T10:23:46.000Z",
+        "display_text_range": [
+          15,
+          32
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-11T11:23:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131334115479695684"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "4574448617",
+              "start": 0,
+              "username": "xinmulikefoot"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131334115479695684",
+        "in_reply_to_user_id": "4574448617",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131321074155462748",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@xinmulikefoot 合成人女王最痛恨的焦点：军事孤立者"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "4574448617",
+        "conversation_id": "2131321071848563052",
+        "created_at": "2026-12-11T09:31:56.000Z",
+        "display_text_range": [
+          0,
+          130
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-11T10:31:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131321074155462748"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2131321074155462748",
+        "in_reply_to_user_id": "4574448617",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 14,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131321071848563052",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "知识管理者（唯物）最痛恨的焦点 垄断低效、扼杀纠错机制、宁可对外撒币也不投资本国人口素质系统内罕见的“有效纠错节点”（却被官僚强行屏蔽）\n\n军事孤立主义（排外）最痛恨的焦点“宁赠友邦、不予家奴”的资源错配与窝里横官僚做派有血性的反抗者（比只会顺从的绵羊强得多）"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-12-10T12:21:43.000Z",
+        "description": "哈夫克医疗部官方账号@HAVVK_CORP \n--\nenby/多意识体/药物滥用/解离障碍\n意识形态混乱。\n与我互动就可以互fo了！\n---\nπ@Vacue138950\n妹妹@shsh548866\n主人@zqtlovekris99",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 21,
+                "start": 10,
+                "username": "HAVVK_CORP"
+              },
+              {
+                "end": 84,
+                "start": 72,
+                "username": "Vacue138950"
+              },
+              {
+                "end": 98,
+                "start": 87,
+                "username": "shsh548866"
+              },
+              {
+                "end": 115,
+                "start": 101,
+                "username": "zqtlovekris99"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/citrus_amara",
+                "end": 23,
+                "expanded_url": "https://ngl.link/citrus_amara",
+                "start": 0,
+                "url": "https://t.co/V6d8rwB5Rn"
+              }
+            ]
+          }
+        },
+        "id": "1866458229527764992",
+        "is_identity_verified": false,
+        "location": "Zolpidem Union",
+        "most_recent_tweet_id": "2131334115479695684",
+        "name": "苦橙",
+        "pinned_tweet_id": "2129937102171484194",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1866458229527764992/1776605949",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128730483986935808/a5k_GMIA_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1781,
+          "following_count": 1302,
+          "like_count": 22036,
+          "listed_count": 6,
+          "media_count": 496,
+          "tweet_count": 12687
+        },
+        "url": "https://t.co/V6d8rwB5Rn",
+        "username": "Citrus_amara",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2015-12-23T03:40:54.000Z",
+        "description": "反共济会追求的是一个剥离了一切物质羁绊由绝对意识主导的纯粹精神社会，是绝对唯心主义极端超验神学的终极愿景。Satan是一个唯物矩阵世人热爱\n金融是唯物魔教 债务是赎罪 血祭是利息 货币是祭品 精神的歧途\n唯物灵魂寄生虫用時間和物質匱乏來奴役他人的未來。在唯心文明中，債務是一種精神枷鎖，讓人因焦慮、貪婪而無法感應宇宙本源",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "x.com/xinmulikefoot/…",
+                "end": 23,
+                "expanded_url": "https://x.com/xinmulikefoot/status/2118335085477048608?a=4ApqjlIG2V39kfqNULo&s=20",
+                "start": 0,
+                "url": "https://t.co/rIQq41O5ms"
+              }
+            ]
+          }
+        },
+        "id": "4574448617",
+        "is_identity_verified": false,
+        "location": "「赛特派灵知主义」颓废的二次元还有那玩屎的印地人哈哈哈",
+        "most_recent_tweet_id": "2131332000967487658",
+        "name": "Absolute Idealism Spiritualist 教义执行者 唯心帝国道德神学天国王座",
+        "pinned_tweet_id": "2120488348137447688",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/4574448617/1795157301",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2073756985926008832/5XCCoIs2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 146,
+          "following_count": 446,
+          "like_count": 4373,
+          "listed_count": 4,
+          "media_count": 2586,
+          "tweet_count": 8860
+        },
+        "url": "https://t.co/rIQq41O5ms",
+        "username": "xinmulikefoot",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

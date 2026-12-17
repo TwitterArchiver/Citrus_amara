@@ -1,0 +1,259 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1866458229527764992",
+    "conversation_id": "2121651531690971290",
+    "created_at": "2026-11-14T17:08:38.000Z",
+    "display_text_range": [
+      0,
+      10
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-14T18:08:38.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2121651531690971290"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/HandleMarke/st…",
+          "end": 34,
+          "expanded_url": "https://twitter.com/HandleMarke/status/2121009166949249074",
+          "start": 11,
+          "url": "https://t.co/a7ztJ58rTC"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121651531690971290",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121009166949249074",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "沐雨引流能力确实不错 https://t.co/a7ztJ58rTC"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1866458229527764992",
+        "conversation_id": "2121651531690971290",
+        "created_at": "2026-11-14T17:08:38.000Z",
+        "display_text_range": [
+          0,
+          10
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T18:08:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121651531690971290"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/HandleMarke/st…",
+              "end": 34,
+              "expanded_url": "https://twitter.com/HandleMarke/status/2121009166949249074",
+              "start": 11,
+              "url": "https://t.co/a7ztJ58rTC"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121651531690971290",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121009166949249074",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "沐雨引流能力确实不错 https://t.co/a7ztJ58rTC"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1671373071842934784",
+        "conversation_id": "2121009166949249074",
+        "created_at": "2026-11-12T22:36:06.000Z",
+        "display_text_range": [
+          0,
+          136
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T23:36:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121009166949249074"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Manglesuki/sta…",
+              "end": 160,
+              "expanded_url": "https://twitter.com/Manglesuki/status/2120468449516491114",
+              "start": 137,
+              "url": "https://t.co/HAGAEll4EK"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121009166949249074",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "这就是国女。\n弟弟说想写遗书自杀的时候，她视而不见，说一句无关紧要的摸摸不去真的做实质的事情让弟弟走出抑郁。\n等到弟弟真的死了，去攻击采访者说你怎么付费想捞便宜占好处。\n在弟弟死之前，他或许想得到来自家人的安慰，他向你发出了求救信号，而这位姐姐视而不见想尽快逃离结束对话。\n在弟弟死之后，又要装出一副我很爱弟弟的模样。\n两面三刀，想着怎么吃男性的人血馒头得到好处，这就是国女啊。\n你吃你弟的人血馒头，徐师傅或许有不是，但他却真实的是你弟死前关心他的人。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 31,
+          "impression_count": 60441,
+          "like_count": 511,
+          "quote_count": 12,
+          "reply_count": 52,
+          "retweet_count": 15
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120468449516491114",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "这就是国女。\n弟弟说想写遗书自杀的时候，她视而不见，说一句无关紧要的摸摸不去真的做实质的事情让弟弟走出抑郁。\n等到弟弟真的死了，去攻击采访者说你怎么付费想捞便宜占好处。\n在弟弟死之前，他或许想得到来自家人的安慰，他向你发出了求救信号，而这位姐姐视而不见想尽快逃离结束对话。 https://t.co/HAGAEll4EK"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-12-10T12:21:43.000Z",
+        "description": "已老实。\n哈夫克医疗部官方账号@HAVVK_CORP \n--\n皮下苦橙\n---\nπ@Vacue138950\n妹妹@shsh548866\n主人@zqtlovekris99",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 26,
+                "start": 15,
+                "username": "HAVVK_CORP"
+              },
+              {
+                "end": 53,
+                "start": 41,
+                "username": "Vacue138950"
+              },
+              {
+                "end": 67,
+                "start": 56,
+                "username": "shsh548866"
+              },
+              {
+                "end": 84,
+                "start": 70,
+                "username": "zqtlovekris99"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/citrus_amara",
+                "end": 23,
+                "expanded_url": "https://ngl.link/citrus_amara",
+                "start": 0,
+                "url": "https://t.co/V6d8rwB5Rn"
+              }
+            ]
+          }
+        },
+        "id": "1866458229527764992",
+        "is_identity_verified": false,
+        "location": "Zolpidem Union",
+        "most_recent_tweet_id": "2121651531690971290",
+        "name": "苦橙",
+        "pinned_tweet_id": "2096796287257411778",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1866458229527764992/1776605949",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101458415356895232/PefQECbR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1695,
+          "following_count": 1230,
+          "like_count": 21617,
+          "listed_count": 6,
+          "media_count": 475,
+          "tweet_count": 12296
+        },
+        "url": "https://t.co/V6d8rwB5Rn",
+        "username": "Citrus_amara",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-06-21T04:22:55.000Z",
+        "description": "男性主义运动者，主要口号：去除对男性的歧视，权责对等，反对双标。先贤如成在基和沃伦 法雷尔都可以用这句口号概括。\n00后小登 Gen Z\n我们不是统计数据，是代价。我们的困境真实存在\n努力让男性像女性偏袒女性一样偏袒男性。\n建立全球反女权统一阵线\n男性权益运动者，立誓击败女权利维坦。\n女权=女本位\n男权=平权",
+        "id": "1671373071842934784",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121559036491682227",
+        "name": "女拳观察员",
+        "pinned_tweet_id": "2096553365656465713",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1671373071842934784/1788334944",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2094956080715665408/fSJ9kPTg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2010,
+          "following_count": 161,
+          "like_count": 6299,
+          "listed_count": 6,
+          "media_count": 157,
+          "tweet_count": 5003
+        },
+        "url": "",
+        "username": "HandleMarke",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

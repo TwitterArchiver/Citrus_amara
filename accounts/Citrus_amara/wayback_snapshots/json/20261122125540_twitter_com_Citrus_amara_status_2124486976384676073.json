@@ -1,0 +1,306 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1866458229527764992",
+    "conversation_id": "2120128030228226263",
+    "created_at": "2026-11-22T12:55:40.000Z",
+    "display_text_range": [
+      8,
+      26
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-22T13:55:40.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124486976384676073"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "2105918859022860288",
+          "start": 0,
+          "username": "wintcb"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124486976384676073",
+    "in_reply_to_user_id": "2105918859022860288",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120128030228226263",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@wintcb 我B1以前是这个，现在被断音挤下去了"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3441,
+        "media_key": "3_2120128013522337792",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWw1MgRagAAMuHb.jpg",
+        "width": 3072
+      },
+      {
+        "height": 360,
+        "media_key": "3_2120128024972775425",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWw1NK7aUAEBans.jpg",
+        "width": 360
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1866458229527764992",
+        "conversation_id": "2120128030228226263",
+        "created_at": "2026-11-22T12:55:40.000Z",
+        "display_text_range": [
+          8,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T13:55:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124486976384676073"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2105918859022860288",
+              "start": 0,
+              "username": "wintcb"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124486976384676073",
+        "in_reply_to_user_id": "2105918859022860288",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120128030228226263",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@wintcb 我B1以前是这个，现在被断音挤下去了"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120128013522337792",
+            "3_2120128024972775425"
+          ]
+        },
+        "author_id": "2105918859022860288",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2120128030228226263",
+        "created_at": "2026-11-10T12:14:47.000Z",
+        "display_text_range": [
+          0,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T13:14:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120128030228226263"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/A9x2wDpx0j",
+              "end": 60,
+              "expanded_url": "https://x.com/wintcb/status/2120128030228226263/photo/1",
+              "media_key": "3_2120128013522337792",
+              "start": 37,
+              "url": "https://t.co/A9x2wDpx0j"
+            },
+            {
+              "display_url": "pic.x.com/A9x2wDpx0j",
+              "end": 60,
+              "expanded_url": "https://x.com/wintcb/status/2120128030228226263/photo/2",
+              "media_key": "3_2120128024972775425",
+              "start": 37,
+              "url": "https://t.co/A9x2wDpx0j"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120128030228226263",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2120128013522337792"
+          },
+          {
+            "media_key": "3_2120128024972775425"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 318,
+          "like_count": 4,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "有人懂这首吗\n超好听呜呜呜呜\n我希望所有w1到w3都吃一口这个，好听好吃 https://t.co/A9x2wDpx0j"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-12-10T12:21:43.000Z",
+        "description": "哈夫克医疗部官方账号@HAVVK_CORP \n--\nenby/多意识体/药物滥用/解离障碍\n意识形态混乱。\n---\nπ@Vacue138950\n妹妹@shsh548866\n主人@zqtlovekris99",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 21,
+                "start": 10,
+                "username": "HAVVK_CORP"
+              },
+              {
+                "end": 71,
+                "start": 59,
+                "username": "Vacue138950"
+              },
+              {
+                "end": 85,
+                "start": 74,
+                "username": "shsh548866"
+              },
+              {
+                "end": 102,
+                "start": 88,
+                "username": "zqtlovekris99"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/citrus_amara",
+                "end": 23,
+                "expanded_url": "https://ngl.link/citrus_amara",
+                "start": 0,
+                "url": "https://t.co/V6d8rwB5Rn"
+              }
+            ]
+          }
+        },
+        "id": "1866458229527764992",
+        "is_identity_verified": false,
+        "location": "Zolpidem Union",
+        "most_recent_tweet_id": "2124486976384676073",
+        "name": "苦橙",
+        "pinned_tweet_id": "2096796287257411778",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1866458229527764992/1776605949",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101458415356895232/PefQECbR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1715,
+          "following_count": 1269,
+          "like_count": 21698,
+          "listed_count": 6,
+          "media_count": 477,
+          "tweet_count": 12367
+        },
+        "url": "https://t.co/V6d8rwB5Rn",
+        "username": "Citrus_amara",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-02T07:13:35.000Z",
+        "description": "ena推，主要玩音游和方舟，爱听术曲(≖֊≖)\n在读大学生，maimaidx爱好者",
+        "id": "2105918859022860288",
+        "is_identity_verified": false,
+        "location": "滚木",
+        "most_recent_tweet_id": "2124480663562969133",
+        "name": "wintcb",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2105918859022860288/1793720493",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117643348513308673/IB8XwkGu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 44,
+          "following_count": 157,
+          "like_count": 6616,
+          "listed_count": 0,
+          "media_count": 171,
+          "tweet_count": 1155
+        },
+        "url": "",
+        "username": "wintcb",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

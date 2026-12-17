@@ -1,0 +1,359 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1866458229527764992",
+    "conversation_id": "2132250531771105506",
+    "created_at": "2026-12-14T05:58:09.000Z",
+    "display_text_range": [
+      30,
+      63
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-14T06:58:09.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2132354436530057404"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1699273459325390848",
+          "start": 0,
+          "username": "DurantRaym93677"
+        },
+        {
+          "end": 29,
+          "id": "1139393240",
+          "start": 17,
+          "username": "noahatwhere"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132354436530057404",
+    "in_reply_to_user_id": "1699273459325390848",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2132260147842174999",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@DurantRaym93677 @noahatwhere 碳基小模型真给生物医学数据库污染太多了。我干过这事我有发言权。。。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1866458229527764992",
+        "conversation_id": "2132250531771105506",
+        "created_at": "2026-12-14T05:58:09.000Z",
+        "display_text_range": [
+          30,
+          63
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-14T06:58:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132354436530057404"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1699273459325390848",
+              "start": 0,
+              "username": "DurantRaym93677"
+            },
+            {
+              "end": 29,
+              "id": "1139393240",
+              "start": 17,
+              "username": "noahatwhere"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132354436530057404",
+        "in_reply_to_user_id": "1699273459325390848",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132260147842174999",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@DurantRaym93677 @noahatwhere 碳基小模型真给生物医学数据库污染太多了。我干过这事我有发言权。。。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1699273459325390848",
+        "conversation_id": "2132250531771105506",
+        "created_at": "2026-12-13T23:43:29.000Z",
+        "display_text_range": [
+          13,
+          51
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-14T00:43:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132260147842174999"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1139393240",
+              "start": 0,
+              "username": "noahatwhere"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132260147842174999",
+        "in_reply_to_user_id": "1139393240",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 248,
+          "like_count": 9,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132250531771105506",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@noahatwhere 生物医学地基全是雷，这怎么玩，让ai直接从底层做起吧。碳基小模型天天撒谎犯贱"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-12-10T12:21:43.000Z",
+        "description": "哈夫克医疗部官方账号@HAVVK_CORP \n--\nenby/多意识体/药物滥用/解离障碍\n意识形态混乱。\n与我互动就可以互fo了！\n---\nπ@Vacue138950\n妹妹@shsh548866\n主人@zqtlovekris99",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 21,
+                "start": 10,
+                "username": "HAVVK_CORP"
+              },
+              {
+                "end": 84,
+                "start": 72,
+                "username": "Vacue138950"
+              },
+              {
+                "end": 98,
+                "start": 87,
+                "username": "shsh548866"
+              },
+              {
+                "end": 115,
+                "start": 101,
+                "username": "zqtlovekris99"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/citrus_amara",
+                "end": 23,
+                "expanded_url": "https://ngl.link/citrus_amara",
+                "start": 0,
+                "url": "https://t.co/V6d8rwB5Rn"
+              }
+            ]
+          }
+        },
+        "id": "1866458229527764992",
+        "is_identity_verified": false,
+        "location": "Zolpidem Union",
+        "most_recent_tweet_id": "2132354436530057404",
+        "name": "苦橙",
+        "pinned_tweet_id": "2129937102171484194",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1866458229527764992/1776605949",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128730483986935808/a5k_GMIA_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1783,
+          "following_count": 1315,
+          "like_count": 22092,
+          "listed_count": 7,
+          "media_count": 499,
+          "tweet_count": 12786
+        },
+        "url": "https://t.co/V6d8rwB5Rn",
+        "username": "Citrus_amara",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-09-06T04:09:04.000Z",
+        "description": "🍊 あぁ 闇はただ純粋で | \n🚼🔑裏: @AmmieColl84391 / 🌠サブ: @AuroraYume (フォロー大歓迎) | 💼 Speaker of the Parliament of @enchenia | 💕 @Chiyorin0908 @AKBNyohira",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 36,
+                "start": 21,
+                "username": "AmmieColl84391"
+              },
+              {
+                "end": 55,
+                "start": 44,
+                "username": "AuroraYume"
+              },
+              {
+                "end": 108,
+                "start": 99,
+                "username": "enchenia"
+              },
+              {
+                "end": 126,
+                "start": 113,
+                "username": "Chiyorin0908"
+              },
+              {
+                "end": 138,
+                "start": 127,
+                "username": "AKBNyohira"
+              }
+            ]
+          }
+        },
+        "id": "1699273459325390848",
+        "is_identity_verified": false,
+        "location": "Japan",
+        "most_recent_tweet_id": "2132289776258818501",
+        "name": "Luke 鈴木 さくらみ⛩️",
+        "pinned_tweet_id": "1991375034833883218",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1699273459325390848/1738540793",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2036740912668389376/LWPePSYk_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4067,
+          "following_count": 4708,
+          "like_count": 57411,
+          "listed_count": 20,
+          "media_count": 701,
+          "tweet_count": 14538
+        },
+        "url": "",
+        "username": "DurantRaym93677",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2013-02-01T11:17:33.000Z",
+        "description": "PhD, Founding Staff @ Stealth Startup, World Model/Video Model\nprev. Harvard Researcher\nMy side building: https://t.co/pzI7NIZk7e & https://t.co/PuJm2Nl5rz",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "peekdesign.space",
+                "end": 129,
+                "expanded_url": "http://peekdesign.space",
+                "start": 106,
+                "url": "https://t.co/pzI7NIZk7e"
+              },
+              {
+                "display_url": "zencompute.dev",
+                "end": 155,
+                "expanded_url": "http://zencompute.dev/",
+                "start": 132,
+                "url": "https://t.co/PuJm2Nl5rz"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "yingwei.io",
+                "end": 23,
+                "expanded_url": "http://yingwei.io",
+                "start": 0,
+                "url": "https://t.co/D0LSKo4iUP"
+              }
+            ]
+          }
+        },
+        "id": "1139393240",
+        "is_identity_verified": true,
+        "location": "San Francisco, CA",
+        "most_recent_tweet_id": "2132325521396810174",
+        "name": "NoaX",
+        "pinned_tweet_id": "2130099893775818891",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1139393240/1793677531",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116778836188913664/rbpTXx8H_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10605,
+          "following_count": 495,
+          "like_count": 8665,
+          "listed_count": 59,
+          "media_count": 112,
+          "tweet_count": 3015
+        },
+        "url": "https://t.co/D0LSKo4iUP",
+        "username": "noahatwhere",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

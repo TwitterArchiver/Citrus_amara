@@ -1,0 +1,349 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1866458229527764992",
+    "conversation_id": "2131813954489893375",
+    "created_at": "2026-12-13T09:44:15.000Z",
+    "display_text_range": [
+      38,
+      136
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-13T10:44:15.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2132048949297258958"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1042112703060307968",
+          "start": 0,
+          "username": "EQ24_103"
+        },
+        {
+          "end": 26,
+          "id": "1160754897651847169",
+          "start": 10,
+          "username": "LilianeAshrobel"
+        },
+        {
+          "end": 37,
+          "id": "1696079711556993024",
+          "start": 27,
+          "username": "Fentex333"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132048949297258958",
+    "in_reply_to_user_id": "1042112703060307968",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131992240751014360",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@EQ24_103 @LilianeAshrobel @Fentex333 毒品前体。\n如果你听说过前药这个概念的话...BDO就是GHB的前药。不过BDO和GHB起效速度差的很多。BDO依赖肝脏代谢，所以个人差大，我用的话差不多1到2个小时才能有效。。。GHB就很快了。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1866458229527764992",
+        "conversation_id": "2131813954489893375",
+        "created_at": "2026-12-13T09:44:15.000Z",
+        "display_text_range": [
+          38,
+          136
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-13T10:44:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132048949297258958"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1042112703060307968",
+              "start": 0,
+              "username": "EQ24_103"
+            },
+            {
+              "end": 26,
+              "id": "1160754897651847169",
+              "start": 10,
+              "username": "LilianeAshrobel"
+            },
+            {
+              "end": 37,
+              "id": "1696079711556993024",
+              "start": 27,
+              "username": "Fentex333"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132048949297258958",
+        "in_reply_to_user_id": "1042112703060307968",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131992240751014360",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@EQ24_103 @LilianeAshrobel @Fentex333 毒品前体。\n如果你听说过前药这个概念的话...BDO就是GHB的前药。不过BDO和GHB起效速度差的很多。BDO依赖肝脏代谢，所以个人差大，我用的话差不多1到2个小时才能有效。。。GHB就很快了。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1042112703060307968",
+        "conversation_id": "2131813954489893375",
+        "created_at": "2026-12-13T05:58:55.000Z",
+        "display_text_range": [
+          28,
+          41
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-13T06:58:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131992240751014360"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1160754897651847169",
+              "start": 0,
+              "username": "LilianeAshrobel"
+            },
+            {
+              "end": 27,
+              "id": "1696079711556993024",
+              "start": 17,
+              "username": "Fentex333"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131992240751014360",
+        "in_reply_to_user_id": "1160754897651847169",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 431,
+          "like_count": 0,
+          "quote_count": 1,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131989779361493017",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@LilianeAshrobel @Fentex333 你可以理解为这是tm的毒品"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-12-10T12:21:43.000Z",
+        "description": "哈夫克医疗部官方账号@HAVVK_CORP \n--\nenby/多意识体/药物滥用/解离障碍\n意识形态混乱。\n与我互动就可以互fo了！\n---\nπ@Vacue138950\n妹妹@shsh548866\n主人@zqtlovekris99",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 21,
+                "start": 10,
+                "username": "HAVVK_CORP"
+              },
+              {
+                "end": 84,
+                "start": 72,
+                "username": "Vacue138950"
+              },
+              {
+                "end": 98,
+                "start": 87,
+                "username": "shsh548866"
+              },
+              {
+                "end": 115,
+                "start": 101,
+                "username": "zqtlovekris99"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/citrus_amara",
+                "end": 23,
+                "expanded_url": "https://ngl.link/citrus_amara",
+                "start": 0,
+                "url": "https://t.co/V6d8rwB5Rn"
+              }
+            ]
+          }
+        },
+        "id": "1866458229527764992",
+        "is_identity_verified": false,
+        "location": "Zolpidem Union",
+        "most_recent_tweet_id": "2132048949297258958",
+        "name": "苦橙",
+        "pinned_tweet_id": "2129937102171484194",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1866458229527764992/1776605949",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128730483986935808/a5k_GMIA_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1786,
+          "following_count": 1304,
+          "like_count": 22086,
+          "listed_count": 7,
+          "media_count": 497,
+          "tweet_count": 12753
+        },
+        "url": "https://t.co/V6d8rwB5Rn",
+        "username": "Citrus_amara",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-09-18T18:06:44.000Z",
+        "description": "Aleksander Kalman Ryback\n是无聊乐子人。",
+        "id": "1042112703060307968",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2132006147267740065",
+        "name": "恶魔天从降",
+        "pinned_tweet_id": "2129390894004793685",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1042112703060307968/1794532925",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2129356321975881728/nMa1jf9F_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8,
+          "following_count": 72,
+          "like_count": 339,
+          "listed_count": 0,
+          "media_count": 34,
+          "tweet_count": 153
+        },
+        "url": "",
+        "username": "EQ24_103",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-08-12T03:28:28.000Z",
+        "description": "仙",
+        "id": "1160754897651847169",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2132040272540234209",
+        "name": "缘",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1160755243539300352/So1ZDRxx_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13,
+          "following_count": 81,
+          "like_count": 102,
+          "listed_count": 0,
+          "media_count": 3,
+          "tweet_count": 359
+        },
+        "url": "",
+        "username": "LilianeAshrobel",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-08-28T08:38:30.000Z",
+        "description": "｜2011(15yo)｜HRT26.4｜双相｜MtX/F｜\n｜📖IBGrade10｜🎹钢专｜现居🇦🇹｜\n另外的号@FentexQWQ，想交朋友喵🥺",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 66,
+                "start": 56,
+                "username": "FentexQWQ"
+              }
+            ]
+          }
+        },
+        "id": "1696079711556993024",
+        "is_identity_verified": false,
+        "location": "互fo…",
+        "most_recent_tweet_id": "2131813954489893375",
+        "name": "Fentex",
+        "pinned_tweet_id": "2098284194853945571",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1696079711556993024/1789464916",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095356483940818945/H6XdMP76_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 737,
+          "following_count": 701,
+          "like_count": 151,
+          "listed_count": 1,
+          "media_count": 63,
+          "tweet_count": 215
+        },
+        "url": "",
+        "username": "Fentex333",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

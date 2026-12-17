@@ -1,0 +1,481 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1866458229527764992",
+    "conversation_id": "2124820454334722224",
+    "created_at": "2026-11-23T11:00:48.000Z",
+    "display_text_range": [
+      0,
+      151
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-23T12:00:48.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2124820454334722224"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 104,
+          "start": 98,
+          "tag": "三角洲行动"
+        },
+        {
+          "end": 108,
+          "start": 105,
+          "tag": "败北"
+        },
+        {
+          "end": 112,
+          "start": 109,
+          "tag": "送死"
+        },
+        {
+          "end": 116,
+          "start": 113,
+          "tag": "自毁"
+        },
+        {
+          "end": 122,
+          "start": 117,
+          "tag": "男尊女卑"
+        },
+        {
+          "end": 126,
+          "start": 123,
+          "tag": "压榨"
+        },
+        {
+          "end": 130,
+          "start": 127,
+          "tag": "上贡"
+        },
+        {
+          "end": 134,
+          "start": 131,
+          "tag": "傻逼"
+        },
+        {
+          "end": 139,
+          "start": 135,
+          "tag": "母王八"
+        },
+        {
+          "end": 143,
+          "start": 140,
+          "tag": "死妈"
+        },
+        {
+          "end": 147,
+          "start": 144,
+          "tag": "宰杀"
+        },
+        {
+          "end": 151,
+          "start": 148,
+          "tag": "倒贴"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "x.com/xi_yao70159/st…",
+          "end": 175,
+          "expanded_url": "https://twitter.com/xi_yao70159/status/2124364415369646096",
+          "start": 152,
+          "url": "https://t.co/7Dp4AM2lkY"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124820454334722224",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124364415369646096",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "收三角洲车队麦晓雯.焊工，上贡游戏体验给老子修车给老子黑主防，吃到的分全部用来给我叫车，让你个傻逼下车黑载具被打死了听着老子嘲笑高潮喷卵。带着巡飞弹进去齐射到对面载具出不来～麦晓雯乌鲁鲁速度报名 #三角洲行动 #败北 #送死 #自毁 #男尊女卑 #压榨 #上贡 #傻逼 #母王八 #死妈 #宰杀 #倒贴 https://t.co/7Dp4AM2lkY"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 22801,
+        "height": 582,
+        "media_key": "13_2124364310742720512",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2124364310742720512/img/UtUQyeQjU78N_ZFP.jpg",
+        "public_metrics": {
+          "view_count": 110937
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2124364310742720512/vid/avc1/592x270/vZ4IHvakWRJh6VqN.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2124364310742720512/vid/avc1/790x360/aYgtPyCt7AGMgXK8.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2124364310742720512/vid/avc1/1280x582/Gn6oLyuUyQSrwcLB.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2124364310742720512/pl/UhJZLKFnxrcyA9Jw.m3u8?v=cfc"
+          }
+        ],
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1866458229527764992",
+        "conversation_id": "2124820454334722224",
+        "created_at": "2026-11-23T11:00:48.000Z",
+        "display_text_range": [
+          0,
+          151
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T12:00:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124820454334722224"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 104,
+              "start": 98,
+              "tag": "三角洲行动"
+            },
+            {
+              "end": 108,
+              "start": 105,
+              "tag": "败北"
+            },
+            {
+              "end": 112,
+              "start": 109,
+              "tag": "送死"
+            },
+            {
+              "end": 116,
+              "start": 113,
+              "tag": "自毁"
+            },
+            {
+              "end": 122,
+              "start": 117,
+              "tag": "男尊女卑"
+            },
+            {
+              "end": 126,
+              "start": 123,
+              "tag": "压榨"
+            },
+            {
+              "end": 130,
+              "start": 127,
+              "tag": "上贡"
+            },
+            {
+              "end": 134,
+              "start": 131,
+              "tag": "傻逼"
+            },
+            {
+              "end": 139,
+              "start": 135,
+              "tag": "母王八"
+            },
+            {
+              "end": 143,
+              "start": 140,
+              "tag": "死妈"
+            },
+            {
+              "end": 147,
+              "start": 144,
+              "tag": "宰杀"
+            },
+            {
+              "end": 151,
+              "start": 148,
+              "tag": "倒贴"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "x.com/xi_yao70159/st…",
+              "end": 175,
+              "expanded_url": "https://twitter.com/xi_yao70159/status/2124364415369646096",
+              "start": 152,
+              "url": "https://t.co/7Dp4AM2lkY"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124820454334722224",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124364415369646096",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "收三角洲车队麦晓雯.焊工，上贡游戏体验给老子修车给老子黑主防，吃到的分全部用来给我叫车，让你个傻逼下车黑载具被打死了听着老子嘲笑高潮喷卵。带着巡飞弹进去齐射到对面载具出不来～麦晓雯乌鲁鲁速度报名 #三角洲行动 #败北 #送死 #自毁 #男尊女卑 #压榨 #上贡 #傻逼 #母王八 #死妈 #宰杀 #倒贴 https://t.co/7Dp4AM2lkY"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2124364310742720512"
+          ]
+        },
+        "author_id": "1798634301413888000",
+        "conversation_id": "2124364415369646096",
+        "created_at": "2026-11-22T04:48:40.000Z",
+        "display_text_range": [
+          0,
+          152
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T05:48:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124364415369646096"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 105,
+              "start": 99,
+              "tag": "三角洲行动"
+            },
+            {
+              "end": 109,
+              "start": 106,
+              "tag": "败北"
+            },
+            {
+              "end": 113,
+              "start": 110,
+              "tag": "送死"
+            },
+            {
+              "end": 117,
+              "start": 114,
+              "tag": "自毁"
+            },
+            {
+              "end": 123,
+              "start": 118,
+              "tag": "男尊女卑"
+            },
+            {
+              "end": 127,
+              "start": 124,
+              "tag": "压榨"
+            },
+            {
+              "end": 131,
+              "start": 128,
+              "tag": "上贡"
+            },
+            {
+              "end": 135,
+              "start": 132,
+              "tag": "傻逼"
+            },
+            {
+              "end": 140,
+              "start": 136,
+              "tag": "母王八"
+            },
+            {
+              "end": 144,
+              "start": 141,
+              "tag": "死妈"
+            },
+            {
+              "end": 148,
+              "start": 145,
+              "tag": "宰杀"
+            },
+            {
+              "end": 152,
+              "start": 149,
+              "tag": "倒贴"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/NziAyVd6XM",
+              "end": 176,
+              "expanded_url": "https://x.com/xi_yao70159/status/2124364415369646096/video/1",
+              "media_key": "13_2124364310742720512",
+              "start": 153,
+              "url": "https://t.co/NziAyVd6XM"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124364415369646096",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2124364310742720512"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 91,
+          "impression_count": 198130,
+          "like_count": 274,
+          "quote_count": 25,
+          "reply_count": 2,
+          "retweet_count": 19
+        },
+        "reply_settings": "mentionedUsers",
+        "text": "收三角洲上贡送死婊.母驴.母王八上贡哈夫币给老子起装给老子开房卡，摸到的东西全部跪下磕头上贡，让你个傻逼前方探路被打死了听着老子嘲笑高潮喷卵。带着大红进去送到你个傻逼仓库破产～女护航女傻逼速度报名 #三角洲行动 #败北 #送死 #自毁 #男尊女卑 #压榨 #上贡 #傻逼 #母王八 #死妈 #宰杀 #倒贴 https://t.co/NziAyVd6XM"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-12-10T12:21:43.000Z",
+        "description": "哈夫克医疗部官方账号@HAVVK_CORP \n--\nenby/多意识体/药物滥用/解离障碍\n意识形态混乱。\n---\nπ@Vacue138950\n妹妹@shsh548866\n主人@zqtlovekris99",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 21,
+                "start": 10,
+                "username": "HAVVK_CORP"
+              },
+              {
+                "end": 71,
+                "start": 59,
+                "username": "Vacue138950"
+              },
+              {
+                "end": 85,
+                "start": 74,
+                "username": "shsh548866"
+              },
+              {
+                "end": 102,
+                "start": 88,
+                "username": "zqtlovekris99"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/citrus_amara",
+                "end": 23,
+                "expanded_url": "https://ngl.link/citrus_amara",
+                "start": 0,
+                "url": "https://t.co/V6d8rwB5Rn"
+              }
+            ]
+          }
+        },
+        "id": "1866458229527764992",
+        "is_identity_verified": false,
+        "location": "Zolpidem Union",
+        "most_recent_tweet_id": "2124820454334722224",
+        "name": "苦橙",
+        "pinned_tweet_id": "2096796287257411778",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1866458229527764992/1776605949",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101458415356895232/PefQECbR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1719,
+          "following_count": 1272,
+          "like_count": 21711,
+          "listed_count": 6,
+          "media_count": 477,
+          "tweet_count": 12379
+        },
+        "url": "https://t.co/V6d8rwB5Rn",
+        "username": "Citrus_amara",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-06-06T08:34:01.000Z",
+        "description": "qq:3996989042\n压榨  辱骂  驯化\n不常上t 加q联系\n👉🏻傻逼哑巴别+",
+        "id": "1798634301413888000",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124749008396521852",
+        "name": "奚仲钥",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1887880448191168512/cWk4dS54_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 159,
+          "following_count": 30,
+          "like_count": 35,
+          "listed_count": 0,
+          "media_count": 4,
+          "tweet_count": 63
+        },
+        "url": "",
+        "username": "xi_yao70159",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

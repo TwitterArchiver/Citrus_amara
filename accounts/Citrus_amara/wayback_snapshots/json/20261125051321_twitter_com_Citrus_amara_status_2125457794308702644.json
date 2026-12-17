@@ -1,0 +1,451 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1866458229527764992",
+    "conversation_id": "2125122243554660677",
+    "created_at": "2026-11-25T05:13:21.000Z",
+    "display_text_range": [
+      38,
+      84
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-25T06:13:21.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125457794308702644"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1545407415159783424",
+          "start": 0,
+          "username": "Feng_Y_T"
+        },
+        {
+          "end": 18,
+          "id": "2066639563217657856",
+          "start": 10,
+          "username": "pigsilm"
+        },
+        {
+          "end": 31,
+          "id": "1761861143780528128",
+          "start": 19,
+          "username": "Finding8964"
+        },
+        {
+          "end": 37,
+          "id": "1720665183188922368",
+          "start": 32,
+          "username": "grok"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125457794308702644",
+    "in_reply_to_user_id": "1545407415159783424",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125239492265267507",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Feng_Y_T @pigsilm @Finding8964 @grok 所以她有没有被精神病过，我在NKU哲学院上查了一下她2022年到2025年中间三年没出过成果"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2608,
+        "media_key": "3_2125239482656133120",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX5eDKpakAAfg6c.jpg",
+        "width": 1200
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1866458229527764992",
+        "conversation_id": "2125122243554660677",
+        "created_at": "2026-11-25T05:13:21.000Z",
+        "display_text_range": [
+          38,
+          84
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T06:13:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125457794308702644"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1545407415159783424",
+              "start": 0,
+              "username": "Feng_Y_T"
+            },
+            {
+              "end": 18,
+              "id": "2066639563217657856",
+              "start": 10,
+              "username": "pigsilm"
+            },
+            {
+              "end": 31,
+              "id": "1761861143780528128",
+              "start": 19,
+              "username": "Finding8964"
+            },
+            {
+              "end": 37,
+              "id": "1720665183188922368",
+              "start": 32,
+              "username": "grok"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125457794308702644",
+        "in_reply_to_user_id": "1545407415159783424",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125239492265267507",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Feng_Y_T @pigsilm @Finding8964 @grok 所以她有没有被精神病过，我在NKU哲学院上查了一下她2022年到2025年中间三年没出过成果"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125239482656133120"
+          ]
+        },
+        "author_id": "1545407415159783424",
+        "conversation_id": "2125122243554660677",
+        "created_at": "2026-11-24T14:45:54.000Z",
+        "display_text_range": [
+          28,
+          52
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T15:45:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125239492265267507"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "2066639563217657856",
+              "start": 0,
+              "username": "pigsilm"
+            },
+            {
+              "end": 21,
+              "id": "1761861143780528128",
+              "start": 9,
+              "username": "Finding8964"
+            },
+            {
+              "end": 27,
+              "id": "1720665183188922368",
+              "start": 22,
+              "username": "grok"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/7fBqdDXIjL",
+              "end": 76,
+              "expanded_url": "https://x.com/Feng_Y_T/status/2125239492265267507/photo/1",
+              "media_key": "3_2125239482656133120",
+              "start": 53,
+              "url": "https://t.co/7fBqdDXIjL"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125239492265267507",
+        "in_reply_to_user_id": "2066639563217657856",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2125239482656133120"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 3697,
+          "like_count": 19,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125184777573769390",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@pigsilm @Finding8964 @grok 傻逼之所以是傻逼是因为傻逼缺少足够的信息获取能力 https://t.co/7fBqdDXIjL"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-12-10T12:21:43.000Z",
+        "description": "哈夫克医疗部官方账号@HAVVK_CORP \n--\nenby/多意识体/药物滥用/解离障碍\n意识形态混乱。\n---\nπ@Vacue138950\n妹妹@shsh548866\n主人@zqtlovekris99",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 21,
+                "start": 10,
+                "username": "HAVVK_CORP"
+              },
+              {
+                "end": 71,
+                "start": 59,
+                "username": "Vacue138950"
+              },
+              {
+                "end": 85,
+                "start": 74,
+                "username": "shsh548866"
+              },
+              {
+                "end": 102,
+                "start": 88,
+                "username": "zqtlovekris99"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/citrus_amara",
+                "end": 23,
+                "expanded_url": "https://ngl.link/citrus_amara",
+                "start": 0,
+                "url": "https://t.co/V6d8rwB5Rn"
+              }
+            ]
+          }
+        },
+        "id": "1866458229527764992",
+        "is_identity_verified": false,
+        "location": "Zolpidem Union",
+        "most_recent_tweet_id": "2125457794308702644",
+        "name": "苦橙",
+        "pinned_tweet_id": "2096796287257411778",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1866458229527764992/1776605949",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101458415356895232/PefQECbR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1723,
+          "following_count": 1272,
+          "like_count": 21732,
+          "listed_count": 6,
+          "media_count": 477,
+          "tweet_count": 12401
+        },
+        "url": "https://t.co/V6d8rwB5Rn",
+        "username": "Citrus_amara",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-07-08T14:00:28.000Z",
+        "description": "",
+        "id": "1545407415159783424",
+        "is_identity_verified": false,
+        "location": "Sweden",
+        "most_recent_tweet_id": "2125343727422156988",
+        "name": "Feng_N_K",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1545407415159783424/1793824256",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1798638697140858880/M04sEgBc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 21,
+          "following_count": 286,
+          "like_count": 1940,
+          "listed_count": 0,
+          "media_count": 34,
+          "tweet_count": 1713
+        },
+        "url": "",
+        "username": "Feng_Y_T",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-15T21:51:11.000Z",
+        "description": "",
+        "id": "2066639563217657856",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125456935822758177",
+        "name": "骂傻逼，不是真正的快乐！",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2125096705758781440/huyj0cUU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 35,
+          "following_count": 17,
+          "like_count": 636,
+          "listed_count": 1,
+          "media_count": 28,
+          "tweet_count": 1196
+        },
+        "url": "",
+        "username": "pigsilm",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-02-25T21:10:21.000Z",
+        "description": "🇨🇦 落基山下看世界；\n基督徒 / 独立时评人。\n邮箱：finding8964@proton.me",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/findingca",
+                "end": 23,
+                "expanded_url": "https://buymeacoffee.com/findingca",
+                "start": 0,
+                "url": "https://t.co/QoKyeAKHxu"
+              }
+            ]
+          }
+        },
+        "id": "1761861143780528128",
+        "is_identity_verified": false,
+        "location": "North American",
+        "most_recent_tweet_id": "2125453600155668933",
+        "name": "𝓕𝓲𝓷𝓭𝓲𝓷𝓰",
+        "pinned_tweet_id": "2123265009098670355",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1761861143780528128/1781181482",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2072883597418328064/bdooq1RW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 48514,
+          "following_count": 7371,
+          "like_count": 133950,
+          "listed_count": 234,
+          "media_count": 1992,
+          "tweet_count": 55074
+        },
+        "url": "https://t.co/QoKyeAKHxu",
+        "username": "Finding8964",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/profile_images/2108973816865067008/eES3dbLy_bigger.jpg",
+          "description": "SpaceX Super Intelligence",
+          "url": "https://twitter.com/SpaceXSI",
+          "user_id": [
+            "1661523610111193088"
+          ]
+        },
+        "created_at": "2023-11-04T04:52:34.000Z",
+        "description": "@grok it",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 5,
+                "start": 0,
+                "username": "grok"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "grok.com/download",
+                "end": 23,
+                "expanded_url": "http://grok.com/download",
+                "start": 0,
+                "url": "https://t.co/fqNKQSjjG9"
+              }
+            ]
+          }
+        },
+        "id": "1720665183188922368",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125457810695561615",
+        "name": "Grok",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720665183188922368/1778202520",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2057885623374290944/lmj0pawP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9447135,
+          "following_count": 4,
+          "like_count": 146,
+          "listed_count": 8265,
+          "media_count": 4107016,
+          "tweet_count": 152074847
+        },
+        "url": "https://t.co/fqNKQSjjG9",
+        "username": "grok",
+        "verified": true,
+        "verified_type": "business"
+      }
+    ]
+  }
+}

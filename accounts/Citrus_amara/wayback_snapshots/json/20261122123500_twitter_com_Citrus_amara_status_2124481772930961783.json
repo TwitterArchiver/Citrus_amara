@@ -1,0 +1,233 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1866458229527764992",
+    "conversation_id": "2124481772930961783",
+    "created_at": "2026-11-22T12:35:00.000Z",
+    "display_text_range": [
+      0,
+      110
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-22T13:35:00.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2124481772930961783"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/Citrus_amara/s…",
+          "end": 134,
+          "expanded_url": "https://twitter.com/Citrus_amara/status/2124472190313578955",
+          "start": 111,
+          "url": "https://t.co/TSOdPrQItF"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124481772930961783",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124472190313578955",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "那我真要说了。小孩真的很诡异，他们会自发地抱团，但我完全不想那么做，然后男的就开始拿我当玩具了。。嗯对具体记不清了反正拉过来踹两下或者手欠打几下这种。我完全不想管他们我只想好好学习好好读书然后成为一个卷b卷死你们这帮傻逼 https://t.co/TSOdPrQItF"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1866458229527764992",
+        "conversation_id": "2124481772930961783",
+        "created_at": "2026-11-22T12:35:00.000Z",
+        "display_text_range": [
+          0,
+          110
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T13:35:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124481772930961783"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Citrus_amara/s…",
+              "end": 134,
+              "expanded_url": "https://twitter.com/Citrus_amara/status/2124472190313578955",
+              "start": 111,
+              "url": "https://t.co/TSOdPrQItF"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124481772930961783",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124472190313578955",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "那我真要说了。小孩真的很诡异，他们会自发地抱团，但我完全不想那么做，然后男的就开始拿我当玩具了。。嗯对具体记不清了反正拉过来踹两下或者手欠打几下这种。我完全不想管他们我只想好好学习好好读书然后成为一个卷b卷死你们这帮傻逼 https://t.co/TSOdPrQItF"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1866458229527764992",
+        "conversation_id": "2124472190313578955",
+        "created_at": "2026-11-22T11:56:55.000Z",
+        "display_text_range": [
+          0,
+          99
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T12:56:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124472190313578955"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/fuckez6st/stat…",
+              "end": 123,
+              "expanded_url": "https://twitter.com/fuckez6st/status/2123362886646948080",
+              "start": 100,
+              "url": "https://t.co/7Fk3aMwT5X"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124472190313578955",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 78,
+          "like_count": 0,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123362886646948080",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "这个帖子很神奇，第一次quote的时候贴主是跨畜，第二次quote的时候贴主就变成男的了。\n如果这样的话我是不是也能通过发表恨男言论来让你们觉得我是女的？我确实恨顺直男，小时候被他们搞得我真的操了。 https://t.co/7Fk3aMwT5X"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-12-10T12:21:43.000Z",
+        "description": "哈夫克医疗部官方账号@HAVVK_CORP \n--\nenby/多意识体/药物滥用/解离障碍\n意识形态混乱。\n---\nπ@Vacue138950\n妹妹@shsh548866\n主人@zqtlovekris99",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 21,
+                "start": 10,
+                "username": "HAVVK_CORP"
+              },
+              {
+                "end": 71,
+                "start": 59,
+                "username": "Vacue138950"
+              },
+              {
+                "end": 85,
+                "start": 74,
+                "username": "shsh548866"
+              },
+              {
+                "end": 102,
+                "start": 88,
+                "username": "zqtlovekris99"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/citrus_amara",
+                "end": 23,
+                "expanded_url": "https://ngl.link/citrus_amara",
+                "start": 0,
+                "url": "https://t.co/V6d8rwB5Rn"
+              }
+            ]
+          }
+        },
+        "id": "1866458229527764992",
+        "is_identity_verified": false,
+        "location": "Zolpidem Union",
+        "most_recent_tweet_id": "2124481772930961783",
+        "name": "苦橙",
+        "pinned_tweet_id": "2096796287257411778",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1866458229527764992/1776605949",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101458415356895232/PefQECbR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1715,
+          "following_count": 1268,
+          "like_count": 21698,
+          "listed_count": 6,
+          "media_count": 477,
+          "tweet_count": 12365
+        },
+        "url": "https://t.co/V6d8rwB5Rn",
+        "username": "Citrus_amara",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,308 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1866458229527764992",
+    "conversation_id": "2127581609469886580",
+    "created_at": "2026-12-02T11:20:42.000Z",
+    "display_text_range": [
+      22,
+      88
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-02T12:20:42.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128086953841041453"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "2118406226640035840",
+          "start": 0,
+          "username": "gacochx"
+        },
+        {
+          "end": 21,
+          "id": "1028925064601788417",
+          "start": 9,
+          "username": "BeiKunKun22"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128086953841041453",
+    "in_reply_to_user_id": "2118406226640035840",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127612426678104088",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "other",
+    "text": "@gacochx @BeiKunKun22 原来这是人类的本能啊，我还以为这只是人们对AIDS的长期偏见导致的过度恐慌。看起来人类拥有一眼识别出任何传染病的本能了，这是好事啊！"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1866458229527764992",
+        "conversation_id": "2127581609469886580",
+        "created_at": "2026-12-02T11:20:42.000Z",
+        "display_text_range": [
+          22,
+          88
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T12:20:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128086953841041453"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "2118406226640035840",
+              "start": 0,
+              "username": "gacochx"
+            },
+            {
+              "end": 21,
+              "id": "1028925064601788417",
+              "start": 9,
+              "username": "BeiKunKun22"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128086953841041453",
+        "in_reply_to_user_id": "2118406226640035840",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127612426678104088",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "other",
+        "text": "@gacochx @BeiKunKun22 原来这是人类的本能啊，我还以为这只是人们对AIDS的长期偏见导致的过度恐慌。看起来人类拥有一眼识别出任何传染病的本能了，这是好事啊！"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2118406226640035840",
+        "conversation_id": "2127581609469886580",
+        "created_at": "2026-12-01T03:55:06.000Z",
+        "display_text_range": [
+          13,
+          121
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T04:55:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127612426678104088"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1028925064601788417",
+              "start": 0,
+              "username": "BeiKunKun22"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127612426678104088",
+        "in_reply_to_user_id": "1028925064601788417",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 9781,
+          "like_count": 105,
+          "quote_count": 0,
+          "reply_count": 6,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127581609469886580",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "other",
+        "text": "@BeiKunKun22 很难评，哪怕我知道不传染我也会恐惧，这是我的本能，商家因为害怕损失所以拉黑，符合商业逻辑，但是反过来想想，健身房也不是人人办卡做体检吧？各种传染病的人刻意隐瞒或不自知的在里面锻炼，这个人很真诚，只是很多人不接受，难评"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-12-10T12:21:43.000Z",
+        "description": "哈夫克医疗部官方账号@HAVVK_CORP \n--\nenby/多意识体/药物滥用/解离障碍\n意识形态混乱。\n与我互动就可以互fo了！\n---\nπ@Vacue138950\n妹妹@shsh548866\n主人@zqtlovekris99",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 21,
+                "start": 10,
+                "username": "HAVVK_CORP"
+              },
+              {
+                "end": 84,
+                "start": 72,
+                "username": "Vacue138950"
+              },
+              {
+                "end": 98,
+                "start": 87,
+                "username": "shsh548866"
+              },
+              {
+                "end": 115,
+                "start": 101,
+                "username": "zqtlovekris99"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/citrus_amara",
+                "end": 23,
+                "expanded_url": "https://ngl.link/citrus_amara",
+                "start": 0,
+                "url": "https://t.co/V6d8rwBDGV"
+              }
+            ]
+          }
+        },
+        "id": "1866458229527764992",
+        "is_identity_verified": false,
+        "location": "Zolpidem Union",
+        "most_recent_tweet_id": "2128086953841041453",
+        "name": "苦橙",
+        "pinned_tweet_id": "2096796287257411778",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1866458229527764992/1776605949",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101458415356895232/PefQECbR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1729,
+          "following_count": 1279,
+          "like_count": 21871,
+          "listed_count": 6,
+          "media_count": 482,
+          "tweet_count": 12503
+        },
+        "url": "https://t.co/V6d8rwBDGV",
+        "username": "Citrus_amara",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-05T18:14:38.000Z",
+        "description": "",
+        "id": "2118406226640035840",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2128079062807801922",
+        "name": "gacoc",
+        "profile_banner_url": "",
+        "profile_image_url": "https://abs.twimg.com/sticky/default_profile_images/default_profile_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1,
+          "following_count": 12,
+          "like_count": 11,
+          "listed_count": 0,
+          "media_count": 13,
+          "tweet_count": 206
+        },
+        "url": "",
+        "username": "gacochx",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-08-13T08:43:46.000Z",
+        "description": "这里是我的QQ空间。是会频繁发自己想法的人，如有冒犯可以静音。首页置顶有我的使用指南，喜欢的记得给主播点点关注。福瑞真是太棒啦！",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "furrysky.com",
+                "end": 23,
+                "expanded_url": "http://furrysky.com",
+                "start": 0,
+                "url": "https://t.co/vUXpuwTP3W"
+              }
+            ]
+          }
+        },
+        "id": "1028925064601788417",
+        "is_identity_verified": false,
+        "location": "月球，境外势力",
+        "most_recent_tweet_id": "2128065645002825752",
+        "name": "北冥饼鲲",
+        "pinned_tweet_id": "2108513030044848517",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1028925064601788417/1782901416",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2087197056813142016/DUEO0x9y_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5221,
+          "following_count": 1213,
+          "like_count": 14025,
+          "listed_count": 9,
+          "media_count": 1354,
+          "tweet_count": 6213
+        },
+        "url": "https://t.co/vUXpuwTP3W",
+        "username": "BeiKunKun22",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

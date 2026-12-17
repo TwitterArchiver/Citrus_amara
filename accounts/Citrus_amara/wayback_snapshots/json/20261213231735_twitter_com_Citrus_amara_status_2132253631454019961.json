@@ -1,0 +1,276 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1866458229527764992",
+    "conversation_id": "2132253631454019961",
+    "created_at": "2026-12-13T23:17:35.000Z",
+    "display_text_range": [
+      0,
+      58
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-14T00:17:35.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2132253631454019961"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/N3kuv/status/2…",
+          "end": 82,
+          "expanded_url": "https://twitter.com/N3kuv/status/2132123100628357331",
+          "start": 59,
+          "url": "https://t.co/GnOUekErtr"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132253631454019961",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2132123100628357331",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "未来就是开药的时候混入正常患者里。最好是事多的老年人里。朝廷管不了，管了那帮老登一屁股坐那闹😄\n至于策划药，规避监管 https://t.co/GnOUekErtr"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1866458229527764992",
+        "conversation_id": "2132253631454019961",
+        "created_at": "2026-12-13T23:17:35.000Z",
+        "display_text_range": [
+          0,
+          58
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-14T00:17:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2132253631454019961"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/N3kuv/status/2…",
+              "end": 82,
+              "expanded_url": "https://twitter.com/N3kuv/status/2132123100628357331",
+              "start": 59,
+              "url": "https://t.co/GnOUekErtr"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132253631454019961",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132123100628357331",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "未来就是开药的时候混入正常患者里。最好是事多的老年人里。朝廷管不了，管了那帮老登一屁股坐那闹😄\n至于策划药，规避监管 https://t.co/GnOUekErtr"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1476198137589268480",
+        "conversation_id": "2132123100628357331",
+        "created_at": "2026-12-13T14:38:54.000Z",
+        "display_text_range": [
+          0,
+          132
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-13T15:38:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2132123100628357331"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2132123100628357331",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 10,
+          "impression_count": 4038,
+          "like_count": 119,
+          "quote_count": 6,
+          "reply_count": 7,
+          "retweet_count": 8
+        },
+        "reply_settings": "everyone",
+        "text": "我很害怕那种，被注视的感觉。pr拼团和策划药上央视财经了。尽管里面用了很多很夸张的词汇，但是我不知道未来在哪。我很焦虑，虽然我有药物的处方，可是处方不会保留着一辈子。我害怕被大众看见，因为指责药物滥用的声音只会越来越多。尽管我只是因为需要治疗的原因而服用那些药物。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-12-10T12:21:43.000Z",
+        "description": "哈夫克医疗部官方账号@HAVVK_CORP \n--\nenby/多意识体/药物滥用/解离障碍\n意识形态混乱。\n与我互动就可以互fo了！\n---\nπ@Vacue138950\n妹妹@shsh548866\n主人@zqtlovekris99",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 21,
+                "start": 10,
+                "username": "HAVVK_CORP"
+              },
+              {
+                "end": 84,
+                "start": 72,
+                "username": "Vacue138950"
+              },
+              {
+                "end": 98,
+                "start": 87,
+                "username": "shsh548866"
+              },
+              {
+                "end": 115,
+                "start": 101,
+                "username": "zqtlovekris99"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/citrus_amara",
+                "end": 23,
+                "expanded_url": "https://ngl.link/citrus_amara",
+                "start": 0,
+                "url": "https://t.co/V6d8rwB5Rn"
+              }
+            ]
+          }
+        },
+        "id": "1866458229527764992",
+        "is_identity_verified": false,
+        "location": "Zolpidem Union",
+        "most_recent_tweet_id": "2132253631454019961",
+        "name": "苦橙",
+        "pinned_tweet_id": "2129937102171484194",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1866458229527764992/1776605949",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128730483986935808/a5k_GMIA_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1782,
+          "following_count": 1314,
+          "like_count": 22083,
+          "listed_count": 7,
+          "media_count": 497,
+          "tweet_count": 12766
+        },
+        "url": "https://t.co/V6d8rwB5Rn",
+        "username": "Citrus_amara",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-12-29T14:29:24.000Z",
+        "description": "queen stay slay✨/AudHD he/they Gay\n@marshmallwduckz （many thanks）\n20⬇️ #drugtwt #pgbtwt",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 79,
+                "start": 71,
+                "tag": "drugtwt"
+              },
+              {
+                "end": 87,
+                "start": 80,
+                "tag": "pgbtwt"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 51,
+                "start": 35,
+                "username": "marshmallwduckz"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/nekocaline",
+                "end": 23,
+                "expanded_url": "https://t.me/nekocaline",
+                "start": 0,
+                "url": "https://t.co/y3ZllgnZVb"
+              }
+            ]
+          }
+        },
+        "id": "1476198137589268480",
+        "is_identity_verified": false,
+        "location": "垃圾窝",
+        "most_recent_tweet_id": "2132124151964143622",
+        "name": "喵卡林 in 冷藏库",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1476198137589268480/1790228628",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2130294012619739136/TaslR_0L_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 918,
+          "following_count": 910,
+          "like_count": 8208,
+          "listed_count": 0,
+          "media_count": 130,
+          "tweet_count": 1575
+        },
+        "url": "https://t.co/y3ZllgnZVb",
+        "username": "N3kuv",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

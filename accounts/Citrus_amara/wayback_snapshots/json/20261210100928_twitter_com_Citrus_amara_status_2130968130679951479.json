@@ -1,0 +1,211 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2130968114435350528"
+      ]
+    },
+    "author_id": "1866458229527764992",
+    "conversation_id": "2130968130679951479",
+    "created_at": "2026-12-10T10:09:28.000Z",
+    "display_text_range": [
+      0,
+      8
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-10T11:09:28.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2130968130679951479"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 8,
+          "start": 0,
+          "tag": "唑吡坦发癫日记"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/PVqex0Az1P",
+          "end": 32,
+          "expanded_url": "https://x.com/Citrus_amara/status/2130968130679951479/photo/1",
+          "media_key": "3_2130968114435350528",
+          "start": 9,
+          "url": "https://t.co/PVqex0Az1P"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130968130679951479",
+    "lang": "qme",
+    "media_metadata": [
+      {
+        "media_key": "3_2130968114435350528"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "#唑吡坦发癫日记 https://t.co/PVqex0Az1P"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1092,
+        "media_key": "3_2130968114435350528",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZK4NbCaYAAlATd.jpg",
+        "width": 1249
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2130968114435350528"
+          ]
+        },
+        "author_id": "1866458229527764992",
+        "conversation_id": "2130968130679951479",
+        "created_at": "2026-12-10T10:09:28.000Z",
+        "display_text_range": [
+          0,
+          8
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-10T11:09:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130968130679951479"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 8,
+              "start": 0,
+              "tag": "唑吡坦发癫日记"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/PVqex0Az1P",
+              "end": 32,
+              "expanded_url": "https://x.com/Citrus_amara/status/2130968130679951479/photo/1",
+              "media_key": "3_2130968114435350528",
+              "start": 9,
+              "url": "https://t.co/PVqex0Az1P"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130968130679951479",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2130968114435350528"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "#唑吡坦发癫日记 https://t.co/PVqex0Az1P"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-12-10T12:21:43.000Z",
+        "description": "哈夫克医疗部官方账号@HAVVK_CORP \n--\nenby/多意识体/药物滥用/解离障碍\n意识形态混乱。\n与我互动就可以互fo了！\n---\nπ@Vacue138950\n妹妹@shsh548866\n主人@zqtlovekris99",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 21,
+                "start": 10,
+                "username": "HAVVK_CORP"
+              },
+              {
+                "end": 84,
+                "start": 72,
+                "username": "Vacue138950"
+              },
+              {
+                "end": 98,
+                "start": 87,
+                "username": "shsh548866"
+              },
+              {
+                "end": 115,
+                "start": 101,
+                "username": "zqtlovekris99"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/citrus_amara",
+                "end": 23,
+                "expanded_url": "https://ngl.link/citrus_amara",
+                "start": 0,
+                "url": "https://t.co/V6d8rwB5Rn"
+              }
+            ]
+          }
+        },
+        "id": "1866458229527764992",
+        "is_identity_verified": false,
+        "location": "Zolpidem Union",
+        "most_recent_tweet_id": "2130968130679951479",
+        "name": "苦橙",
+        "pinned_tweet_id": "2129937102171484194",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1866458229527764992/1776605949",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128730483986935808/a5k_GMIA_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1775,
+          "following_count": 1293,
+          "like_count": 22017,
+          "listed_count": 6,
+          "media_count": 494,
+          "tweet_count": 12649
+        },
+        "url": "https://t.co/V6d8rwB5Rn",
+        "username": "Citrus_amara",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

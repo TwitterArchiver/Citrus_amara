@@ -1,0 +1,284 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1866458229527764992",
+    "conversation_id": "2132346082944589928",
+    "created_at": "2026-12-14T05:24:57.000Z",
+    "display_text_range": [
+      0,
+      37
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-14T06:24:57.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2132346082944589928"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/XiangCai200/st…",
+          "end": 61,
+          "expanded_url": "https://twitter.com/XiangCai200/status/2131954892961169763",
+          "start": 38,
+          "url": "https://t.co/QqbfId7F5s"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132346082944589928",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131954892961169763",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "香菜重度依赖你听着！（\n提示词是你自己的想法，而ai是帮你实现想法的工具。 https://t.co/QqbfId7F5s"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1866458229527764992",
+        "conversation_id": "2132346082944589928",
+        "created_at": "2026-12-14T05:24:57.000Z",
+        "display_text_range": [
+          0,
+          37
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-14T06:24:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2132346082944589928"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/XiangCai200/st…",
+              "end": 61,
+              "expanded_url": "https://twitter.com/XiangCai200/status/2131954892961169763",
+              "start": 38,
+              "url": "https://t.co/QqbfId7F5s"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132346082944589928",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131954892961169763",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "香菜重度依赖你听着！（\n提示词是你自己的想法，而ai是帮你实现想法的工具。 https://t.co/QqbfId7F5s"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1490670069877252101",
+        "conversation_id": "2131897975664480555",
+        "created_at": "2026-12-13T03:30:30.000Z",
+        "display_text_range": [
+          17,
+          167
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-13T04:30:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131954892961169763"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "789441910377181184",
+              "start": 0,
+              "username": "Nothing39571423"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131954892961169763",
+        "in_reply_to_user_id": "789441910377181184",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 666,
+          "like_count": 10,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131952642658320577",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Nothing39571423 我听着呢\n这个“过程”除了展示ai的模仿能力之外，对于ai生图本身并没有帮助，ai不需要它也能作画\n如果ai创作者是向从前一样在Python或其他软件里面自己参考和思考并理解绘画逻辑写了一段程序并让小乌龟画了一张画，这很有创意\n但是把一段提示词丢给ai并让它模仿人类作画，那么唯一的创作只是那段提示词"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-12-10T12:21:43.000Z",
+        "description": "哈夫克医疗部官方账号@HAVVK_CORP \n--\nenby/多意识体/药物滥用/解离障碍\n意识形态混乱。\n与我互动就可以互fo了！\n---\nπ@Vacue138950\n妹妹@shsh548866\n主人@zqtlovekris99",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 21,
+                "start": 10,
+                "username": "HAVVK_CORP"
+              },
+              {
+                "end": 84,
+                "start": 72,
+                "username": "Vacue138950"
+              },
+              {
+                "end": 98,
+                "start": 87,
+                "username": "shsh548866"
+              },
+              {
+                "end": 115,
+                "start": 101,
+                "username": "zqtlovekris99"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/citrus_amara",
+                "end": 23,
+                "expanded_url": "https://ngl.link/citrus_amara",
+                "start": 0,
+                "url": "https://t.co/V6d8rwB5Rn"
+              }
+            ]
+          }
+        },
+        "id": "1866458229527764992",
+        "is_identity_verified": false,
+        "location": "Zolpidem Union",
+        "most_recent_tweet_id": "2132346082944589928",
+        "name": "苦橙",
+        "pinned_tweet_id": "2129937102171484194",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1866458229527764992/1776605949",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128730483986935808/a5k_GMIA_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1783,
+          "following_count": 1315,
+          "like_count": 22091,
+          "listed_count": 7,
+          "media_count": 499,
+          "tweet_count": 12780
+        },
+        "url": "https://t.co/V6d8rwB5Rn",
+        "username": "Citrus_amara",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-02-07T12:53:44.000Z",
+        "description": "粤/普/Eng\n\n先问是不是，再问为什么\n\n和平国际主义，世界主义，多元化万岁，理解万岁\n\n☮️🇵🇸",
+        "id": "1490670069877252101",
+        "is_identity_verified": false,
+        "location": "幻想乡，距离你11.4公里",
+        "most_recent_tweet_id": "2132050715828990010",
+        "name": "香菜重度依赖(不吃香菜版)🏳️‍🌈",
+        "pinned_tweet_id": "1715195016287752650",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1490670069877252101/1761796153",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2086647326483828737/TQ1Vqa_j_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1844,
+          "following_count": 1843,
+          "like_count": 356165,
+          "listed_count": 16,
+          "media_count": 1925,
+          "tweet_count": 61305
+        },
+        "url": "",
+        "username": "XiangCai200",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2016-10-21T12:23:13.000Z",
+        "description": "主用途航天➕追星\n实在忍不了的时候会反驳一些反智、低能和明显的谣言\n不上网冲浪，不键政，不关心神神兔兔\n魔怔人和低能儿勿扰\n推中圈勿扰",
+        "id": "789441910377181184",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2132069583292875195",
+        "name": "别急",
+        "pinned_tweet_id": "1249302101894647809",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/789441910377181184/1686672297",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1668650667588612099/_0DnjPnD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 33,
+          "following_count": 149,
+          "like_count": 3659,
+          "listed_count": 2,
+          "media_count": 79,
+          "tweet_count": 1674
+        },
+        "url": "",
+        "username": "Nothing39571423",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

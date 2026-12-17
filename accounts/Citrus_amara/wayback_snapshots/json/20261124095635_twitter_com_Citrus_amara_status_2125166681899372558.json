@@ -1,0 +1,243 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1866458229527764992",
+    "conversation_id": "2125166681899372558",
+    "created_at": "2026-11-24T09:56:35.000Z",
+    "display_text_range": [
+      0,
+      27
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-24T10:56:35.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2125166681899372558"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/chooselifehnvj…",
+          "end": 51,
+          "expanded_url": "https://twitter.com/chooselifehnvj/status/2125080935318311338",
+          "start": 28,
+          "url": "https://t.co/SCqyhneSVI"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125166681899372558",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125080935318311338",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "这波真不怪1161吧我说，右美配阿片还玩那么高的剂量。 https://t.co/SCqyhneSVI"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1866458229527764992",
+        "conversation_id": "2125166681899372558",
+        "created_at": "2026-11-24T09:56:35.000Z",
+        "display_text_range": [
+          0,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T10:56:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125166681899372558"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/chooselifehnvj…",
+              "end": 51,
+              "expanded_url": "https://twitter.com/chooselifehnvj/status/2125080935318311338",
+              "start": 28,
+              "url": "https://t.co/SCqyhneSVI"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125166681899372558",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125080935318311338",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "这波真不怪1161吧我说，右美配阿片还玩那么高的剂量。 https://t.co/SCqyhneSVI"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2089362780633931776",
+        "conversation_id": "2125080935318311338",
+        "created_at": "2026-11-24T04:15:51.000Z",
+        "display_text_range": [
+          0,
+          78
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T05:15:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125080935318311338"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2125080935318311338",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 31,
+          "impression_count": 46175,
+          "like_count": 296,
+          "quote_count": 8,
+          "reply_count": 144,
+          "retweet_count": 20
+        },
+        "reply_settings": "everyone",
+        "text": "讣告\n\n我是号主“巧克力”的亲友巧克力于2026年11月22日凌晨不慎过量离世死因是使用720mgdxm与60mg1161引起的高血压和呼吸抑制。\n\n晚安。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-12-10T12:21:43.000Z",
+        "description": "哈夫克医疗部官方账号@HAVVK_CORP \n--\nenby/多意识体/药物滥用/解离障碍\n意识形态混乱。\n---\nπ@Vacue138950\n妹妹@shsh548866\n主人@zqtlovekris99",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 21,
+                "start": 10,
+                "username": "HAVVK_CORP"
+              },
+              {
+                "end": 71,
+                "start": 59,
+                "username": "Vacue138950"
+              },
+              {
+                "end": 85,
+                "start": 74,
+                "username": "shsh548866"
+              },
+              {
+                "end": 102,
+                "start": 88,
+                "username": "zqtlovekris99"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/citrus_amara",
+                "end": 23,
+                "expanded_url": "https://ngl.link/citrus_amara",
+                "start": 0,
+                "url": "https://t.co/V6d8rwB5Rn"
+              }
+            ]
+          }
+        },
+        "id": "1866458229527764992",
+        "is_identity_verified": false,
+        "location": "Zolpidem Union",
+        "most_recent_tweet_id": "2125166681899372558",
+        "name": "苦橙",
+        "pinned_tweet_id": "2096796287257411778",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1866458229527764992/1776605949",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101458415356895232/PefQECbR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1720,
+          "following_count": 1273,
+          "like_count": 21718,
+          "listed_count": 6,
+          "media_count": 477,
+          "tweet_count": 12391
+        },
+        "url": "https://t.co/V6d8rwB5Rn",
+        "username": "Citrus_amara",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-17T14:49:05.000Z",
+        "description": "=桥克力or巧克力\n💊都回 友所有人 身高163体重80斤 性别男 取向男 爱好男 高强度刷推 48h推特没动静不是死了就是被晶了\n本人不滥用任何物质 所有药品都是经医师开具处方严格按照医师指导服用 请不要问我感觉or渠道 统一回复我不知道我不清楚 我是按照处方服用 本人严格尊守国家法律法规 无不良影响",
+        "id": "2089362780633931776",
+        "is_identity_verified": false,
+        "location": "距离你0.9公里",
+        "most_recent_tweet_id": "2125080935318311338",
+        "name": "巧克力🏳️‍🌈",
+        "pinned_tweet_id": "2125080935318311338",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2124337217296601088/FDeMyHTv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 598,
+          "following_count": 500,
+          "like_count": 3499,
+          "listed_count": 4,
+          "media_count": 175,
+          "tweet_count": 2319
+        },
+        "url": "",
+        "username": "chooselifehnvj",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,356 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2129442607722045441"
+      ]
+    },
+    "author_id": "1866458229527764992",
+    "conversation_id": "2129442618115563678",
+    "created_at": "2026-12-06T05:07:37.000Z",
+    "display_text_range": [
+      0,
+      0
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-06T06:07:37.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2129442618115563678"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/JAixKMNyi1",
+          "end": 23,
+          "expanded_url": "https://x.com/Citrus_amara/status/2129442618115563678/photo/1",
+          "media_key": "3_2129442607722045441",
+          "start": 0,
+          "url": "https://t.co/JAixKMNyi1"
+        },
+        {
+          "display_url": "x.com/amber_medusozo…",
+          "end": 47,
+          "expanded_url": "https://twitter.com/amber_medusozoa/status/2129200225403498561",
+          "start": 24,
+          "url": "https://t.co/CWeTYhyj7U"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129442618115563678",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "3_2129442607722045441"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129200225403498561",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "https://t.co/JAixKMNyi1 https://t.co/CWeTYhyj7U"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 955,
+        "media_key": "3_2129442607722045441",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY1MxPraoAE8qjb.jpg",
+        "width": 1280
+      },
+      {
+        "height": 955,
+        "media_key": "3_2129200221812875264",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYxwUhzW4AAsDu4.jpg",
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2129442607722045441"
+          ]
+        },
+        "author_id": "1866458229527764992",
+        "conversation_id": "2129442618115563678",
+        "created_at": "2026-12-06T05:07:37.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T06:07:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129442618115563678"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/JAixKMNyi1",
+              "end": 23,
+              "expanded_url": "https://x.com/Citrus_amara/status/2129442618115563678/photo/1",
+              "media_key": "3_2129442607722045441",
+              "start": 0,
+              "url": "https://t.co/JAixKMNyi1"
+            },
+            {
+              "display_url": "x.com/amber_medusozo…",
+              "end": 47,
+              "expanded_url": "https://twitter.com/amber_medusozoa/status/2129200225403498561",
+              "start": 24,
+              "url": "https://t.co/CWeTYhyj7U"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129442618115563678",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2129442607722045441"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129200225403498561",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "https://t.co/JAixKMNyi1 https://t.co/CWeTYhyj7U"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2129200221812875264"
+          ]
+        },
+        "author_id": "2035882965671215104",
+        "conversation_id": "2129200149956337928",
+        "created_at": "2026-12-05T13:04:27.000Z",
+        "display_text_range": [
+          0,
+          2
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-05T14:04:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129200225403498561"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/tw1bdfWUv2",
+              "end": 26,
+              "expanded_url": "https://x.com/amber_medusozoa/status/2129200225403498561/photo/1",
+              "media_key": "3_2129200221812875264",
+              "start": 3,
+              "url": "https://t.co/tw1bdfWUv2"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129200225403498561",
+        "in_reply_to_user_id": "2035882965671215104",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2129200221812875264"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 5059,
+          "like_count": 16,
+          "quote_count": 10,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129200149956337928",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "源图 https://t.co/tw1bdfWUv2"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-12-10T12:21:43.000Z",
+        "description": "哈夫克医疗部官方账号@HAVVK_CORP \n--\nenby/多意识体/药物滥用/解离障碍\n意识形态混乱。\n与我互动就可以互fo了！\n---\nπ@Vacue138950\n妹妹@shsh548866\n主人@zqtlovekris99",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 21,
+                "start": 10,
+                "username": "HAVVK_CORP"
+              },
+              {
+                "end": 84,
+                "start": 72,
+                "username": "Vacue138950"
+              },
+              {
+                "end": 98,
+                "start": 87,
+                "username": "shsh548866"
+              },
+              {
+                "end": 115,
+                "start": 101,
+                "username": "zqtlovekris99"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/citrus_amara",
+                "end": 23,
+                "expanded_url": "https://ngl.link/citrus_amara",
+                "start": 0,
+                "url": "https://t.co/V6d8rwB5Rn"
+              }
+            ]
+          }
+        },
+        "id": "1866458229527764992",
+        "is_identity_verified": false,
+        "location": "Zolpidem Union",
+        "most_recent_tweet_id": "2129442618115563678",
+        "name": "苦橙",
+        "pinned_tweet_id": "2096796287257411778",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1866458229527764992/1776605949",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128730483986935808/a5k_GMIA_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1746,
+          "following_count": 1284,
+          "like_count": 21954,
+          "listed_count": 6,
+          "media_count": 489,
+          "tweet_count": 12583
+        },
+        "url": "https://t.co/V6d8rwB5Rn",
+        "username": "Citrus_amara",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-23T00:55:05.000Z",
+        "description": "✦ #ts #mtf 175cm 55kg / ❦ @noaayoyaoaya",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 5,
+                "start": 2,
+                "tag": "ts"
+              },
+              {
+                "end": 10,
+                "start": 6,
+                "tag": "mtf"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 39,
+                "start": 26,
+                "username": "noaayoyaoaya"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "buymeacoffee.com/amber_",
+                "end": 23,
+                "expanded_url": "http://buymeacoffee.com/amber_",
+                "start": 0,
+                "url": "https://t.co/lvpg0lo74G"
+              }
+            ]
+          }
+        },
+        "id": "2035882965671215104",
+        "is_identity_verified": false,
+        "location": "🏳️‍⚧️☭ / 🇨🇦 trt /🚪$50",
+        "most_recent_tweet_id": "2129442365534564452",
+        "name": "amber水母🍥",
+        "pinned_tweet_id": "2122372500805833114",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2035882965671215104/1779509843",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110544969198948353/Z6k1drwL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 14812,
+          "following_count": 1646,
+          "like_count": 17300,
+          "listed_count": 28,
+          "media_count": 652,
+          "tweet_count": 10231
+        },
+        "url": "https://t.co/lvpg0lo74G",
+        "username": "amber_medusozoa",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

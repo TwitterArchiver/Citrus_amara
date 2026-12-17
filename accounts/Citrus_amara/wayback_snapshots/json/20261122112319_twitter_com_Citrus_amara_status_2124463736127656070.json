@@ -1,0 +1,367 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1866458229527764992",
+    "conversation_id": "2124347117556871271",
+    "created_at": "2026-11-22T11:23:19.000Z",
+    "display_text_range": [
+      37,
+      81
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-22T12:23:19.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124463736127656070"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1751235517860196352",
+          "start": 0,
+          "username": "CynunVIIV_e5m2"
+        },
+        {
+          "end": 25,
+          "id": "2076924770436956160",
+          "start": 16,
+          "username": "tfshuhai"
+        },
+        {
+          "end": 36,
+          "id": "729407854973755392",
+          "start": 26,
+          "username": "Arthur2e5"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124463736127656070",
+    "in_reply_to_user_id": "1751235517860196352",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124411252013453409",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@CynunVIIV_e5m2 @tfshuhai @Arthur2e5 我们只能说，停药后是正常的。服药期间认知能力确实变差了。但精神病也会让你的认知能力变差。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1866458229527764992",
+        "conversation_id": "2124347117556871271",
+        "created_at": "2026-11-22T11:23:19.000Z",
+        "display_text_range": [
+          37,
+          81
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T12:23:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124463736127656070"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1751235517860196352",
+              "start": 0,
+              "username": "CynunVIIV_e5m2"
+            },
+            {
+              "end": 25,
+              "id": "2076924770436956160",
+              "start": 16,
+              "username": "tfshuhai"
+            },
+            {
+              "end": 36,
+              "id": "729407854973755392",
+              "start": 26,
+              "username": "Arthur2e5"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124463736127656070",
+        "in_reply_to_user_id": "1751235517860196352",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124411252013453409",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@CynunVIIV_e5m2 @tfshuhai @Arthur2e5 我们只能说，停药后是正常的。服药期间认知能力确实变差了。但精神病也会让你的认知能力变差。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1751235517860196352",
+        "conversation_id": "2124347117556871271",
+        "created_at": "2026-11-22T07:54:46.000Z",
+        "display_text_range": [
+          21,
+          166
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T08:54:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124411252013453409"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2076924770436956160",
+              "start": 0,
+              "username": "tfshuhai"
+            },
+            {
+              "end": 20,
+              "id": "729407854973755392",
+              "start": 10,
+              "username": "Arthur2e5"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124411252013453409",
+        "in_reply_to_user_id": "2076924770436956160",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 27,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124407896960283004",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@tfshuhai @Arthur2e5 有很多人抱怨此事，但它并没有非老年患者 脑损伤/认知能力损伤的记录；而对于思觉失调患者它反会提升\n喹硫平确实会非永久性的影响工作记忆（数据证实）和降低活力（镇静效果），这可能主观上会感觉像是认知能力损伤，但实际不是——学习能力仍然是正常的\nmuph，至少我这边能查到的和部分亲身感知到的如此"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-12-10T12:21:43.000Z",
+        "description": "哈夫克医疗部官方账号@HAVVK_CORP \n--\nenby/多意识体/药物滥用/解离障碍\n意识形态混乱。\n---\nπ@Vacue138950\n妹妹@shsh548866\n主人@zqtlovekris99",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 21,
+                "start": 10,
+                "username": "HAVVK_CORP"
+              },
+              {
+                "end": 71,
+                "start": 59,
+                "username": "Vacue138950"
+              },
+              {
+                "end": 85,
+                "start": 74,
+                "username": "shsh548866"
+              },
+              {
+                "end": 102,
+                "start": 88,
+                "username": "zqtlovekris99"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/citrus_amara",
+                "end": 23,
+                "expanded_url": "https://ngl.link/citrus_amara",
+                "start": 0,
+                "url": "https://t.co/V6d8rwB5Rn"
+              }
+            ]
+          }
+        },
+        "id": "1866458229527764992",
+        "is_identity_verified": false,
+        "location": "Zolpidem Union",
+        "most_recent_tweet_id": "2124463736127656070",
+        "name": "苦橙",
+        "pinned_tweet_id": "2096796287257411778",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1866458229527764992/1776605949",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101458415356895232/PefQECbR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1713,
+          "following_count": 1266,
+          "like_count": 21695,
+          "listed_count": 6,
+          "media_count": 477,
+          "tweet_count": 12358
+        },
+        "url": "https://t.co/V6d8rwB5Rn",
+        "username": "Citrus_amara",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-01-27T13:27:55.000Z",
+        "description": "鱼 | La Creationa es Pure.        \n🏳️‍⚧️&👥 | 计算机用户。\n| - 请耐心等待，直到我们再度相连。\n| 其实我们并不想看起来阴森森的……",
+        "id": "1751235517860196352",
+        "is_identity_verified": false,
+        "location": "鱼网",
+        "most_recent_tweet_id": "2124458209893368220",
+        "name": "Cynun_IVI_LXXV",
+        "pinned_tweet_id": "2124303246697361592",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1751235517860196352/1715384753",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2016711729737281536/ZBLrzn6D_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1675,
+          "following_count": 1905,
+          "like_count": 31748,
+          "listed_count": 11,
+          "media_count": 523,
+          "tweet_count": 6641
+        },
+        "url": "",
+        "username": "CynunVIIV_e5m2",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-14T07:02:10.000Z",
+        "description": "「能成为你人生中的角色，我很庆幸。如果哪怕只是稍稍能让你露出笑容，那我喜欢上你的意义，想来是确实存在的。」",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/treeforestsh",
+                "end": 23,
+                "expanded_url": "https://ngl.link/treeforestsh",
+                "start": 0,
+                "url": "https://t.co/gKlwf35C4R"
+              }
+            ]
+          }
+        },
+        "id": "2076924770436956160",
+        "is_identity_verified": false,
+        "location": "蓝色空间号",
+        "most_recent_tweet_id": "2124407896960283004",
+        "name": "树海",
+        "pinned_tweet_id": "2116053838805483686",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2076924770436956160/1784012660",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113184477480632320/v9aonp0Z_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1363,
+          "following_count": 733,
+          "like_count": 11643,
+          "listed_count": 0,
+          "media_count": 306,
+          "tweet_count": 3149
+        },
+        "url": "https://t.co/gKlwf35C4R",
+        "username": "tfshuhai",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2016-05-08T20:29:19.000Z",
+        "description": "这个号是曾用名 | Artoria2e5 elsewhere | 其实你们可以直接跳到图片的，因为我已经不做有用的事情只发图了",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "about.me/arthur2e5",
+                "end": 23,
+                "expanded_url": "https://about.me/arthur2e5",
+                "start": 0,
+                "url": "https://t.co/xMizOdlCdb"
+              }
+            ]
+          }
+        },
+        "id": "729407854973755392",
+        "is_identity_verified": false,
+        "location": "CN-SH ",
+        "most_recent_tweet_id": "2124444220635385950",
+        "name": "Mingye Wang 0.97",
+        "pinned_tweet_id": "2122866795635953862",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/729408171622707200/I1mzuiMN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 486,
+          "following_count": 614,
+          "like_count": 12211,
+          "listed_count": 1,
+          "media_count": 25,
+          "tweet_count": 2648
+        },
+        "url": "https://t.co/xMizOdlCdb",
+        "username": "Arthur2e5",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

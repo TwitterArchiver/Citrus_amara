@@ -1,0 +1,255 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1866458229527764992",
+    "conversation_id": "2132443385655087294",
+    "created_at": "2026-12-14T16:26:23.000Z",
+    "display_text_range": [
+      12,
+      25
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-14T17:26:23.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2132512535916040280"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1910646792339046400",
+          "start": 0,
+          "username": "ArainnekoA"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132512535916040280",
+    "in_reply_to_user_id": "1910646792339046400",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2132443385655087294",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ArainnekoA 我们阿片粉大烟壳也是中药啊"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1866458229527764992",
+        "conversation_id": "2132443385655087294",
+        "created_at": "2026-12-14T16:26:23.000Z",
+        "display_text_range": [
+          12,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-14T17:26:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132512535916040280"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1910646792339046400",
+              "start": 0,
+              "username": "ArainnekoA"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132512535916040280",
+        "in_reply_to_user_id": "1910646792339046400",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132443385655087294",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ArainnekoA 我们阿片粉大烟壳也是中药啊"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1910646792339046400",
+        "conversation_id": "2132443385655087294",
+        "created_at": "2026-12-14T11:51:36.000Z",
+        "display_text_range": [
+          0,
+          45
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-14T12:51:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2132443385655087294"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2132443385655087294",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 627,
+          "like_count": 18,
+          "quote_count": 0,
+          "reply_count": 5,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "我懂了，列管是为了振兴中药🤓管你疼痛，咳嗽，焦虑抑郁等等全给你捡点破叶子杆子自己煮着喝吧🤓"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-12-10T12:21:43.000Z",
+        "description": "哈夫克医疗部官方账号@HAVVK_CORP \n--\nenby/多意识体/药物滥用/解离障碍\n意识形态混乱。\n与我互动就可以互fo了！\n---\nπ@Vacue138950\n妹妹@shsh548866\n主人@zqtlovekris99",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 21,
+                "start": 10,
+                "username": "HAVVK_CORP"
+              },
+              {
+                "end": 84,
+                "start": 72,
+                "username": "Vacue138950"
+              },
+              {
+                "end": 98,
+                "start": 87,
+                "username": "shsh548866"
+              },
+              {
+                "end": 115,
+                "start": 101,
+                "username": "zqtlovekris99"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/citrus_amara",
+                "end": 23,
+                "expanded_url": "https://ngl.link/citrus_amara",
+                "start": 0,
+                "url": "https://t.co/V6d8rwB5Rn"
+              }
+            ]
+          }
+        },
+        "id": "1866458229527764992",
+        "is_identity_verified": false,
+        "location": "Zolpidem Union",
+        "most_recent_tweet_id": "2132512535916040280",
+        "name": "苦橙",
+        "pinned_tweet_id": "2129937102171484194",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1866458229527764992/1776605949",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128730483986935808/a5k_GMIA_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1789,
+          "following_count": 1320,
+          "like_count": 22118,
+          "listed_count": 7,
+          "media_count": 500,
+          "tweet_count": 12815
+        },
+        "url": "https://t.co/V6d8rwB5Rn",
+        "username": "Citrus_amara",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-04-11T10:51:17.000Z",
+        "description": "吃💊吃死算了 欢迎互fo(´∀｀)♡\n精神状态不稳定...正在努力生活\n提问箱：https://t.co/b0hp5Ve5Vy（能回复的问题都会回复",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/arainnekoa",
+                "end": 63,
+                "expanded_url": "https://ngl.link/arainnekoa",
+                "start": 40,
+                "url": "https://t.co/b0hp5Ve5Vy"
+              }
+            ]
+          }
+        },
+        "id": "1910646792339046400",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2132443385655087294",
+        "name": "rain",
+        "pinned_tweet_id": "2109405655719367136",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1910646792339046400/1795435253",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112041110868811776/h3RaiX0f_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 231,
+          "following_count": 393,
+          "like_count": 1865,
+          "listed_count": 1,
+          "media_count": 72,
+          "tweet_count": 1823
+        },
+        "url": "",
+        "username": "ArainnekoA",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

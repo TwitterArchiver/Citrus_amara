@@ -1,0 +1,268 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1866458229527764992",
+    "conversation_id": "2132279828426674415",
+    "created_at": "2026-12-14T09:44:30.000Z",
+    "display_text_range": [
+      16,
+      46
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-14T10:44:30.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2132411400006021447"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2072346404543184896",
+          "start": 0,
+          "username": "ParameciumAlex"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132411400006021447",
+    "in_reply_to_user_id": "2072346404543184896",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2132279828426674415",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ParameciumAlex 信息竞赛才是药娘扎堆吧。\n化竞做题区味大，生物和物理不太清楚"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1866458229527764992",
+        "conversation_id": "2132279828426674415",
+        "created_at": "2026-12-14T09:44:30.000Z",
+        "display_text_range": [
+          16,
+          46
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-14T10:44:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132411400006021447"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2072346404543184896",
+              "start": 0,
+              "username": "ParameciumAlex"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132411400006021447",
+        "in_reply_to_user_id": "2072346404543184896",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2132279828426674415",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ParameciumAlex 信息竞赛才是药娘扎堆吧。\n化竞做题区味大，生物和物理不太清楚"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2072346404543184896",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Science",
+              "id": "854692455005921281",
+              "name": "Science"
+            }
+          }
+        ],
+        "conversation_id": "2132279828426674415",
+        "created_at": "2026-12-14T01:01:41.000Z",
+        "display_text_range": [
+          0,
+          45
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-14T02:01:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2132279828426674415"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2132279828426674415",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 1867,
+          "like_count": 59,
+          "quote_count": 0,
+          "reply_count": 14,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "化学竞赛是什么很跨的地方吗😧\n我没参加过是不是要被开除跨籍😧\n我高中在打生物和物理啊qwq"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-12-10T12:21:43.000Z",
+        "description": "哈夫克医疗部官方账号@HAVVK_CORP \n--\nenby/多意识体/药物滥用/解离障碍\n意识形态混乱。\n与我互动就可以互fo了！\n---\nπ@Vacue138950\n妹妹@shsh548866\n主人@zqtlovekris99",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 21,
+                "start": 10,
+                "username": "HAVVK_CORP"
+              },
+              {
+                "end": 84,
+                "start": 72,
+                "username": "Vacue138950"
+              },
+              {
+                "end": 98,
+                "start": 87,
+                "username": "shsh548866"
+              },
+              {
+                "end": 115,
+                "start": 101,
+                "username": "zqtlovekris99"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/citrus_amara",
+                "end": 23,
+                "expanded_url": "https://ngl.link/citrus_amara",
+                "start": 0,
+                "url": "https://t.co/V6d8rwB5Rn"
+              }
+            ]
+          }
+        },
+        "id": "1866458229527764992",
+        "is_identity_verified": false,
+        "location": "Zolpidem Union",
+        "most_recent_tweet_id": "2132411400006021447",
+        "name": "苦橙",
+        "pinned_tweet_id": "2129937102171484194",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1866458229527764992/1776605949",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128730483986935808/a5k_GMIA_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1783,
+          "following_count": 1313,
+          "like_count": 22102,
+          "listed_count": 7,
+          "media_count": 500,
+          "tweet_count": 12798
+        },
+        "url": "https://t.co/V6d8rwB5Rn",
+        "username": "Citrus_amara",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-01T15:48:50.000Z",
+        "description": "是🏳️‍⚧️mtf喵\n编译日期：2008.07\n没有钱srs（和家长沟通.ing）\n后端开发（正经？）\n江苏·南京\n小证｜diyhrt\n 术力口 × 摇滚\n linux· 计算机科学 · 算法\n 欢迎同好互 fo 喵～来扩列！",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "blog.pum.org.cn",
+                "end": 23,
+                "expanded_url": "http://blog.pum.org.cn",
+                "start": 0,
+                "url": "https://t.co/YACZpdMm1j"
+              }
+            ]
+          }
+        },
+        "id": "2072346404543184896",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2132404851292430808",
+        "name": "Alex酱🍥🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2072346404543184896/1796981184",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2126917117169836032/j-fZMVMj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 573,
+          "following_count": 487,
+          "like_count": 1113,
+          "listed_count": 0,
+          "media_count": 40,
+          "tweet_count": 719
+        },
+        "url": "https://t.co/YACZpdMm1j",
+        "username": "ParameciumAlex",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,263 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1866458229527764992",
+    "conversation_id": "2130468529526956187",
+    "created_at": "2026-12-09T16:50:06.000Z",
+    "display_text_range": [
+      12,
+      35
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-09T17:50:06.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130706564910833753"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2099282103389331456",
+          "start": 0,
+          "username": "Tsukimixyn"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130706564910833753",
+    "in_reply_to_user_id": "2099282103389331456",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130468529526956187",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Tsukimixyn 有没有毛泽东把娘化邓小平当飞机杯三起三落的本子"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1866458229527764992",
+        "conversation_id": "2130468529526956187",
+        "created_at": "2026-12-09T16:50:06.000Z",
+        "display_text_range": [
+          12,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T17:50:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130706564910833753"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2099282103389331456",
+              "start": 0,
+              "username": "Tsukimixyn"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130706564910833753",
+        "in_reply_to_user_id": "2099282103389331456",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130468529526956187",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Tsukimixyn 有没有毛泽东把娘化邓小平当飞机杯三起三落的本子"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2099282103389331456",
+        "conversation_id": "2130468529526956187",
+        "created_at": "2026-12-09T01:04:14.000Z",
+        "display_text_range": [
+          0,
+          119
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T02:04:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130468529526956187"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2130468529526956187",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 941,
+          "like_count": 15,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "邓小平是他妈魅魔小萝莉吧，有些人累死累活上班还觉得难活，结果看见我写的小平笑话就应激哈气，略显难绷了。我不缺钱的还不支持这个b，那穷人支持邓小平就像是他妈的犹太人支持希特勒，觉得自己过得太好了是不是？鉴定为被邓小平魅惑了，变成邓公的形状了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-12-10T12:21:43.000Z",
+        "description": "哈夫克医疗部官方账号@HAVVK_CORP \n--\nenby/多意识体/药物滥用/解离障碍\n意识形态混乱。\n与我互动就可以互fo了！\n---\nπ@Vacue138950\n妹妹@shsh548866\n主人@zqtlovekris99",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 21,
+                "start": 10,
+                "username": "HAVVK_CORP"
+              },
+              {
+                "end": 84,
+                "start": 72,
+                "username": "Vacue138950"
+              },
+              {
+                "end": 98,
+                "start": 87,
+                "username": "shsh548866"
+              },
+              {
+                "end": 115,
+                "start": 101,
+                "username": "zqtlovekris99"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/citrus_amara",
+                "end": 23,
+                "expanded_url": "https://ngl.link/citrus_amara",
+                "start": 0,
+                "url": "https://t.co/V6d8rwB5Rn"
+              }
+            ]
+          }
+        },
+        "id": "1866458229527764992",
+        "is_identity_verified": false,
+        "location": "Zolpidem Union",
+        "most_recent_tweet_id": "2130706564910833753",
+        "name": "苦橙",
+        "pinned_tweet_id": "2129937102171484194",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1866458229527764992/1776605949",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128730483986935808/a5k_GMIA_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1773,
+          "following_count": 1291,
+          "like_count": 22008,
+          "listed_count": 6,
+          "media_count": 491,
+          "tweet_count": 12640
+        },
+        "url": "https://t.co/V6d8rwB5Rn",
+        "username": "Citrus_amara",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-13T23:41:40.000Z",
+        "description": "打死你喵！︳xyn一只🍥︳革命平权☆︳马列毛左派🚩☭︳前基督徒✙︳私我来Q群玩◎︳Communist🚩☭︳MtF🏳‍⚧︳有证含糖，永远未术︳一起阅读︳交流用药心得🫶︳二号机：@Tsukimixyn813 ︳纯良㊣︳匿名提问：https://t.co/cbXjf2S4vG",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 101,
+                "start": 87,
+                "username": "Tsukimixyn813"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/tsukimixyn2",
+                "end": 135,
+                "expanded_url": "https://ngl.link/tsukimixyn2",
+                "start": 112,
+                "url": "https://t.co/cbXjf2S4vG"
+              }
+            ]
+          }
+        },
+        "id": "2099282103389331456",
+        "is_identity_verified": false,
+        "location": "雌二醇星球",
+        "most_recent_tweet_id": "2130646293790032280",
+        "name": "🍥千代田曉萍🍥",
+        "pinned_tweet_id": "2104744723978326347",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2099282103389331456/1789361953",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101344796711559168/9U6fvcr4_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 898,
+          "following_count": 298,
+          "like_count": 4127,
+          "listed_count": 2,
+          "media_count": 145,
+          "tweet_count": 1750
+        },
+        "url": "",
+        "username": "Tsukimixyn",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

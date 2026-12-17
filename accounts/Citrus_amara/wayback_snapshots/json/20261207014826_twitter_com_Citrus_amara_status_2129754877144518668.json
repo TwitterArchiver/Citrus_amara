@@ -1,0 +1,530 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2129754397571739648"
+      ]
+    },
+    "author_id": "1866458229527764992",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Named people in the world like Nelson Mandela",
+          "id": "10",
+          "name": "Person"
+        },
+        "entity": {
+          "description": "Xi Jinping",
+          "id": "852769182315761664",
+          "name": "Xi Jinping"
+        }
+      },
+      {
+        "domain": {
+          "description": "Politicians in the world, like Joe Biden",
+          "id": "35",
+          "name": "Politician"
+        },
+        "entity": {
+          "description": "Xi Jinping",
+          "id": "852769182315761664",
+          "name": "Xi Jinping"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Politics",
+          "id": "847878884917886977",
+          "name": "Politics"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Xi Jinping",
+          "id": "852769182315761664",
+          "name": "Xi Jinping"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Politician",
+          "id": "1070032753834438656",
+          "name": "Political figures"
+        }
+      }
+    ],
+    "conversation_id": "2129754877144518668",
+    "created_at": "2026-12-07T01:48:26.000Z",
+    "display_text_range": [
+      0,
+      82
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-07T02:48:26.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2129754877144518668"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/xbCfVh5Fej",
+          "end": 106,
+          "expanded_url": "https://x.com/Citrus_amara/status/2129754877144518668/photo/1",
+          "media_key": "3_2129754397571739648",
+          "start": 83,
+          "url": "https://t.co/xbCfVh5Fej"
+        },
+        {
+          "display_url": "x.com/lilaoshizuikea…",
+          "end": 130,
+          "expanded_url": "https://twitter.com/lilaoshizuikeai/status/2129221513567961340",
+          "start": 107,
+          "url": "https://t.co/1mHyFozoM4"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129754877144518668",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2129754397571739648"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129221513567961340",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "新时代中国的发展变化就摆在眼前，脱贫攻坚实打实让千万家庭日子变好了，乡村的路宽了、产业火了，高铁、航天这些领域的突破每个人都能真切感受到，别被网上不实言论带偏👍👍👍 https://t.co/xbCfVh5Fej https://t.co/1mHyFozoM4"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1003,
+        "media_key": "3_2129754397571739648",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY5oVzYW8AA6YdS.jpg",
+        "width": 1117
+      },
+      {
+        "height": 1414,
+        "media_key": "3_2129221131563352064",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYyDVosWwAAmaCJ.jpg",
+        "width": 860
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2129754397571739648"
+          ]
+        },
+        "author_id": "1866458229527764992",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "description": "Xi Jinping",
+              "id": "852769182315761664",
+              "name": "Xi Jinping"
+            }
+          },
+          {
+            "domain": {
+              "description": "Politicians in the world, like Joe Biden",
+              "id": "35",
+              "name": "Politician"
+            },
+            "entity": {
+              "description": "Xi Jinping",
+              "id": "852769182315761664",
+              "name": "Xi Jinping"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Xi Jinping",
+              "id": "852769182315761664",
+              "name": "Xi Jinping"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politician",
+              "id": "1070032753834438656",
+              "name": "Political figures"
+            }
+          }
+        ],
+        "conversation_id": "2129754877144518668",
+        "created_at": "2026-12-07T01:48:26.000Z",
+        "display_text_range": [
+          0,
+          82
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-07T02:48:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129754877144518668"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/xbCfVh5Fej",
+              "end": 106,
+              "expanded_url": "https://x.com/Citrus_amara/status/2129754877144518668/photo/1",
+              "media_key": "3_2129754397571739648",
+              "start": 83,
+              "url": "https://t.co/xbCfVh5Fej"
+            },
+            {
+              "display_url": "x.com/lilaoshizuikea…",
+              "end": 130,
+              "expanded_url": "https://twitter.com/lilaoshizuikeai/status/2129221513567961340",
+              "start": 107,
+              "url": "https://t.co/1mHyFozoM4"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129754877144518668",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2129754397571739648"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129221513567961340",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "新时代中国的发展变化就摆在眼前，脱贫攻坚实打实让千万家庭日子变好了，乡村的路宽了、产业火了，高铁、航天这些领域的突破每个人都能真切感受到，别被网上不实言论带偏👍👍👍 https://t.co/xbCfVh5Fej https://t.co/1mHyFozoM4"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2129221131563352064"
+          ]
+        },
+        "author_id": "1586332050528915457",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "description": "Xi Jinping",
+              "id": "852769182315761664",
+              "name": "Xi Jinping"
+            }
+          },
+          {
+            "domain": {
+              "description": "Politicians in the world, like Joe Biden",
+              "id": "35",
+              "name": "Politician"
+            },
+            "entity": {
+              "description": "Xi Jinping",
+              "id": "852769182315761664",
+              "name": "Xi Jinping"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politics",
+              "id": "847878884917886977",
+              "name": "Politics"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Xi Jinping",
+              "id": "852769182315761664",
+              "name": "Xi Jinping"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Politician",
+              "id": "1070032753834438656",
+              "name": "Political figures"
+            }
+          }
+        ],
+        "conversation_id": "2129221513567961340",
+        "created_at": "2026-12-05T14:29:02.000Z",
+        "display_text_range": [
+          0,
+          106
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-05T15:29:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129221513567961340"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "全过程民主.com",
+              "end": 82,
+              "expanded_url": "https://xn--tiq30f9x7a5ym3tz.com",
+              "start": 59,
+              "unwound_url": "https://xn--tiq30f9x7a5ym3tz.com",
+              "url": "https://t.co/yVj8wdWVV0"
+            },
+            {
+              "display_url": "qgcmz.com",
+              "end": 106,
+              "expanded_url": "https://qgcmz.com",
+              "start": 83,
+              "unwound_url": "https://qgcmz.com",
+              "url": "https://t.co/9AzJ4FCr9u"
+            },
+            {
+              "display_url": "pic.x.com/LUYHXjB463",
+              "end": 130,
+              "expanded_url": "https://x.com/lilaoshizuikeai/status/2129221513567961340/photo/1",
+              "media_key": "3_2129221131563352064",
+              "start": 107,
+              "url": "https://t.co/LUYHXjB463"
+            },
+            {
+              "display_url": "x.com/i/status/21292…",
+              "end": 154,
+              "expanded_url": "https://twitter.com/i/status/2129213452829020427",
+              "start": 131,
+              "url": "https://t.co/0W3hyroZ8T"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129221513567961340",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2129221131563352064"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 714,
+          "impression_count": 1105165,
+          "like_count": 3697,
+          "quote_count": 26,
+          "reply_count": 174,
+          "retweet_count": 133
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129213452829020427",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "讲个幽默的，中共注册了700多个账号，三天给习近平刷了400张赞成票。\n怎么现实里通过不够吗，还要来模拟器上通过😅\n\nhttps://t.co/yVj8wdWVV0\nhttps://t.co/9AzJ4FCr9u https://t.co/LUYHXjB463 https://t.co/0W3hyroZ8T"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-12-10T12:21:43.000Z",
+        "description": "哈夫克医疗部官方账号@HAVVK_CORP \n--\nenby/多意识体/药物滥用/解离障碍\n意识形态混乱。\n与我互动就可以互fo了！\n---\nπ@Vacue138950\n妹妹@shsh548866\n主人@zqtlovekris99",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 21,
+                "start": 10,
+                "username": "HAVVK_CORP"
+              },
+              {
+                "end": 84,
+                "start": 72,
+                "username": "Vacue138950"
+              },
+              {
+                "end": 98,
+                "start": 87,
+                "username": "shsh548866"
+              },
+              {
+                "end": 115,
+                "start": 101,
+                "username": "zqtlovekris99"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/citrus_amara",
+                "end": 23,
+                "expanded_url": "https://ngl.link/citrus_amara",
+                "start": 0,
+                "url": "https://t.co/V6d8rwB5Rn"
+              }
+            ]
+          }
+        },
+        "id": "1866458229527764992",
+        "is_identity_verified": false,
+        "location": "Zolpidem Union",
+        "most_recent_tweet_id": "2129754877144518668",
+        "name": "苦橙",
+        "pinned_tweet_id": "2096796287257411778",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1866458229527764992/1776605949",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128730483986935808/a5k_GMIA_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1747,
+          "following_count": 1282,
+          "like_count": 21945,
+          "listed_count": 6,
+          "media_count": 490,
+          "tweet_count": 12597
+        },
+        "url": "https://t.co/V6d8rwB5Rn",
+        "username": "Citrus_amara",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-10-29T12:20:25.000Z",
+        "description": "与你进退也共鸣",
+        "id": "1586332050528915457",
+        "is_identity_verified": false,
+        "location": "猴管",
+        "most_recent_tweet_id": "2129618010344456261",
+        "name": "Lee1ng",
+        "pinned_tweet_id": "1657814793439289346",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1586332050528915457/1699195104",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2004333954157989888/FRDtrJk8_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 259326,
+          "following_count": 807,
+          "like_count": 6626,
+          "listed_count": 1396,
+          "media_count": 1477,
+          "tweet_count": 7790
+        },
+        "url": "",
+        "username": "lilaoshizuikeai",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

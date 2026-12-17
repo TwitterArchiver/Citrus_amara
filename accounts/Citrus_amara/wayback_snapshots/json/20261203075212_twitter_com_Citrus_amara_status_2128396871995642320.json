@@ -1,0 +1,307 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1866458229527764992",
+    "conversation_id": "2128320923132649558",
+    "created_at": "2026-12-03T07:52:12.000Z",
+    "display_text_range": [
+      32,
+      39
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-03T08:52:12.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128396871995642320"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2090098364562214912",
+          "start": 0,
+          "username": "Chinese404new"
+        },
+        {
+          "end": 31,
+          "id": "1532608013231882242",
+          "start": 15,
+          "username": "Haneaki_ttenani"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128396871995642320",
+    "in_reply_to_user_id": "2090098364562214912",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128346606785151213",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Chinese404new @Haneaki_ttenani 德皇归来。。。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1866458229527764992",
+        "conversation_id": "2128320923132649558",
+        "created_at": "2026-12-03T07:52:12.000Z",
+        "display_text_range": [
+          32,
+          39
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T08:52:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128396871995642320"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2090098364562214912",
+              "start": 0,
+              "username": "Chinese404new"
+            },
+            {
+              "end": 31,
+              "id": "1532608013231882242",
+              "start": 15,
+              "username": "Haneaki_ttenani"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128396871995642320",
+        "in_reply_to_user_id": "2090098364562214912",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128346606785151213",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Chinese404new @Haneaki_ttenani 德皇归来。。。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2090098364562214912",
+        "conversation_id": "2128320923132649558",
+        "created_at": "2026-12-03T04:32:28.000Z",
+        "display_text_range": [
+          17,
+          73
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T05:32:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128346606785151213"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1532608013231882242",
+              "start": 0,
+              "username": "Haneaki_ttenani"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128346606785151213",
+        "in_reply_to_user_id": "1532608013231882242",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1021,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128320923132649558",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Haneaki_ttenani 你信她入职anthropic不如信我是威廉二世的曾曾皇长孙vivo50复辟霍亨索伦王朝让你当宰相享俾中堂斯麦之福"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-12-10T12:21:43.000Z",
+        "description": "哈夫克医疗部官方账号@HAVVK_CORP \n--\nenby/多意识体/药物滥用/解离障碍\n意识形态混乱。\n与我互动就可以互fo了！\n---\nπ@Vacue138950\n妹妹@shsh548866\n主人@zqtlovekris99",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 21,
+                "start": 10,
+                "username": "HAVVK_CORP"
+              },
+              {
+                "end": 84,
+                "start": 72,
+                "username": "Vacue138950"
+              },
+              {
+                "end": 98,
+                "start": 87,
+                "username": "shsh548866"
+              },
+              {
+                "end": 115,
+                "start": 101,
+                "username": "zqtlovekris99"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/citrus_amara",
+                "end": 23,
+                "expanded_url": "https://ngl.link/citrus_amara",
+                "start": 0,
+                "url": "https://t.co/V6d8rwBDGV"
+              }
+            ]
+          }
+        },
+        "id": "1866458229527764992",
+        "is_identity_verified": false,
+        "location": "Zolpidem Union",
+        "most_recent_tweet_id": "2128396871995642320",
+        "name": "苦橙",
+        "pinned_tweet_id": "2096796287257411778",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1866458229527764992/1776605949",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101458415356895232/PefQECbR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1731,
+          "following_count": 1281,
+          "like_count": 21883,
+          "listed_count": 6,
+          "media_count": 485,
+          "tweet_count": 12515
+        },
+        "url": "https://t.co/V6d8rwBDGV",
+        "username": "Citrus_amara",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-19T15:29:06.000Z",
+        "description": "此号将于7日后注销，可关注新号@PRCMTF0721\n相比起希望渺茫的所谓反抗……我现在更希望能跪着生\n此号不再回fo",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 26,
+                "start": 15,
+                "username": "PRCMTF0721"
+              }
+            ]
+          }
+        },
+        "id": "2090098364562214912",
+        "is_identity_verified": false,
+        "location": "你认为在哪就在哪",
+        "most_recent_tweet_id": "2128384342468800849",
+        "name": "愿海莲🦅🏳️‍⚧️",
+        "pinned_tweet_id": "2127557543052312773",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2090098364562214912/1795888202",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123970309678075905/2q2pf7yQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 529,
+          "following_count": 787,
+          "like_count": 17588,
+          "listed_count": 1,
+          "media_count": 212,
+          "tweet_count": 3523
+        },
+        "url": "",
+        "username": "Chinese404new",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-06-03T06:20:42.000Z",
+        "description": "想要将那未来证明啊。",
+        "id": "1532608013231882242",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2128359211407233298",
+        "name": "Haneaki🏳️‍⚧️",
+        "pinned_tweet_id": "2126321109100585332",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2033579185760075777/sGVHsMnG_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 194,
+          "following_count": 216,
+          "like_count": 2173,
+          "listed_count": 0,
+          "media_count": 2,
+          "tweet_count": 194
+        },
+        "url": "",
+        "username": "Haneaki_ttenani",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
